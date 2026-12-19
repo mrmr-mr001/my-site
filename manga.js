@@ -25,10 +25,26 @@ window.MG_INSTALL = function () {
       d += `M${p(r1, a - w)}L${p(r0, a)}L${p(r1, a + w)}Z`; }
     return `<svg class="mgfl" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${d}"/></svg>`;
   }
-  /* 花（バラのつぼみっぽい円と花びら） */
-  const ROSE = '<svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"><circle cx="30" cy="30" r="26" fill="#fff"/><path d="M30 30c-4-6 4-12 9-7s1 14-9 14-15-8-12-16 14-11 21-6"/><path d="M14 22c4-10 18-14 28-8M46 38c-4 8-14 12-24 9M13 36c2 6 6 10 12 12"/></g></svg>';
-  const flowers = k => Array.from({length: k}, (_, i) => `<i class="mgrose" style="--x:${rnd(-6, 100).toFixed(0)}%;--y:${rnd(-6, 96).toFixed(0)}%;--s:${rnd(46, 110).toFixed(0)}px;--r:${rnd(-40, 40).toFixed(0)}deg;--d:${(i * .06).toFixed(2)}s">${ROSE}</i>`).join('');
+  /* 花しょい：細い線のバラ・小花・シャボン玉・キラキラ */
+  const roseSvg = fill => `<svg viewBox="0 0 100 100" aria-hidden="true"><g stroke="#1b1a1d" stroke-width="1.3" stroke-linejoin="round"><path d="M22 74c-12 2-16 14-8 22 8-4 12-12 8-22zM74 78c12-2 18 8 12 18-8-2-14-8-12-18z" fill="#fff"/>${[0, 60, 120, 180, 240, 300].map(r => `<ellipse cx="50" cy="27" rx="19" ry="21" transform="rotate(${r} 50 50)" fill="${fill}"/>`).join('')}${[30, 102, 174, 246, 318].map(r => `<ellipse cx="50" cy="37" rx="13" ry="14" transform="rotate(${r} 50 50)" fill="#fff"/>`).join('')}<circle cx="50" cy="50" r="11" fill="${fill}"/><path d="M50 45c5 0 7 5 4 8s-9 2-9-3 5-8 11-4" fill="none" stroke-linecap="round"/></g></svg>`;
+  const ROSE = roseSvg('#fff'), ROSEP = roseSvg('#fde4ed');
+  const BLOS = '<svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#fff" stroke="#1b1a1d" stroke-width="1.1">' + [0, 72, 144, 216, 288].map(r => `<ellipse cx="20" cy="10" rx="6" ry="9" transform="rotate(${r} 20 20)"/>`).join('') + '<circle cx="20" cy="20" r="4" fill="#f39ab6"/></g></svg>';
+  const BUB = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="rgba(255,255,255,.7)" stroke="#1b1a1d" stroke-width="1"/><path d="M10 15a11 11 0 0 1 8-7" fill="none" stroke="#1b1a1d" stroke-width="1.2" stroke-linecap="round"/></svg>';
+  const flowers = (k, wide) => Array.from({length: k}, (_, i) => { const side = i % 2 ? rnd(70, 98) : rnd(-4, 26), y = rnd(-4, 92), big = Math.random() < .55;
+    return `<i class="mgrose${big ? '' : ' sm'}" style="--x:${(wide ? rnd(-4, 98) : side).toFixed(0)}%;--y:${y.toFixed(0)}%;--s:${(big ? rnd(70, 130) : rnd(28, 46)).toFixed(0)}px;--r:${rnd(-30, 30).toFixed(0)}deg;--d:${(i * .05).toFixed(2)}s">${big ? (Math.random() < .5 ? ROSE : ROSEP) : BLOS}</i>`; }).join('');
+  const bubbles = k => Array.from({length: k}, () => `<i class="mgbub" style="--x:${rnd(0, 96).toFixed(0)}%;--y:${rnd(4, 96).toFixed(0)}%;--s:${rnd(14, 46).toFixed(0)}px;--d:-${rnd(0, 6).toFixed(1)}s">${BUB}</i>`).join('');
   const sparks = k => Array.from({length: k}, () => `<i class="mgsp" style="--x:${rnd(0, 100).toFixed(0)}%;--y:${rnd(0, 100).toFixed(0)}%;--s:${rnd(10, 26).toFixed(0)}px;--d:-${rnd(0, 3).toFixed(1)}s"></i>`).join('');
+  /* おしゃれ漫画背景：網点グラデ・コマの斜め切り・円・縦帯 */
+  const cl = x => x < 0 ? 0 : x > 1 ? 1 : x;
+  const tone = (f, cls) => { const C = 60, R = 38; let d = '';
+    for (let y = 0; y < R; y++) for (let x = 0; x < C; x++) { const cx = x + (y % 2) * .5 + .5, cy = y + .5, r = f(cx / C, cy / R);
+      if (r > .07) d += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(Math.min(r, 1) * .6).toFixed(2)}"/>`; }
+    return `<svg class="mgtn ${cls}" viewBox="0 0 ${C} ${R}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${d}</svg>`; };
+  const TONE_K = tone((u, v) => cl(((1 - u) * .9 + v * 1.0 - 1.05) * 1.7), 'k');
+  const TONE_P = tone((u, v) => cl((u * .95 + (1 - v) * .9 - .95) * 1.8), 'p');
+  const CUTS = '<svg class="mgcut" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="mghat" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width=".45" height="1.6" fill="#f3a7bf"/></pattern></defs><polygon points="0,0 30,0 0,24" fill="url(#mghat)"/><polygon points="100,70 100,100 74,100" fill="#1b1a1d"/><g fill="none" stroke="#1b1a1d" stroke-width="3" vector-effect="non-scaling-stroke"><line x1="33" y1="-3" x2="-3" y2="26.4"/><line x1="36.5" y1="-3" x2="-3" y2="29.2"/><line x1="103" y1="67.6" x2="71.6" y2="103"/></g></svg>';
+  const chicBg = (ns, label) => `<div class="mgbg chic" aria-hidden="true">${TONE_P}${TONE_K}<span class="mgdisc"></span><span class="mgring"></span>${CUTS}<span class="mgstrip"><span>${E(label)}</span></span>${calmG ? '' : sparks(ns)}</div>`;
+  const softBg = (nf, nb, ns, wide) => `<div class="mgbg soft" aria-hidden="true"><span class="mgglow"></span><span class="mgtone"></span>${flowers(nf, wide)}${calmG ? '' : bubbles(nb)}${calmG ? '' : sparks(ns)}</div>`;
 
   /* ---------- コマの区画 ---------- */
   let secN = 0;
@@ -54,7 +70,7 @@ window.MG_INSTALL = function () {
     const figs = order.map((c, i) => `<a href="#c-${E(c.id)}" class="mgg${c === mid ? ' mid' : ''}" style="--i:${i}"><span class="mgfg">${fig(c)}</span></a>`).join('');
     const say = mid ? lineOf(mid) : '';
     const hero = `<section class="mgk"><div class="mgpanel mgsplash">
-        <div class="mgbg" aria-hidden="true">${focus(110, .42)}<span class="mgtone"></span>${flowers(LITE ? 5 : 9)}${calmG ? '' : sparks(LITE ? 8 : 16)}</div>
+        ${chicBg(LITE ? 5 : 9, 'SHOUJO COMIC ✦ VOL.01 ✦ ' + (SITE.en || SITE.title))}
         <div class="mgfigs">${figs}</div>
         ${say ? `<p class="mgbal"><span>${E(say)}</span><small>── ${E(mid.short || mid.name)}</small></p>` : ''}
         <p class="mgnar" aria-hidden="false"><span>${E(SITE.sub || SITE.title)}</span></p>
@@ -75,19 +91,18 @@ window.MG_INSTALL = function () {
   pages.home = mgHome;
   Object.keys(pages).forEach(k => { if (k === 'home' || isX(k)) return; const f = pages[k]; pages[k] = (...a) => { secN = 0; return wrapSecs(f(...a)); }; });
   { const f = worldPage; worldPage = w => { secN = 0; return wrapSecs(f(w)); }; }
-  { const f = charPage; charPage = c => f(c).replace('<div class="vis"', '<div class="vis mgvis"').replace(/(<span class="bign">)/, `<div class="mgbg" aria-hidden="true">${focus(90, .4)}<span class="mgtone"></span>${flowers(LITE ? 3 : 6)}${calmG ? '' : sparks(LITE ? 6 : 10)}</div>$1`).replace(/(<div class="info"[^>]*>)/, `$1<span class="mgno" aria-hidden="true">CHARACTER FILE</span>`); }
+  { const f = charPage; charPage = c => f(c).replace('<div class="vis"', '<div class="vis mgvis"').replace(/(<span class="bign">)/, `${chicBg(LITE ? 4 : 7, 'CHARACTER FILE ✦ ' + (c.en || c.name || ''))}$1`).replace(/(<div class="info"[^>]*>)/, `$1<span class="mgno" aria-hidden="true">CHARACTER FILE</span>`); }
   { const f = cc; cc = c => f(c).replace('<span class="dots"></span>', `<span class="mgcb" aria-hidden="true">${focus(36, .55)}</span><i class="mgsp c1" aria-hidden="true"></i><i class="mgsp c2" aria-hidden="true"></i>`); }
 
   /* ページ切り替え：集中線とオノマトペ（白く光らせない） */
   const ld = document.createElement('div'); ld.id = 'mgld'; ld.setAttribute('aria-hidden', 'true');
-  ld.innerHTML = `<i class="pg"></i>${focus(120, .3)}<b class="sfx"></b><i class="mgsp a"></i><i class="mgsp b"></i><i class="mgsp c"></i>`;
+  ld.innerHTML = '<i class="pg"></i>' + [1, 2, 3, 4, 5].map(n => `<i class="km k${n}"><i class="mgsp"></i></i>`).join('');
   document.body.appendChild(ld);
   pageFx = (t, app) => {
     if (calmG) return;
-    if (!LITE) { ld.querySelector('.sfx').textContent = SFX[Math.floor(Math.random() * SFX.length)];
-      ld.classList.remove('go'); void ld.offsetWidth; ld.classList.add('go');
-      setTimeout(() => { try { sfx([[88, .05], [93, .05], [100, .12]], 'sine'); } catch (x) {} }, 180); }
-    app.animate(LITE ? [{opacity: 0}, {opacity: 1}] : [{opacity: 0}, {opacity: 0, offset: .45}, {opacity: 1}], {duration: LITE ? 350 : 950, easing: 'ease-out'});
+    if (!LITE) { ld.classList.remove('go'); void ld.offsetWidth; ld.classList.add('go');
+      [0, 90, 180, 270, 360].forEach((t, i) => setTimeout(() => { try { sfx([[84 + i * 2, .03]], 'sine'); } catch (x) {} }, t)); }
+    app.animate(LITE ? [{opacity: 0}, {opacity: 1}] : [{opacity: 0}, {opacity: 0, offset: .52}, {opacity: 1}], {duration: LITE ? 350 : 1150, easing: 'ease-out'});
   };
   { const f = specialFx; specialFx = (h, w, app) => { if (isX(h)) return f(h, w, app); lastWorld = w ? w.id : null; return false; }; }
   auApply = () => { R.classList.remove('abyssui'); try { auFx(false); auBg(false); auDepth(false); auWhisper(false); auCursor(false); } catch (e) {} const s = document.querySelector('.ft .ausign'); if (s) s.remove(); };

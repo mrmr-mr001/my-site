@@ -53,7 +53,77 @@
 (function () { var on = false; try { on = sessionStorage.getItem('oc-mg') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
   if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('mg'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
   document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&family=Mochiy+Pop+One&family=Parisienne&family=Rampart+One&family=Zen+Maru+Gothic:wght@500;700&display=swap"><link rel="stylesheet" href="manga.css"><script src="manga.js"><\/script>');
-  setTimeout(function () { document.documentElement.classList.add('mgok'); }, 3000); })();</script>
+  setTimeout(function () { document.documentElement.classList.add('mgok'); }, 3000); })();
+/* 純喫茶モード：検索欄に「あまやどり」で入る別の見た目。見た目は kissa.css / kissa.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-kf') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('kf'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Shippori+Mincho+B1:wght@600;700&family=Zen+Old+Mincho:wght@400;600&family=Yellowtail&display=swap"><link rel="stylesheet" href="kissa.css"><script src="kissa.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('kfok'); }, 3000); })();
+/* 監視カメラモード：検索欄に「かんし」で入る別の見た目。見た目は cctv.css / cctv.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-kc') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('kc'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Special+Elite&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap"><link rel="stylesheet" href="cctv.css"><script src="cctv.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('kcok'); }, 3000); })();
+/* 夢かわモード：検索欄に「ゆめかわ」で入る別の見た目。見た目は yume.css / yume.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-yk') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('yk'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Hachi+Maru+Pop&family=Zen+Maru+Gothic:wght@500;700&display=swap"><link rel="stylesheet" href="yume.css"><script src="yume.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('ykok'); }, 3000); })();
+/* 聖堂モード：検索欄に「ステンドグラス」で入る別の見た目。見た目は church.css / church.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-gc') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('gc'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=UnifrakturMaguntia&family=Shippori+Mincho+B1:wght@600;700&family=Zen+Old+Mincho:wght@400;600&display=swap"><link rel="stylesheet" href="church.css"><script src="church.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('gcok'); }, 3000); })();
+/* ガラケーモード：検索欄に「ガラケー」で入る別の見た目。見た目は garake.css / garake.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-gk') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('gk'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Mochiy+Pop+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap"><link rel="stylesheet" href="garake.css"><script src="garake.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('gkok'); }, 3000); })();
+/* 夢の中モード：検索欄に「ドリームコア」で入る別の見た目。見た目は dream.css / dream.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-dm') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('dm'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap"><link rel="stylesheet" href="dream.css"><script src="dream.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('dmok'); }, 3000); })();
+/* 空港モード：検索欄に「くうこう」で入る別の見た目。見た目は airport.css / airport.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-ap') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('ap'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@600&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap"><link rel="stylesheet" href="airport.css"><script src="airport.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('apok'); }, 3000); })();
+/* 古のホームページモード：検索欄に「ホームページ」で入る別の見た目。見た目は oldweb.css / oldweb.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-os') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('os'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Mochiy+Pop+One&display=swap"><link rel="stylesheet" href="oldweb.css"><script src="oldweb.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('osok'); }, 3000); })();
+/* 掲示板モード：検索欄に「けいじばん」で入る別の見た目。見た目は bbs.css / bbs.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-bb') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('bb'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap"><link rel="stylesheet" href="bbs.css"><script src="bbs.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('bbok'); }, 3000); })();
+/* 動画サイトモード：検索欄に「どうが」で入る別の見た目。見た目は nico.css / nico.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-nv') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('nv'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap"><link rel="stylesheet" href="nico.css"><script src="nico.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('nvok'); }, 3000); })();
+/* メッセンジャーモード：検索欄に「チャット」で入る別の見た目。見た目は messenger.css / messenger.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-ky') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('ky'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap"><link rel="stylesheet" href="messenger.css"><script src="messenger.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('kyok'); }, 3000); })();
+/* 古いOSモード：検索欄に「古いOS」で入る別の見た目。見た目は retroos.css / retroos.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-pc') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('pc'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=DotGothic16&display=swap"><link rel="stylesheet" href="retroos.css"><script src="retroos.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('pcok'); }, 3000); })();
+/* 文字放送モード：検索欄に「文字放送」で入る別の見た目。見た目は teletext.css / teletext.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-te') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('te'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"><link rel="stylesheet" href="teletext.css"><script src="teletext.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('teok'); }, 3000); })();
+/* ターミナルモード：検索欄に「ターミナル」で入る別の見た目。見た目は terminal.css / terminal.js */
+(function () { var on = false; try { on = sessionStorage.getItem('oc-kt') === '1' && !['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te'].some(function (k) { return sessionStorage.getItem(k) === '1'; }); } catch (e) {}
+  if (!on || window.OC_SIMPLE) return; document.documentElement.classList.add('kt'); try { sessionStorage.removeItem('oc-retro'); } catch (e) {}
+  document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap"><link rel="stylesheet" href="terminal.css"><script src="terminal.js"><\/script>');
+  setTimeout(function () { document.documentElement.classList.add('ktok'); }, 3000); })();</script>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="googlebot" content="noindex, nofollow, noimageindex">
 <title>OC ARCHIVE</title>
@@ -121,8 +191,15 @@ a{color:inherit}img{max-width:100%}button{font:inherit;color:inherit}
 .menu{position:fixed;inset:0;z-index:30;background:var(--bg);padding:90px max(8vw,24px) 40px;display:flex;flex-direction:column;justify-content:center;transform:translateY(-102%);transition:transform .5s cubic-bezier(.7,0,.2,1);overflow:auto}
 .menu.on{transform:none}
 /* 見た目モード中：検索欄と表示切り替えの、元の細い枠を消す（モード側の枠と二重に見えるため） */
-html:is(.cy,.cn,.aq,.sp,.nk,.mu,.sk,.lm,.mg):not(.cyx):not(.cnx):not(.aqx):not(.spx):not(.nkx):not(.mux):not(.skx):not(.lmx):not(.mgx) .srch input{border:0!important;box-shadow:none!important;outline-offset:-2px;border-radius:inherit!important;background:none!important}
-html:is(.cy,.cn,.aq,.sp,.nk,.mu,.sk,.lm,.mg):not(.cyx):not(.cnx):not(.aqx):not(.spx):not(.nkx):not(.mux):not(.skx):not(.lmx):not(.mgx) .vw{border:0!important;background:none!important;box-shadow:none!important;padding:0!important;gap:6px}
+html:is(.cy,.cn,.aq,.sp,.nk,.mu,.sk,.lm,.mg,.kf,.kc,.yk,.gc,.gk,.dm,.ap,.os,.bb,.nv,.ky,.pc,.te,.kt):not(.cyx):not(.cnx):not(.aqx):not(.spx):not(.nkx):not(.mux):not(.skx):not(.lmx):not(.mgx):not(.kfx):not(.kcx):not(.ykx):not(.gcx):not(.gkx):not(.dmx):not(.apx):not(.osx):not(.bbx):not(.nvx):not(.kyx):not(.pcx):not(.tex):not(.ktx) .srch input{border:0!important;box-shadow:none!important;outline-offset:-2px;border-radius:inherit!important;background:none!important}
+/* キャラページ上の世界タブ：はみ出したとき、左はしが切れないように（どのモードでも） */
+html:is(.cy,.cn,.aq,.sp,.nk,.mu,.sk,.lm,.mg,.kf,.kc,.yk,.gc,.gk,.dm,.ap,.os,.bb,.nv,.ky,.pc,.te,.kt) .cs .tabs{justify-content:safe center!important}
+/* 誕生日・季節のお知らせは、どのモードでも区画の枠に入れず、そのまま横いっぱいに出す */
+:is(.cnp,.aqp,.spp,.nkpaw,.mup,.skp,.lmw,.mgp,.kfp,.kcp,.ykp,.gcp,.gkp,.dmp,.app,.osp,.bbp,.nvp,.kyp,.pcp,.tep,.ktp):has(>.ssn,>.bday){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;clip-path:none!important;outline:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+:is(.cnp,.aqp,.spp,.nkpaw,.mup,.skp,.lmw,.mgp,.kfp,.kcp,.ykp,.gcp,.gkp,.dmp,.app,.osp,.bbp,.nvp,.kyp,.pcp,.tep,.ktp):has(>.ssn,>.bday)::before,:is(.cnp,.aqp,.spp,.nkpaw,.mup,.skp,.lmw,.mgp,.kfp,.kcp,.ykp,.gcp,.gkp,.dmp,.app,.osp,.bbp,.nvp,.kyp,.pcp,.tep,.ktp):has(>.ssn,>.bday)::after{display:none!important}
+:is(.cnp,.aqp,.spp,.nkpaw,.mup,.skp,.lmw,.mgp,.kfp,.kcp,.ykp,.gcp,.gkp,.dmp,.app,.osp,.bbp,.nvp,.kyp,.pcp,.tep,.ktp):has(>.ssn,>.bday)>:not(.ssn):not(.bday){display:none!important}
+:is(.cnp,.aqp,.spp,.nkpaw,.mup,.skp,.lmw,.mgp,.kfp,.kcp,.ykp,.gcp,.gkp,.dmp,.app,.osp,.bbp,.nvp,.kyp,.pcp,.tep,.ktp)>:is(.ssn,.bday){margin-left:0!important;margin-right:0!important}
+html:is(.cy,.cn,.aq,.sp,.nk,.mu,.sk,.lm,.mg,.kf,.kc,.yk,.gc,.gk,.dm,.ap,.os,.bb,.nv,.ky,.pc,.te,.kt):not(.cyx):not(.cnx):not(.aqx):not(.spx):not(.nkx):not(.mux):not(.skx):not(.lmx):not(.mgx):not(.kfx):not(.kcx):not(.ykx):not(.gcx):not(.gkx):not(.dmx):not(.apx):not(.osx):not(.bbx):not(.nvx):not(.kyx):not(.pcx):not(.tex):not(.ktx) .vw{border:0!important;background:none!important;box-shadow:none!important;padding:0!important;gap:6px}
 /* メニューは見出しバーより上に出す。項目が多くて画面からはみ出しても、上の項目が切れないようにする。閉じるボタンは画面の右上に固定 */
 .menu{z-index:220!important;justify-content:flex-start!important}
 #mlinks{margin-top:auto;margin-bottom:auto}
@@ -1164,7 +1241,7 @@ html.gold:not(.ura):not(.ushi) ::selection{background:#e2bd62;color:#fff}
 /* ===== 軽量モード（スマホは自動でON） ===== */
 html.lite #bgfx{animation:none!important}
 html.lite .hd.solid{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
-html.lite:not(.cy):not(.cn):not(.aq):not(.sp):not(.nk):not(.mu):not(.sk):not(.lm):not(.mg) .hd.solid{background:color-mix(in srgb,var(--bg) 96%,transparent)!important}
+html.lite:not(.cy):not(.cn):not(.aq):not(.sp):not(.nk):not(.mu):not(.sk):not(.lm):not(.mg):not(.kf):not(.kc):not(.yk):not(.gc):not(.gk):not(.dm):not(.ap):not(.os):not(.bb):not(.nv):not(.ky):not(.pc):not(.te):not(.kt) .hd.solid{background:color-mix(in srgb,var(--bg) 96%,transparent)!important}
 html.lite #embers{mix-blend-mode:normal!important;opacity:.75}
 html.lite #sky{mix-blend-mode:normal!important;opacity:.6}
 html.lite .vis .fg,html.lite .kvf .fg,html.lite .today .tv .fg{filter:none!important}
@@ -2390,6 +2467,148 @@ html.abyssui:not(.ura):not(.ushi) #aubase{display:block}
 @keyframes nkp1{30%{transform:scale(1.2,.85)}60%{transform:scale(.92,1.1)}}
 html.nk #ftcat{color:#fbf6ef;opacity:1}
 #ftE{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+/* ターミナルモードの出入り：起動ログが1行ずつ流れる／ログアウトして接続が切れる */
+.ktov{position:fixed;inset:0;z-index:300;display:grid;align-items:start;background:#020402;animation:kfovin .25s ease both;font-family:"BIZ UDGothic",Consolas,monospace;color:#c8ffd8;padding:12vh 8vw}
+.ktov .w{display:grid;gap:2px;font-size:15px}
+.ktov p{margin:0;opacity:0;animation:ktovl .01s var(--d) forwards;white-space:pre}
+.ktov p b{color:#41ff7a;font-weight:400}
+.ktov .c i{display:inline-block;width:.6em;height:1.1em;vertical-align:-3px;background:#41ff7a;animation:ktbl2 1s steps(1) infinite}
+@keyframes ktovl{to{opacity:1}}
+@keyframes ktbl2{50%{opacity:0}}
+/* 文字放送モードの出入り：入るときは受信中の文字、出るときはブラウン管が横一本の線になって消える */
+.teov{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:#000;animation:kfovin .3s ease both;font-family:"DotGothic16",monospace;color:#f2f2f2}
+.teov .w{width:min(520px,90vw)}
+.teov .h{display:flex;gap:16px;margin:0 0 30px;font-size:16px}
+.teov .h span{color:#3cf6ff}
+.teov .m{margin:0;color:#ffe93a;font-size:20px}
+.teov .m i{font-style:normal;animation:teovd 1.2s steps(1) infinite}
+.teov .m i:nth-child(2){animation-delay:.3s}.teov .m i:nth-child(3){animation-delay:.6s}
+@keyframes teovd{0%{opacity:0}50%{opacity:1}}
+.teov.off .w{width:100vw;height:100vh;display:grid;place-items:center}
+.teov.off .ln{display:block;width:100%;height:100%;background:radial-gradient(ellipse at center,#9aa4b0,#3a4048 60%,#0a0c10);opacity:.55;animation:teoff 1.1s ease-in forwards}
+@keyframes teoff{0%{transform:scale(1,1)}40%{transform:scale(1,.006);opacity:.6}75%{transform:scale(.25,.006);opacity:.5}100%{transform:scale(0,0);opacity:0}}
+/* 古いOSモードの出入り：黒い画面に、起動中の文字と流れるバー */
+.pcov{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:#000;animation:kfovin .4s ease both;font-family:"BIZ UDPGothic",sans-serif;color:#c0c0c0}
+.pcov .w{display:grid;justify-items:center;gap:14px;width:min(360px,86vw)}
+.pcov .t{margin:0;font:700 26px/1 sans-serif;color:#d8d8d8;letter-spacing:.02em}
+.pcov .t small{font-size:15px;color:#4080ff;font-style:italic}
+.pcov .m{margin:0;font-size:13px;color:#909090}
+.pcov .pb{width:100%;height:6px;overflow:hidden;background:#101010;border:1px solid #303030}
+.pcov .pb u{display:block;width:30%;height:100%;background:linear-gradient(90deg,transparent,#2050c0,#4080ff,#2050c0,transparent);animation:pcovb 1.2s linear infinite}
+@keyframes pcovb{from{transform:translateX(-110%)}to{transform:translateX(340%)}}
+/* メッセンジャーモードの出入り：サインイン中の小さな窓 */
+.kyov{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:linear-gradient(180deg,#2f6fcf,#7fb0ee 60%,#a9d0f5);animation:kfovin .3s ease both;font-family:"BIZ UDPGothic",sans-serif}
+.kyov .w{width:min(300px,86vw);border:3px solid #0a46c4;border-top:0;border-radius:8px 8px 0 0;background:#fff;box-shadow:2px 4px 14px rgba(0,20,80,.35);overflow:hidden}
+.kyov .t{margin:0;padding:5px 10px;background:linear-gradient(180deg,#3d8cf7,#0a46c4 50%,#0a3a9e);color:#fff;font:700 13px sans-serif}
+.kyov .b{display:grid;justify-items:center;gap:10px;padding:22px 16px;background:linear-gradient(180deg,#fff,#dbe8fb);font-size:13px;color:#1b2a3a}
+.kyov .b p{margin:0}
+.kyov .ic{position:relative;width:46px;height:40px}
+.kyov .ic i{position:absolute;top:10px;width:20px;height:26px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,#5fd35f,#2f9a2f);animation:kyic .7s ease-in-out infinite alternate}
+.kyov .ic i:last-child{right:0;background:linear-gradient(180deg,#3d8cf7,#0a46c4);animation-delay:-.35s}
+.kyov .ic i::before{content:"";position:absolute;left:4px;top:-12px;width:12px;height:12px;border-radius:50%;background:inherit}
+@keyframes kyic{to{transform:translateY(-4px)}}
+.kyov .pb{width:80%;height:10px;border:1px solid #7f9db9;background:#fff;overflow:hidden}
+.kyov .pb u{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#3fae3f 0 8px,#fff 8px 10px);animation:kyovb 1.6s steps(10,end) forwards}
+@keyframes kyovb{to{width:100%}}
+/* 動画サイトモードの出入り：黒い再生画面に、読み込みのぐるぐる */
+.nvov{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:#e9e9e9;animation:kfovin .3s ease both;font-family:"BIZ UDPGothic",sans-serif}
+.nvov .p{display:grid;justify-items:center;align-content:center;gap:10px;width:min(560px,90vw);aspect-ratio:16/9;background:#111;border:1px solid #000;color:#fff;font-size:14px}
+.nvov .p i{width:34px;height:34px;border-radius:50%;border:4px solid rgba(255,255,255,.25);border-top-color:#fff;animation:nvspin .7s linear infinite}
+@keyframes nvspin{to{transform:rotate(360deg)}}
+.nvov .p span{width:60%;height:6px;background:#444;border-radius:3px;overflow:hidden}
+.nvov .p u{display:block;height:100%;width:0;background:#0080ff;animation:nvovb 1.6s ease forwards}
+@keyframes nvovb{to{width:100%}}
+.nvov .p small{color:#aaa}
+/* 掲示板モードの出入り：灰色の画面に、読み込み中の文字 */
+.bbov{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:#efefef;font-family:"MS PGothic","BIZ UDPGothic",sans-serif;color:#000;animation:kfovin .15s steps(1) both}
+.bbov .d{display:grid;gap:4px;padding:14px 20px;background:#fff;border:1px solid #888;text-align:center;font-size:15px}
+.bbov small{font-size:12px;color:#666}
+/* 古のホームページモードの出入り：むかしの入口ページ（ENTER／EXIT） */
+.osov{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:radial-gradient(circle,#ffc4e1 2px,transparent 2.5px) 0 0/22px 22px,#fff6fb;animation:kfovin .2s steps(2) both;font-family:"MS PGothic","BIZ UDPGothic",sans-serif;color:#4a3a4e}
+.osov .b{max-width:90vw;padding:20px 26px;background:#fff;border:6px ridge #ffb3d9;text-align:center;font-size:13px;line-height:1.9}
+.osov .t{margin:0 0 8px;font:400 clamp(22px,4vw,32px) "Mochiy Pop One",sans-serif;color:#ff5fa8}
+.osov .e{margin:10px 0 0;font-size:16px;font-weight:700;color:#0000ee}
+.osov .e u:first-child{animation:osbl 1s steps(1) infinite}
+@keyframes osbl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.osov *{animation:none!important}}
+/* 空港モードの出入り：暗いロビーに案内の文字が灯る */
+.apov{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:radial-gradient(ellipse 70% 30% at 50% 0%,rgba(140,170,210,.12),transparent 70%),#0d1014;color:#e8ecf0;animation:kfovin .5s ease both}
+.apov .b{display:grid;justify-items:center;gap:6px;padding:24px 34px;border-top:4px solid #ffc400;background:#0f1216;box-shadow:0 20px 50px rgba(0,0,0,.6);animation:kcova .8s .3s both}
+.apov small{font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.3em;color:#ffc400}
+.apov p{margin:0;font:700 clamp(18px,3.4vw,28px)/1.4 "Zen Kaku Gothic New",sans-serif;letter-spacing:.12em}
+.apov i{display:block;width:0;height:3px;background:#ffc400;animation:apovb 1.6s .5s ease forwards}
+@keyframes apovb{to{width:100%}}
+@media (prefers-reduced-motion:reduce){.apov *{animation:none!important;opacity:1!important}}
+/* 夢の中モードの出入り：まぶたがゆっくり閉じる／ひらく */
+.dmov{position:fixed;inset:0;z-index:300;overflow:hidden;background:linear-gradient(180deg,#9fbad0,#e4e2d8)}
+.dmov i{position:absolute;left:-10%;right:-10%;height:52%;background:#15171c}
+.dmov .t{top:0;border-radius:0 0 50% 50%/0 0 30% 30%;animation:dmovt 2.4s cubic-bezier(.6,0,.4,1) forwards}
+.dmov .b{bottom:0;border-radius:50% 50% 0 0/30% 30% 0 0;animation:dmovb 2.4s cubic-bezier(.6,0,.4,1) forwards}
+@keyframes dmovt{0%{transform:translateY(-100%)}45%{transform:translateY(-55%)}55%{transform:translateY(-70%)}100%{transform:translateY(0)}}
+@keyframes dmovb{0%{transform:translateY(100%)}45%{transform:translateY(55%)}55%{transform:translateY(70%)}100%{transform:translateY(0)}}
+.dmov.off{background:#15171c}
+.dmov.off .t{animation:dmovq 1.8s cubic-bezier(.6,0,.4,1) forwards;transform:translateY(0)}
+.dmov.off .b{animation:dmovr 1.8s cubic-bezier(.6,0,.4,1) forwards;transform:translateY(0)}
+@keyframes dmovq{to{transform:translateY(-100%)}}
+@keyframes dmovr{to{transform:translateY(100%)}}
+.dmov p{position:absolute;left:0;right:0;top:50%;translate:0 -50%;z-index:2;margin:0;text-align:center;font:700 clamp(20px,4vw,32px) Arial,sans-serif;color:#fff;-webkit-text-stroke:1px #000;paint-order:stroke fill;letter-spacing:.2em;animation:kcova 1s .6s both}
+@media (prefers-reduced-motion:reduce){.dmov *{animation:none!important;opacity:1!important}}
+/* ガラケーモードの出入り：ケータイがパカッとひらく */
+.gkov{position:fixed;inset:0;z-index:300;overflow:hidden;display:grid;place-items:center;align-content:center;gap:18px;background:linear-gradient(45deg,rgba(255,182,214,.25) 25%,transparent 25% 75%,rgba(255,182,214,.25) 75%) 0 0/36px 36px,#fff4f9;animation:kfovin .3s ease both;font-family:"DotGothic16",monospace;color:#3a3550}
+.gkov .p{width:180px;padding:18px 12px 16px;border-radius:30px 30px 12px 12px;background:linear-gradient(135deg,#ffd0e4,#ff9cc6 45%,#f582b5);box-shadow:0 10px 24px rgba(200,80,140,.3);transform-origin:50% 100%;animation:gkovp .7s .2s cubic-bezier(.3,1.4,.5,1) both}
+.gkov.off .p{animation:gkovq .6s .5s ease-in both}
+@keyframes gkovp{from{transform:perspective(500px) rotateX(-100deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes gkovq{to{transform:perspective(500px) rotateX(-100deg);opacity:0}}
+.gkov .s{display:grid;place-items:center;align-content:center;gap:4px;aspect-ratio:3/4;border-radius:4px;background:linear-gradient(180deg,#fff,#ffd6e9);box-shadow:0 0 0 5px #2a2535}
+.gkov .s b{font-weight:400;font-size:20px;color:#ff5fa2}
+.gkov .s small{font-size:11px}
+.gkov .t{margin:0;font-size:18px;letter-spacing:.2em;animation:kcova .4s .4s both}
+@media (prefers-reduced-motion:reduce){.gkov *{animation:none!important;opacity:1!important}}
+/* 聖堂モードの出入り：暗がりに色ガラスが一枚ずつ灯る（まぶしくしない） */
+.gcov{position:fixed;inset:0;z-index:300;overflow:hidden;background:#0b0a10;color:#e9e2d0;animation:kfovin .6s ease both}
+.gcov .w{position:absolute;left:50%;top:50%;width:min(44vw,300px);aspect-ratio:3/4.4;translate:-50% -56%;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;padding:3px;background:#0c0a10;border-radius:999px 999px 4px 4px/45% 45% 4px 4px;overflow:hidden;box-shadow:0 0 0 2px #3a2f22,0 0 0 3px #c9a75a}
+.gcov .w i{background:var(--c);opacity:0;filter:brightness(.75);animation:gcovp .5s var(--d) ease forwards}
+@keyframes gcovp{to{opacity:.85}}
+.gcov.off .w i{opacity:.85;animation:gcovq .5s var(--d) ease forwards}
+@keyframes gcovq{to{opacity:0}}
+.gcov .t{position:absolute;left:0;right:0;top:calc(50% + min(36vw,240px));text-align:center;animation:kcova 1s .9s both}
+.gcov .t p{margin:0;font:600 clamp(18px,3.4vw,28px)/1.4 "Shippori Mincho B1",serif;letter-spacing:.24em;color:#e7cf8f}
+.gcov .t small{display:block;margin-top:6px;font:600 12px "Cinzel",serif;letter-spacing:.4em;color:#a99f8a}
+@media (prefers-reduced-motion:reduce){.gcov *{animation:none!important;opacity:1!important}}
+/* 夢かわモードの出入り：パステルの空に♡と☆（ゆっくり、まぶしくしない） */
+.ykov{position:fixed;inset:0;z-index:300;overflow:hidden;color:#6b5a86;animation:kfovin .8s ease both}
+.ykov .g{position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 25% 25%,#f4c9e2,transparent 70%),radial-gradient(ellipse 55% 50% at 80% 30%,#d3c4f5,transparent 70%),radial-gradient(ellipse 60% 50% at 60% 85%,#bfe6e0,transparent 70%),#ecdcf2}
+.ykov .s{position:absolute;left:var(--x);top:var(--y);font:700 var(--s)/1 sans-serif;font-style:normal;color:#fff;text-shadow:0 0 8px rgba(255,150,210,.7);animation:ykovs 2s var(--d) ease-in-out infinite;opacity:0}
+@keyframes ykovs{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:1;transform:scale(1)}}
+.ykov .t{position:absolute;left:0;right:0;top:50%;translate:0 -50%;text-align:center;animation:kcova 1s .4s both}
+.ykov .t p{margin:0;font:400 clamp(26px,5vw,44px)/1.4 "Hachi Maru Pop",sans-serif;letter-spacing:.1em;color:#7a5a96;text-shadow:0 2px 0 #fff}
+.ykov .t small{display:block;margin-top:8px;font:700 14px "Comfortaa",sans-serif;letter-spacing:.24em;color:#b07ac8}
+@media (prefers-reduced-motion:reduce){.ykov *{animation:none!important;opacity:1!important}}
+/* 監視カメラモードの出入り：暗いモニターに信号が入る（明るくしない） */
+.kcov{position:fixed;inset:0;z-index:300;overflow:hidden;background:#050606;color:#cfdcd2;font-family:"Share Tech Mono",ui-monospace,monospace;animation:kfovin .3s steps(3) both}
+.kcov .nz{position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px);animation:kcovnz .2s steps(2) infinite}
+@keyframes kcovnz{50%{transform:translateY(2px)}}
+.kcovt{position:absolute;left:0;right:0;top:50%;translate:0 -50%;text-align:center;letter-spacing:.24em}
+.kcovt p{margin:8px 0;opacity:0}
+.kcovt .a{font-size:clamp(22px,4vw,34px);color:rgba(207,220,210,.75);animation:kcova .6s steps(2) .2s both}
+.kcovt .b{font-size:14px;color:rgba(125,255,176,.75);animation:kcova .6s steps(3) .9s both}
+.kcovt .c{font-size:16px;color:#ffb3ad;animation:kcova .4s steps(2) 1.6s both}
+.kcovt .c i{display:inline-block;width:10px;height:10px;margin-right:8px;border-radius:50%;background:#ff5a52}
+@keyframes kcova{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.kcov *{animation:none!important;opacity:1!important}}
+/* 純喫茶モードの出入り：雨の夜、あたたかい灯りがともる */
+.kfov{position:fixed;inset:0;z-index:300;overflow:hidden;background:radial-gradient(ellipse at 50% 120%,#2a1a12,#0c0f16 70%);animation:kfovin .5s ease both;color:#f3e3c4}
+@keyframes kfovin{from{opacity:0}to{opacity:1}}
+.kfovr i{position:absolute;top:-120px;width:1px;height:var(--h);background:linear-gradient(180deg,transparent,rgba(190,205,225,.55));animation:kfovrain var(--t) var(--d) linear infinite}
+@keyframes kfovrain{to{transform:translateY(calc(100vh + 160px))}}
+.kfovl{position:absolute;left:50%;top:50%;width:min(80vw,640px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,190,110,.42),rgba(240,150,70,.14) 45%,transparent 70%);animation:kfovl 1.6s .4s ease-out both}
+.kfov.off .kfovl{animation:kfovl 1s ease-out reverse both}
+@keyframes kfovl{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.kfovt{position:absolute;left:0;right:0;top:50%;translate:0 -50%;text-align:center;animation:kfovt 1s .7s ease both}
+.kfovt p{margin:0;font:600 clamp(26px,5vw,44px)/1.4 "Shippori Mincho B1",serif;letter-spacing:.3em;color:#f8e4bd;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.kfovt small{display:block;margin-top:10px;font:italic 400 clamp(14px,2vw,18px) "Playfair Display",serif;letter-spacing:.2em;color:#c9b090}
+@keyframes kfovt{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.kfov *{animation:none!important}}
 /* 少女漫画モードの出入り：集中線とオノマトペ */
 .mgov{position:fixed;inset:0;z-index:300;overflow:hidden;background:#fffdfb;animation:mgovin .35s ease both;color:#1b1a1d}
 @keyframes mgovin{from{opacity:0}to{opacity:1}}
@@ -2999,6 +3218,20 @@ const ACHS = [
   ['sakura', '花守り', '桜の間に招かれた', 'ひらりと舞う花びらを、つかまえて……'],
   ['liminal', 'どこでもない場所', '境界の向こうに迷いこんだ', 'アドレスの最後に、どこでもない場所の名前を……'],
   ['manga', 'ヒロイン', '少女漫画の世界に入りこんだ', '2本の指で、そっとタップ……'],
+  ['kissa', '雨やどり', '雨の夜の純喫茶に入った', '検索欄に、雨の日にすることを……'],
+  ['cctv', '目撃者', '監視カメラの映像を見た', '検索欄に、こっそり見張ることを……'],
+  ['yume', 'ゆめみる子', '夢かわの世界に迷いこんだ', '検索欄に、ふわふわの言葉を……'],
+  ['church', '祈る人', 'ステンドグラスの聖堂に入った', '検索欄に、祈りの場所を……'],
+  ['garake', 'パケ放題', 'ガラケーの画面をひらいた', '検索欄に、平成の電話を……'],
+  ['dreamcore', 'まどろみ', '夢の中に迷いこんだ', '検索欄に、まどろむ言葉を……'],
+  ['airport', '乗り継ぎ客', '深夜の空港にたどり着いた', '検索欄に、旅立つ場所を……'],
+  ['homepage', 'キリ番ゲッター', '平成の個人サイトに来た', '検索欄に、昔のサイトの言葉を……'],
+  ['bbs', '名無しさん', '掲示板をひらいた', '検索欄に、スレの言葉を……'],
+  ['nico', 'うぽつ', '動画サイトで再生した', '検索欄に、動画の言葉を……'],
+  ['messenger', 'オンライン', 'メッセンジャーにサインインした', '検索欄に、チャットの言葉を……'],
+  ['retroos', '起動しました', '古いOSを起動した', '検索欄に、古いパソコンの言葉を……'],
+  ['teletext', '深夜放送', '文字放送を受信した', '検索欄に、テレビの言葉を……'],
+  ['terminal', 'root', 'ターミナルにログインした', '検索欄に、黒い画面の言葉を……'],
   ['word', 'ひみつの言葉', '秘密の言葉で検索した', '検索窓に、気持ちを打ち込む'],
   ['shadow', 'こっち側', '診断で、いないはずの子が出た', 'いちばん最後の答えだけを'],
   ['pair', 'ふたりだけの', '特別な組み合わせを比べた', 'あのふたりを、並べてみる'],
@@ -3269,6 +3502,63 @@ const TRACKS = {
   manga: {name: 'ときめきのオルゴール', spb: .3, chords: [[48, 55, 60, 64, 67], [45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [43, 50, 55, 59, 62]], arp: [0, 2, 4, 3, 2, 4, 3, 1], arpInst: 'box', arpVol: .06,
     hit: {steps: [0], inst: 'pad', vol: .015, len: 2.4},
     mel: [79, 0, 77, 76, 77, 0, 72, 0, 74, 0, 76, 77, 79, 0, 0, 0, 81, 0, 79, 77, 76, 0, 74, 0, 72, 0, 0, 0, 0, 0, 0, 0], melInst: 'bell', melVol: .035},
+  /* 純喫茶モード：雨音まじりの、エレピのジャズ */
+  kissa: {name: '雨音とブレンド', spb: .34, chords: [[50, 53, 57, 60, 64], [43, 53, 59, 62, 64], [48, 52, 55, 59, 62], [45, 49, 55, 58, 61]], arp: [0, 2, 4, 3, -1, 2, -1, 1], arpInst: 'epiano', arpVol: .045, drop: .22,
+    bass: {steps: [0, 2, 4, 6], notes: [[38, 41, 45, 48], [31, 35, 38, 40], [36, 40, 43, 47], [33, 37, 40, 43]]},
+    hit: {steps: [0], inst: 'pad', vol: .012, len: 2.6},
+    mel: [76, 0, 0, 74, 72, 0, 69, 0, 0, 0, 71, 0, 74, 0, 0, 0, 72, 0, 0, 0, 71, 0, 67, 0, 69, 0, 0, 0, 0, 0, 0, 0], melInst: 'epiano', melVol: .05},
+  /* 監視カメラモード：監視室の低いうなりと、ときどき鳴る電子音 */
+  cctv: {name: '監視室の夜', spb: .5, chords: [[38, 45, 50, 53], [36, 43, 48, 51], [34, 41, 46, 50], [33, 40, 45, 48]], arp: [-1, -1, 3, -1, -1, -1, 2, -1], arpInst: 'glass', arpVol: .03,
+    hit: {steps: [0], inst: 'pad', vol: .022, len: 3.8},
+    mel: [88, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 88, 0, 88, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], melInst: 'bell', melVol: .018},
+  /* 夢かわモード：オルゴールとベルの、きらきらした子守歌 */
+  yume: {name: 'ゆめいろオルゴール', spb: .32, chords: [[53, 60, 64, 69, 72], [50, 57, 62, 65, 69], [46, 53, 58, 62, 65], [48, 55, 60, 64, 67]], arp: [0, 2, 4, 3, 1, 4, 2, 3], arpInst: 'box', arpVol: .055, twinkle: .16,
+    hit: {steps: [0], inst: 'pad', vol: .016, len: 2.6},
+    mel: [84, 0, 81, 0, 79, 0, 81, 0, 77, 0, 0, 0, 79, 0, 81, 0, 84, 0, 86, 0, 84, 0, 81, 0, 79, 0, 0, 0, 0, 0, 0, 0], melInst: 'bell', melVol: .04},
+  /* 聖堂モード：オルガンのような長い和音と、遠い鐘 */
+  church: {name: '聖堂の残響', spb: .56, chords: [[38, 50, 57, 62, 65], [34, 46, 53, 58, 62], [36, 48, 55, 60, 64], [33, 45, 52, 57, 61]], arp: [-1, -1, -1, -1, 4, -1, -1, -1], arpInst: 'bell', arpVol: .03,
+    hit: {steps: [0], inst: 'pad', vol: .03, len: 4.2},
+    mel: [74, 0, 0, 0, 72, 0, 74, 0, 77, 0, 0, 0, 76, 0, 74, 0, 72, 0, 0, 0, 70, 0, 69, 0, 69, 0, 0, 0, 0, 0, 0, 0], melInst: 'pad', melVol: .035, melLen: 1.4},
+  /* ガラケーモード：16和音の着メロみたいな、ピコピコした曲 */
+  garake: {name: '着メロ♪だいすき', spb: .19, chords: [[48, 55, 60, 64], [45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59]], arp: [0, 2, 1, 3, 0, 2, 1, 3], arpInst: 'chip', arpVol: .022,
+    bass: {steps: [0, 4], notes: [[36, 43], [33, 40], [29, 36], [31, 38]]},
+    mel: [76, 0, 79, 0, 84, 0, 83, 81, 79, 0, 76, 0, 77, 0, 79, 0, 81, 0, 77, 0, 76, 0, 74, 0, 72, 0, 74, 0, 76, 0, 0, 0], melInst: 'chip', melVol: .035},
+  /* 夢の中モード：ゆらいだオルゴールと、遠くでしたたる音 */
+  dreamcore: {name: 'まどろみの残響', spb: .5, detune: true, drop: .1, chords: [[48, 55, 59, 64, 67], [45, 52, 55, 60, 64], [41, 48, 52, 57, 60], [43, 50, 53, 59, 62]], arp: [0, 2, 4, -1, 3, -1, 2, -1], arpInst: 'box', arpVol: .04,
+    hit: {steps: [0], inst: 'pad', vol: .02, len: 3.6},
+    mel: [79, 0, 0, 0, 76, 0, 0, 0, 74, 0, 0, 0, 72, 0, 0, 0, 76, 0, 0, 0, 74, 0, 0, 0, 71, 0, 0, 0, 0, 0, 0, 0], melInst: 'glass', melVol: .03},
+  /* 空港モード：夜のラウンジに流れる、静かなエレピ */
+  airport: {name: '夜間便ラウンジ', spb: .42, chords: [[41, 52, 57, 60, 64], [43, 53, 58, 62, 65], [45, 55, 60, 64, 67], [40, 50, 55, 59, 62]], arp: [0, 2, 4, -1, 3, -1, 2, -1], arpInst: 'epiano', arpVol: .04,
+    hit: {steps: [0], inst: 'pad', vol: .018, len: 3.2},
+    mel: [76, 0, 0, 0, 74, 0, 72, 0, 0, 0, 74, 0, 0, 0, 0, 0, 79, 0, 0, 0, 77, 0, 76, 0, 74, 0, 0, 0, 0, 0, 0, 0], melInst: 'glass', melVol: .03},
+  /* 古のホームページモード：個人サイトのMIDIみたいな、のどかな曲 */
+  homepage: {name: 'トップページのMIDI', spb: .26, chords: [[48, 55, 60, 64], [53, 57, 60, 65], [55, 59, 62, 67], [48, 55, 60, 64]], arp: [0, 2, 1, 3, 0, 2, 1, 3], arpInst: 'pluck', arpVol: .05,
+    bass: {steps: [0, 4], notes: [[36, 43], [41, 48], [43, 50], [36, 43]]},
+    mel: [72, 0, 74, 76, 77, 0, 76, 74, 72, 0, 0, 0, 79, 0, 77, 76, 74, 0, 72, 74, 76, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 0], melInst: 'bell', melVol: .05},
+  /* 掲示板モード：深夜にスレを眺めているときの、静かなエレピ */
+  bbs: {name: '深夜のスレ', spb: .4, chords: [[45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [43, 50, 55, 59, 62], [40, 47, 52, 55, 59]], arp: [0, -1, 2, -1, 3, -1, 2, -1], arpInst: 'epiano', arpVol: .04,
+    hit: {steps: [0], inst: 'pad', vol: .012, len: 2.8},
+    mel: [76, 0, 0, 0, 72, 0, 0, 0, 74, 0, 0, 0, 71, 0, 0, 0, 72, 0, 0, 0, 69, 0, 0, 0, 71, 0, 0, 0, 0, 0, 0, 0], melInst: 'bell', melVol: .025},
+  /* 動画サイトモード：紹介動画のうしろで流れる、明るいピコピコ */
+  nico: {name: 'うちの子紹介BGM', spb: .2, chords: [[48, 55, 60, 64], [45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59]], arp: [0, 2, 1, 3, 0, 2, 1, 3], arpInst: 'pluck', arpVol: .045,
+    bass: {steps: [0, 2, 4, 6], notes: [[36, 48, 36, 48], [33, 45, 33, 45], [29, 41, 29, 41], [31, 43, 31, 43]]}, drum: [2, 6],
+    mel: [76, 0, 79, 0, 81, 0, 79, 76, 74, 0, 76, 0, 72, 0, 0, 0, 74, 0, 76, 0, 79, 0, 81, 0, 84, 0, 81, 0, 79, 0, 0, 0], melInst: 'chip', melVol: .03},
+  /* メッセンジャーモード：パソコンの前でぼんやりしている夜の、やわらかいエレピ */
+  messenger: {name: 'オンラインの夜', spb: .32, chords: [[48, 55, 59, 64], [45, 52, 55, 60], [41, 48, 52, 57], [43, 50, 53, 59]], arp: [0, 2, 3, 1, 0, 2, 3, 1], arpInst: 'epiano', arpVol: .04,
+    hit: {steps: [0], inst: 'pad', vol: .014, len: 2.4},
+    mel: [79, 0, 0, 76, 0, 0, 72, 0, 74, 0, 76, 0, 0, 0, 0, 0, 77, 0, 0, 74, 0, 0, 71, 0, 72, 0, 0, 0, 0, 0, 0, 0], melInst: 'glass', melVol: .03},
+  /* 古いOSモード：ブラウン管の前で聴いた、内蔵音源みたいな素朴な曲 */
+  retroos: {name: 'デスクトップの午後', spb: .3, chords: [[48, 52, 55, 60], [53, 57, 60, 65], [50, 53, 57, 62], [43, 47, 50, 55]], arp: [0, 1, 2, 3, 2, 1, 0, 2], arpInst: 'chip', arpVol: .028,
+    hit: {steps: [0, 4], inst: 'pad', vol: .012, len: 1.6},
+    mel: [72, 0, 74, 0, 76, 0, 79, 0, 77, 0, 76, 0, 74, 0, 0, 0, 72, 0, 74, 0, 76, 0, 74, 0, 72, 0, 71, 0, 72, 0, 0, 0], melInst: 'glass', melVol: .026},
+  /* 文字放送モード：深夜、天気予報のあとに流れていそうな、ゆるいエレピとベース */
+  teletext: {name: '深夜の文字放送', spb: .34, chords: [[50, 57, 60, 65], [55, 59, 62, 65], [48, 55, 59, 64], [45, 52, 57, 60]], arp: [0, 2, 1, 3, 0, 2, 1, 3], arpInst: 'epiano', arpVol: .03,
+    hit: {steps: [0], inst: 'pad', vol: .014, len: 2.4},
+    mel: [74, 0, 0, 0, 72, 0, 69, 0, 0, 0, 0, 0, 67, 0, 69, 0, 72, 0, 0, 0, 71, 0, 67, 0, 0, 0, 0, 0, 0, 0, 0, 0], melInst: 'glass', melVol: .024},
+  /* ターミナルモード：サーバールームのファンの音みたいな、低いパッドと細い電子音 */
+  terminal: {name: 'カーソルの点滅', spb: .28, chords: [[45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59], [40, 47, 52, 55]], arp: [0, 2, 3, 2, 1, 2, 3, 2], arpInst: 'chip', arpVol: .022,
+    hit: {steps: [0], inst: 'pad', vol: .016, len: 2.8},
+    mel: [76, 0, 0, 0, 0, 0, 74, 0, 72, 0, 0, 0, 0, 0, 0, 0, 69, 0, 0, 0, 71, 0, 72, 0, 74, 0, 0, 0, 0, 0, 0, 0], melInst: 'glass', melVol: .02},
   /* 境界モード：がらんとした部屋に響く、ガラスの和音とベル */
   liminal: {name: '誰もいない午後', spb: .44, chords: [[41, 53, 57, 60, 64], [38, 50, 57, 60, 65], [43, 55, 59, 62, 65], [36, 48, 55, 59, 64]], arp: [0, 2, 3, 4, 3, 2, -1, -1], arpInst: 'glass', arpVol: .05,
     hit: {steps: [0], inst: 'pad', vol: .02, len: 3.2},
@@ -3297,7 +3587,7 @@ const BGM = {on: false, ctx: null, el: null, timer: null, step: 0, next: 0, out:
 function bgmWant() {
   if (BGM.force && TRACKS[BGM.force]) return BGM.force;
   const R = document.documentElement.classList, h = location.hash.slice(1) || 'home';
-  if (h === 'abyss' || h === 'shino') return 'abyss'; if (h === 'radio' && radioOpen()) return 'radio'; if (R.contains('cy') && !R.contains('cyx')) return 'collapse'; if (R.contains('cn') && !R.contains('cnx')) return 'china'; if (R.contains('aq') && !R.contains('aqx')) return 'aqua'; if (R.contains('sp') && !R.contains('spx')) return 'space'; if (R.contains('nk') && !R.contains('nkx')) return 'neko'; if (R.contains('mu') && !R.contains('mux')) return 'museum'; if (R.contains('sk') && !R.contains('skx')) return 'sakura'; if (R.contains('lm') && !R.contains('lmx')) return 'liminal'; if (R.contains('mg') && !R.contains('mgx')) return 'manga'; if (R.contains('ura')) return 'ura'; if (R.contains('ushi')) return 'ushi'; if (R.contains('abyssui') && h === 'home') return 'abyss'; if (R.contains('retro')) return 'retro'; if (R.contains('gold')) return 'gold';
+  if (h === 'abyss' || h === 'shino') return 'abyss'; if (h === 'radio' && radioOpen()) return 'radio'; if (R.contains('cy') && !R.contains('cyx')) return 'collapse'; if (R.contains('cn') && !R.contains('cnx')) return 'china'; if (R.contains('aq') && !R.contains('aqx')) return 'aqua'; if (R.contains('sp') && !R.contains('spx')) return 'space'; if (R.contains('nk') && !R.contains('nkx')) return 'neko'; if (R.contains('mu') && !R.contains('mux')) return 'museum'; if (R.contains('sk') && !R.contains('skx')) return 'sakura'; if (R.contains('lm') && !R.contains('lmx')) return 'liminal'; if (R.contains('mg') && !R.contains('mgx')) return 'manga'; if (R.contains('kf') && !R.contains('kfx')) return 'kissa'; if (R.contains('kc') && !R.contains('kcx')) return 'cctv'; if (R.contains('yk') && !R.contains('ykx')) return 'yume'; if (R.contains('gc') && !R.contains('gcx')) return 'church'; if (R.contains('gk') && !R.contains('gkx')) return 'garake'; if (R.contains('dm') && !R.contains('dmx')) return 'dreamcore'; if (R.contains('ap') && !R.contains('apx')) return 'airport'; if (R.contains('os') && !R.contains('osx')) return 'homepage'; if (R.contains('bb') && !R.contains('bbx')) return 'bbs'; if (R.contains('nv') && !R.contains('nvx')) return 'nico'; if (R.contains('ky') && !R.contains('kyx')) return 'messenger'; if (R.contains('pc') && !R.contains('pcx')) return 'retroos'; if (R.contains('te') && !R.contains('tex')) return 'teletext'; if (R.contains('kt') && !R.contains('ktx')) return 'terminal'; if (R.contains('ura')) return 'ura'; if (R.contains('ushi')) return 'ushi'; if (R.contains('abyssui') && h === 'home') return 'abyss'; if (R.contains('retro')) return 'retro'; if (R.contains('gold')) return 'gold';
   let w = null; if (h.startsWith('c-')) w = W((C(h.slice(2)) || {}).world); else if (h.startsWith('w-')) w = W(h.slice(2));
   const k = w && (w.bgm || w.id); return TRACKS[k] ? k : 'main';
 }
@@ -3654,7 +3944,7 @@ $('#app').addEventListener('click', e => { const b = e.target.closest('[data-car
 const CLR = () => typeof CLEAR === 'undefined' ? {} : CLEAR;
 const isClear = () => !!AS.got.complete;
 /* 見た目モード（崩壊・華・水槽・星空・猫・書斎・桜）のあいだは、金のしるしの見た目はお休み（色がまざって崩れるため） */
-const inSkin = () => ['cy', 'cn', 'aq', 'sp', 'nk', 'mu', 'sk', 'lm', 'mg'].some(k => document.documentElement.classList.contains(k));
+const inSkin = () => ['cy', 'cn', 'aq', 'sp', 'nk', 'mu', 'sk', 'lm', 'mg', 'kf', 'kc', 'yk', 'gc', 'gk', 'dm', 'ap', 'os', 'bb', 'nv', 'ky', 'pc', 'te', 'kt'].some(k => document.documentElement.classList.contains(k));
 if (isClear() && LS.get('oc-gold', false) && !inSkin()) document.documentElement.classList.add('gold');
 function endingShow() {
   if (document.getElementById('endop')) return;
@@ -5763,7 +6053,7 @@ document.addEventListener('click', e => { if (e.target.closest('[data-simple]'))
 let cyBusy = false;
 function cyGo(on) {
   if (cyBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-cy', '1'); sessionStorage.removeItem('oc-sk'); sessionStorage.removeItem('oc-lm'); sessionStorage.removeItem('oc-mg'); sessionStorage.removeItem('oc-cn'); sessionStorage.removeItem('oc-aq'); sessionStorage.removeItem('oc-sp'); sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); sessionStorage.removeItem('oc-retro'); sessionStorage.removeItem('oc-cytabs'); } else sessionStorage.removeItem('oc-cy'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-cy', '1'); sessionStorage.removeItem('oc-sk'); sessionStorage.removeItem('oc-lm'); sessionStorage.removeItem('oc-mg'); sessionStorage.removeItem('oc-kf'); sessionStorage.removeItem('oc-kc'); sessionStorage.removeItem('oc-yk'); sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); sessionStorage.removeItem('oc-cn'); sessionStorage.removeItem('oc-aq'); sessionStorage.removeItem('oc-sp'); sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); sessionStorage.removeItem('oc-retro'); sessionStorage.removeItem('oc-cytabs'); } else sessionStorage.removeItem('oc-cy'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   cyBusy = true; const o = document.createElement('div'); o.className = 'cyov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
   if (on) {
@@ -5790,7 +6080,7 @@ document.addEventListener('input', e => { if (!e.target.matches || !e.target.mat
 let cnBusy = false;
 function cnGo(on) {
   if (cnBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-cn', '1'); sessionStorage.removeItem('oc-sk'); sessionStorage.removeItem('oc-lm'); sessionStorage.removeItem('oc-mg'); sessionStorage.removeItem('oc-cy'); sessionStorage.removeItem('oc-aq'); sessionStorage.removeItem('oc-sp'); sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); sessionStorage.removeItem('oc-retro'); } else sessionStorage.removeItem('oc-cn'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-cn', '1'); sessionStorage.removeItem('oc-sk'); sessionStorage.removeItem('oc-lm'); sessionStorage.removeItem('oc-mg'); sessionStorage.removeItem('oc-kf'); sessionStorage.removeItem('oc-kc'); sessionStorage.removeItem('oc-yk'); sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); sessionStorage.removeItem('oc-cy'); sessionStorage.removeItem('oc-aq'); sessionStorage.removeItem('oc-sp'); sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); sessionStorage.removeItem('oc-retro'); } else sessionStorage.removeItem('oc-cn'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   cnBusy = true; const o = document.createElement('div'); o.className = 'cnov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
   o.innerHTML = on ? `<i class="l"></i><i class="r"></i><div class="cnovc"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" pathLength="1"/></svg><b>華</b><p>${esc(SITE.en || SITE.title)}</p></div>` : `<i class="l"></i><i class="r"></i><div class="cnovc"><p>またのお越しを</p></div>`;
@@ -5806,7 +6096,7 @@ function cnGo(on) {
 let aqBusy = false;
 function aqGo(on) {
   if (aqBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-aq', '1'); sessionStorage.removeItem('oc-sk'); sessionStorage.removeItem('oc-lm'); sessionStorage.removeItem('oc-mg'); sessionStorage.removeItem('oc-cy'); sessionStorage.removeItem('oc-cn'); sessionStorage.removeItem('oc-sp'); sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); sessionStorage.removeItem('oc-retro'); } else sessionStorage.removeItem('oc-aq'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-aq', '1'); sessionStorage.removeItem('oc-sk'); sessionStorage.removeItem('oc-lm'); sessionStorage.removeItem('oc-mg'); sessionStorage.removeItem('oc-kf'); sessionStorage.removeItem('oc-kc'); sessionStorage.removeItem('oc-yk'); sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); sessionStorage.removeItem('oc-cy'); sessionStorage.removeItem('oc-cn'); sessionStorage.removeItem('oc-sp'); sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); sessionStorage.removeItem('oc-retro'); } else sessionStorage.removeItem('oc-aq'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   aqBusy = true; const o = document.createElement('div'); o.className = 'aqov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
   const bub = Array.from({length: 26}, () => `<b style="left:${(Math.random() * 100).toFixed(1)}%;--s:${(5 + Math.random() * 22).toFixed(0)}px;--d:${(Math.random() * 1.2).toFixed(2)}s;--t:${(1.4 + Math.random() * 1.4).toFixed(2)}s"></b>`).join('');
@@ -5823,7 +6113,7 @@ function aqGo(on) {
 let spBusy = false;
 function spGo(on) {
   if (spBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-sp', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-sp'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-sp', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-sp'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   spBusy = true; const o = document.createElement('div'); o.className = 'spov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
   const st = Array.from({length: 70}, () => `<b style="left:${(Math.random() * 100).toFixed(1)}%;top:${(Math.random() * 100).toFixed(1)}%;--s:${(1 + Math.random() * 2.6).toFixed(1)}px;--d:${(Math.random() * 1.2).toFixed(2)}s"></b>`).join('');
@@ -5842,7 +6132,7 @@ document.addEventListener('input', e => { if (!e.target.matches || !e.target.mat
 let nkBusy = false;
 function nkGo(on) {
   if (nkBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-nk', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-nk', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-nk'); sessionStorage.removeItem('oc-mu'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   nkBusy = true; const o = document.createElement('div'); o.className = 'nkov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
   const paw = '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5.2" ry="4.4"/><ellipse cx="5.6" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9.6" cy="6" rx="2.2" ry="2.9"/><ellipse cx="14.4" cy="6" rx="2.2" ry="2.9"/><ellipse cx="18.4" cy="10" rx="2.2" ry="2.8"/></svg>';
@@ -5861,7 +6151,7 @@ function nkGo(on) {
 let muBusy = false;
 function muGo(on) {
   if (muBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-mu', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-mu'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-mu', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-mu'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   muBusy = true; const o = document.createElement('div'); o.className = 'muov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
   o.innerHTML = `<i class="muovl"></i><div class="muovk"><svg viewBox="0 0 120 40"><circle cx="18" cy="20" r="14" fill="none" stroke="#c9a86e" stroke-width="5"/><circle cx="18" cy="20" r="5" fill="#c9a86e"/><path d="M32 17H110V23H32ZM88 23V34H96V23ZM100 23V30H106V23Z" fill="#c9a86e"/></svg></div><div class="muovt"><p>${on ? 'Cabinet of Curiosities' : 'Closing Time'}</p><small>${on ? '書斎の扉をあけます' : '閉館のお時間です'}</small></div>`;
@@ -5880,7 +6170,7 @@ function muGo(on) {
 let mgBusy = false;
 function mgGo(on) {
   if (mgBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-mg', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-mg'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-mg', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-mg'); sessionStorage.removeItem('oc-kf'); sessionStorage.removeItem('oc-kc'); sessionStorage.removeItem('oc-yk'); sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   mgBusy = true; const o = document.createElement('div'); o.className = 'mgov'; o.setAttribute('aria-hidden', 'true');
   if (!document.getElementById('mgovfont')) { const l = document.createElement('link'); l.id = 'mgovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Kaisei+Decol:wght@700&display=swap&text=' + encodeURIComponent('ドキッおしまい物語のはじまりまた読みにきてね♡'); document.head.appendChild(l); }
@@ -5897,11 +6187,259 @@ function mgGo(on) {
   document.addEventListener('touchend', e => { if (t0 && e.touches.length === 0) { const q = Date.now() - t0 < 380; t0 = 0; if (q) mgGo(!ROOT.classList.contains('mg')); } }, {passive: true});
   document.addEventListener('dblclick', e => { if (e.shiftKey && ok(e)) { try { getSelection().removeAllRanges(); } catch (x) {} mgGo(!ROOT.classList.contains('mg')); } }); }
 
+/* ---- 純喫茶モードへの出入り（検索欄に あまやどり／雨宿り／kissa、またはPCでそのまま rain と打つ） ---- */
+let kfBusy = false;
+function kfGo(on) {
+  if (kfBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-kf', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-kf'); sessionStorage.removeItem('oc-kc'); sessionStorage.removeItem('oc-yk'); sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  kfBusy = true; const o = document.createElement('div'); o.className = 'kfov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  if (!document.getElementById('kfovfont')) { const l = document.createElement('link'); l.id = 'kfovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600&family=Playfair+Display:ital@1&display=swap'; document.head.appendChild(l); }
+  const rs = Array.from({length: 60}, () => `<i style="left:${(Math.random() * 100).toFixed(1)}%;--h:${(40 + Math.random() * 80).toFixed(0)}px;--d:${(Math.random() * 1.2).toFixed(2)}s;--t:${(.5 + Math.random() * .5).toFixed(2)}s"></i>`).join('');
+  o.innerHTML = `<div class="kfovr">${rs}</div><i class="kfovl"></i><div class="kfovt"><p>${on ? 'いらっしゃいませ' : 'またのお越しを'}</p><small>${on ? 'Rainy night, Jun-kissa' : 'Mind the rain'}</small></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[88, .1], [93, .1], [88, .1], [93, .4]] : [[93, .1], [88, .1], [93, .1], [88, .4]], 'sine');
+  setTimeout(go, on ? 2400 : 1800);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(あまやどり|雨宿り|kissa)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); kfGo(!ROOT.classList.contains('kf')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-4); if (kb === 'rain') { kb = ''; kfGo(!ROOT.classList.contains('kf')); } }); }
+
+/* ---- 監視カメラモードへの出入り（検索欄に かんし／監視／証拠／cctv、またはPCでそのまま rec と打つ） ---- */
+let kcBusy = false;
+function kcGo(on) {
+  if (kcBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-kc', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-kc'); sessionStorage.removeItem('oc-yk'); sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  kcBusy = true; const o = document.createElement('div'); o.className = 'kcov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  if (!document.getElementById('kcovfont')) { const l = document.createElement('link'); l.id = 'kcovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap'; document.head.appendChild(l); }
+  o.innerHTML = on ? '<i class="nz"></i><div class="kcovt"><p class="a">NO SIGNAL</p><p class="b">CONNECTING CAM-01 ...</p><p class="c"><i></i>REC</p></div>' : '<i class="nz"></i><div class="kcovt"><p class="a">■ STOP</p><p class="b">END OF RECORD</p></div>';
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[40, .06], [0, .3], [76, .05], [0, .4], [88, .08]] : [[88, .06], [76, .06], [40, .2]], 'square');
+  setTimeout(go, on ? 2400 : 1600);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(かんし|監視|証拠|cctv)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); kcGo(!ROOT.classList.contains('kc')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-3); if (kb === 'rec') { kb = ''; kcGo(!ROOT.classList.contains('kc')); } }); }
+
+/* ---- 夢かわモードへの出入り（検索欄に ゆめかわ／夢かわ／yumekawa、またはPCでそのまま dream と打つ） ---- */
+let ykBusy = false;
+function ykGo(on) {
+  if (ykBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-yk', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-yk'); sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  ykBusy = true; const o = document.createElement('div'); o.className = 'ykov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  if (!document.getElementById('ykovfont')) { const l = document.createElement('link'); l.id = 'ykovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Comfortaa:wght@700&display=swap'; document.head.appendChild(l); }
+  const R2 = (a, b) => a + Math.random() * (b - a);
+  o.innerHTML = `<i class="g"></i>${Array.from({length: 18}, () => `<i class="s" style="--x:${R2(4, 96).toFixed(0)}%;--y:${R2(6, 94).toFixed(0)}%;--s:${R2(10, 26).toFixed(0)}px;--d:${R2(0, 1.2).toFixed(2)}s">${Math.random() < .5 ? '♡' : '☆'}</i>`).join('')}<div class="t"><p>${on ? 'ゆめのなかへ♡' : 'おはよう、またね'}</p><small>${on ? 'sweet dreams' : 'good morning'}</small></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[84, .1], [88, .1], [91, .1], [96, .35]] : [[96, .1], [91, .1], [88, .1], [84, .35]], 'sine');
+  setTimeout(go, on ? 2200 : 1700);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(ゆめかわ|夢かわ|yumekawa)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); ykGo(!ROOT.classList.contains('yk')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-5); if (kb === 'dream') { kb = ''; ykGo(!ROOT.classList.contains('yk')); } }); }
+
+/* ---- 聖堂モードへの出入り（検索欄に ステンドグラス／きょうかい／教会／church、またはPCでそのまま amen と打つ） ---- */
+let gcBusy = false;
+function gcGo(on) {
+  if (gcBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-gc', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-gc'); sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  gcBusy = true; const o = document.createElement('div'); o.className = 'gcov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  if (!document.getElementById('gcovfont')) { const l = document.createElement('link'); l.id = 'gcovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Shippori+Mincho+B1:wght@600&display=swap'; document.head.appendChild(l); }
+  const C = ['#9b1b30', '#1d3f8f', '#1f6b4a', '#c98a1e', '#5b2a86'];
+  o.innerHTML = `<div class="w">${Array.from({length: 24}, (_, i) => `<i style="--c:${C[i % 5]};--d:${(i * .05).toFixed(2)}s"></i>`).join('')}</div><div class="t"><p>${on ? '── 聖堂へ ──' : 'またいつか、鐘の鳴るころに'}</p><small>${on ? 'SANCTUARY' : 'FAREWELL'}</small></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[62, .5], [69, .5], [74, .9]] : [[74, .4], [69, .4], [62, .9]], 'sine');
+  setTimeout(go, on ? 2500 : 1900);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(ステンドグラス|すてんどぐらす|きょうかい|教会|church)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); gcGo(!ROOT.classList.contains('gc')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-4); if (kb === 'amen') { kb = ''; gcGo(!ROOT.classList.contains('gc')); } }); }
+
+/* ---- ガラケーモードへの出入り（検索欄に ガラケー／がらけー／プロフ／けいたい、またはPCでそのまま keitai と打つ） ---- */
+let gkBusy = false;
+function gkGo(on) {
+  if (gkBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-gk', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-gk'); sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  gkBusy = true; const o = document.createElement('div'); o.className = 'gkov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  if (!document.getElementById('gkovfont')) { const l = document.createElement('link'); l.id = 'gkovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=DotGothic16&display=swap'; document.head.appendChild(l); }
+  o.innerHTML = on ? '<div class="p"><div class="s"><b>Welcome!</b><small>ようこそ♪</small></div></div><p class="t">パカッ……</p>' : '<div class="p"><div class="s"><b>See you!</b><small>電源を切っています…</small></div></div><p class="t">パタン</p>';
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[72, .08], [76, .08], [79, .08], [84, .08], [88, .25]] : [[88, .08], [84, .08], [79, .08], [72, .25]], 'square');
+  setTimeout(go, on ? 2000 : 1600);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(ガラケー|がらけー|プロフ|ぷろふ|けいたい|garake)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); gkGo(!ROOT.classList.contains('gk')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-6); if (kb === 'keitai') { kb = ''; gkGo(!ROOT.classList.contains('gk')); } }); }
+
+/* ---- 夢の中モードへの出入り（検索欄に ドリームコア／どりーむこあ／まどろみ／dreamcore、またはPCでそのまま sleep と打つ） ---- */
+let dmBusy = false;
+function dmGo(on) {
+  if (dmBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-dm', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-dm'); sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  dmBusy = true; const o = document.createElement('div'); o.className = 'dmov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  o.innerHTML = `<i class="t"></i><i class="b"></i><p>${on ? '目をとじて……' : 'おはよう'}</p>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[72, .4], [67, .4], [64, .9]] : [[64, .3], [67, .3], [72, .6]], 'sine');
+  setTimeout(go, on ? 2600 : 2000);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(ドリームコア|どりーむこあ|まどろみ|dreamcore)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); dmGo(!ROOT.classList.contains('dm')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-5); if (kb === 'sleep') { kb = ''; dmGo(!ROOT.classList.contains('dm')); } }); }
+
+/* ---- 空港モードへの出入り（検索欄に くうこう／空港／とうじょう／airport、またはPCでそのまま gate と打つ） ---- */
+let apBusy = false;
+function apGo(on) {
+  if (apBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-ap', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-ap'); sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  apBusy = true; const o = document.createElement('div'); o.className = 'apov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  if (!document.getElementById('apovfont')) { const l = document.createElement('link'); l.id = 'apovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&display=swap'; document.head.appendChild(l); }
+  o.innerHTML = `<div class="b"><small>${on ? 'WELCOME ── NIGHT TRANSIT' : 'THANK YOU FOR FLYING'}</small><p>${on ? 'ご搭乗ありがとうございます' : 'またのご利用をお待ちしております'}</p><i></i></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx([[76, .22], [72, .22], [74, .22], [67, .5]], 'sine');
+  setTimeout(go, on ? 2400 : 1900);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(くうこう|空港|とうじょう|搭乗|airport)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); apGo(!ROOT.classList.contains('ap')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-4); if (kb === 'gate') { kb = ''; apGo(!ROOT.classList.contains('ap')); } }); }
+
+/* ---- 古のホームページモードへの出入り（検索欄に ホームページ／ほーむぺーじ／個人サイト／キリ番、またはPCでそのまま enter と打つ） ---- */
+let osBusy = false;
+function osGo(on) {
+  if (osBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-os', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-os'); sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  osBusy = true; const o = document.createElement('div'); o.className = 'osov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  o.innerHTML = on ? '<div class="b"><p class="t">～ OC ARCHIVE ～</p><p>このサイトは創作キャラクターの紹介サイトです。<br>苦手な方はブラウザのバックでお戻りください。</p><p class="e"><u>ENTER</u>　／　<u>EXIT</u></p></div>' : '<div class="b"><p class="t">ご来場ありがとうございました！</p><p>また遊びに来てね♪</p></div>';
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[72, .1], [76, .1], [79, .1], [84, .3]] : [[84, .1], [79, .1], [76, .1], [72, .3]], 'triangle');
+  setTimeout(go, on ? 2400 : 1700);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(ホームページ|ほーむぺーじ|個人サイト|こじんさいと|キリ番|きりばん|homepage)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); osGo(!ROOT.classList.contains('os')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-5); if (kb === 'enter') { kb = ''; osGo(!ROOT.classList.contains('os')); } }); }
+
+/* ---- 掲示板モードへの出入り（検索欄に けいじばん／掲示板／スレ／2ch、またはPCでそのまま sage と打つ） ---- */
+let bbBusy = false;
+function bbGo(on) {
+  if (bbBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-bb', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-bb'); sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  bbBusy = true; const o = document.createElement('div'); o.className = 'bbov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  o.innerHTML = on ? '<div class="d"><b>板を読み込んでいます...</b><small>このまましばらくお待ちください。</small></div>' : '<div class="d"><b>板を閉じました。</b><small>また来てね。</small></div>';
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx([[88, .03], [0, .06], [88, .03]], 'square');
+  setTimeout(go, on ? 1800 : 1300);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(けいじばん|掲示板|すれ|スレ|2ch|bbs)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); bbGo(!ROOT.classList.contains('bb')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-4); if (kb === 'sage') { kb = ''; bbGo(!ROOT.classList.contains('bb')); } }); }
+
+/* ---- 動画サイトモードへの出入り（検索欄に どうが／動画／ニコニコ／nico、またはPCでそのまま play と打つ） ---- */
+let nvBusy = false;
+function nvGo(on) {
+  if (nvBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-nv', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-nv'); sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  nvBusy = true; const o = document.createElement('div'); o.className = 'nvov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  o.innerHTML = on ? '<div class="p"><i></i><b>動画を読み込んでいます...</b><span><u></u></span></div>' : '<div class="p"><b>■ 再生を終了しました</b><small>ご視聴ありがとうございました</small></div>';
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[76, .06], [83, .12]] : [[83, .06], [76, .12]], 'sine');
+  setTimeout(go, on ? 2000 : 1400);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(どうが|動画|ニコニコ|にこにこ|nico|niconico)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); nvGo(!ROOT.classList.contains('nv')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-4); if (kb === 'play') { kb = ''; nvGo(!ROOT.classList.contains('nv')); } }); }
+
+/* ---- メッセンジャーモードへの出入り（検索欄に メッセンジャー／チャット／ちゃっと／messenger、またはPCでそのまま msn と打つ） ---- */
+let kyBusy = false;
+function kyGo(on) {
+  if (kyBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-ky', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-ky'); sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  kyBusy = true; const o = document.createElement('div'); o.className = 'kyov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  o.innerHTML = `<div class="w"><p class="t">${on ? 'サインイン' : 'サインアウト'}</p><div class="b"><span class="ic"><i></i><i></i></span><p>${on ? 'サインインしています...' : 'サインアウトしています...'}</p><span class="pb"><u></u></span></div></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[79, .08], [84, .08], [91, .2]] : [[91, .08], [84, .08], [79, .2]], 'sine');
+  setTimeout(go, on ? 2000 : 1500);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(メッセンジャー|めっせんじゃー|チャット|ちゃっと|messenger|msn)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); kyGo(!ROOT.classList.contains('ky')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-3); if (kb === 'msn') { kb = ''; kyGo(!ROOT.classList.contains('ky')); } }); }
+
+/* ---- 古いOSモードへの出入り（検索欄に 古いOS／デスクトップ／パソコン、またはPCでそのまま boot と打つ） ---- */
+let pcBusy = false;
+function pcGo(on) {
+  if (pcBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-pc', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-pc'); sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  pcBusy = true; const o = document.createElement('div'); o.className = 'pcov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  o.innerHTML = `<div class="w"><p class="t">${esc(SITE.en || SITE.title)} <small>98</small></p><p class="m">${on ? '起動しています...' : '終了しています...'}</p><span class="pb"><u></u></span></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[60, .12], [67, .12], [72, .12], [79, .4]] : [[79, .12], [72, .12], [67, .12], [60, .4]], 'sine');
+  setTimeout(go, on ? 2200 : 1600);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(古いos|ふるいos|ふるいおーえす|デスクトップ|ですくとっぷ|パソコン|ぱそこん|retroos|win98)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); pcGo(!ROOT.classList.contains('pc')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-4); if (kb === 'boot') { kb = ''; pcGo(!ROOT.classList.contains('pc')); } }); }
+
+/* ---- 文字放送モードへの出入り（検索欄に 文字放送／テレテキスト／深夜のテレビ、またはPCでそのまま ttx と打つ） ---- */
+let teBusy = false;
+function teGo(on) {
+  if (teBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-te', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-te'); sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  teBusy = true; const o = document.createElement('div'); o.className = 'teov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  o.innerHTML = on ? `<div class="w"><p class="h"><b>P100</b><span>${esc(SITE.en || SITE.title)}</span></p><p class="m">受信しています<i>.</i><i>.</i><i>.</i></p></div>` : `<div class="w"><span class="ln"></span></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[57, .1], [64, .1], [69, .3]] : [[69, .1], [64, .1], [57, .3]], 'sine');
+  setTimeout(go, on ? 2000 : 1300);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(文字放送|もじほうそう|テレテキスト|てれてきすと|深夜のテレビ|しんやのてれび|深夜テレビ|teletext)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); teGo(!ROOT.classList.contains('te')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-3); if (kb === 'ttx') { kb = ''; teGo(!ROOT.classList.contains('te')); } }); }
+
+/* ---- ターミナルモードへの出入り（検索欄に ターミナル／コマンド／ハッカー、またはPCでそのまま sudo と打つ） ---- */
+let ktBusy = false;
+function ktGo(on) {
+  if (ktBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-kt', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-kt'); } catch (e) {} location.reload(); };
+  if (calm) { go(); return; }
+  ktBusy = true; const o = document.createElement('div'); o.className = 'ktov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
+  const L = on ? ['booting oc-archive ...', '[  OK  ] Mounted /home/oc/chars', '[  OK  ] Mounted /home/oc/worlds', '[  OK  ] Started うちの子 service', '[  OK  ] Reached target login', '', 'login: guest', 'Welcome to ' + (SITE.en || SITE.title)] : ['logout', '', 'Connection to oc-archive closed.'];
+  o.innerHTML = `<div class="w">${L.map((t, i) => `<p style="--d:${(i * (on ? .2 : .3)).toFixed(2)}s">${esc(t).replace(/\[  OK  \]/, '[  <b>OK</b>  ]') || '&nbsp;'}</p>`).join('')}<p class="c" style="--d:${(L.length * (on ? .2 : .3)).toFixed(2)}s"><i></i></p></div>`;
+  document.body.appendChild(o); document.documentElement.style.overflow = 'hidden';
+  sfx(on ? [[72, .05], [76, .05], [79, .12]] : [[79, .05], [76, .05], [72, .12]], 'square');
+  setTimeout(go, on ? 2200 : 1500);
+}
+document.addEventListener('input', e => { if (!e.target.matches || !e.target.matches('#q,#pq')) return; const v = e.target.value.replace(/[\s　]/g, '').toLowerCase().normalize('NFKC');
+  if (/^(ターミナル|たーみなる|コマンド|こまんど|ハッカー|はっかー|黒い画面|くろいがめん|terminal|shell)$/.test(v)) { e.target.value = ''; e.target.dispatchEvent(new Event('input', {bubbles: true})); e.target.blur(); ktGo(!ROOT.classList.contains('kt')); } });
+{ let kb = ''; addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || !e.key || e.key.length !== 1 || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '')) return;
+  kb = (kb + e.key.toLowerCase()).slice(-4); if (kb === 'sudo') { kb = ''; ktGo(!ROOT.classList.contains('kt')); } }); }
+
 /* ---- 境界モードへの出入り（アドレスの最後に #liminal ／ #backrooms ／ #nowhere をつけて開く） ---- */
 let lmBusy = false;
 function lmGo(on) {
   if (lmBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-lm', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-mg', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-lm'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-lm', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-sk', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-lm'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   lmBusy = true; const o = document.createElement('div'); o.className = 'lmov'; o.setAttribute('aria-hidden', 'true');
   if (!document.getElementById('lmovfont')) { const l = document.createElement('link'); l.id = 'lmovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=DotGothic16&display=swap'; document.head.appendChild(l); }
@@ -5914,7 +6452,7 @@ function lmGo(on) {
 let skBusy = false;
 function skGo(on) {
   if (skBusy) return; if (window.OC_SIMPLE) { toast('シンプル表示のあいだは使えません'); return; }
-  const go = () => { try { if (on) { sessionStorage.setItem('oc-sk', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-lm', 'oc-mg', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-sk'); } catch (e) {} location.reload(); };
+  const go = () => { try { if (on) { sessionStorage.setItem('oc-sk', '1'); ['oc-cy', 'oc-cn', 'oc-aq', 'oc-sp', 'oc-nk', 'oc-mu', 'oc-lm', 'oc-mg', 'oc-kf', 'oc-kc', 'oc-yk', 'oc-gc', 'oc-gk', 'oc-dm', 'oc-ap', 'oc-os', 'oc-bb', 'oc-nv', 'oc-ky', 'oc-pc', 'oc-te', 'oc-kt', 'oc-retro'].forEach(k => sessionStorage.removeItem(k)); } else sessionStorage.removeItem('oc-sk'); } catch (e) {} location.reload(); };
   if (calm) { go(); return; }
   skBusy = true; const o = document.createElement('div'); o.className = 'skov' + (on ? '' : ' off'); o.setAttribute('aria-hidden', 'true');
   if (!document.getElementById('skovfont')) { const l = document.createElement('link'); l.id = 'skovfont'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Yuji+Syuku&display=swap&text=' + encodeURIComponent('桜ノ間またの花見に'); document.head.appendChild(l); }
@@ -5926,8 +6464,8 @@ function skGo(on) {
   if (on) { sfx([[69, .12], [76, .12], [81, .12], [88, .4]], 'triangle'); setTimeout(go, 2500); }
   else { sfx([[88, .12], [81, .12], [76, .12], [69, .4]], 'triangle'); setTimeout(go, 1900); }
 }
-{ let pt = null; const MODES = ['cy', 'cn', 'aq', 'sp', 'nk', 'mu', 'sk', 'lm', 'mg'];
-  const can = () => !window.OC_SIMPLE && !skBusy && !document.hidden && !MODES.some(k => ROOT.classList.contains(k)) && !['abyss', 'shino', 'secret', 'debug'].includes(location.hash.slice(1) || 'home') && !document.querySelector('.muov,.nkov,.cyov,.cnov,.aqov,.spov');
+{ let pt = null; const MODES = ['cy', 'cn', 'aq', 'sp', 'nk', 'mu', 'sk', 'lm', 'mg', 'kf', 'kc', 'yk', 'gc', 'gk', 'dm', 'ap', 'os', 'bb', 'nv', 'ky', 'pc', 'te', 'kt'];
+  const can = () => !window.OC_SIMPLE && !skBusy && !document.hidden && !MODES.some(k => ROOT.classList.contains(k)) && !['abyss', 'shino', 'secret', 'debug'].includes(location.hash.slice(1) || 'home') && !document.querySelector('.muov,.nkov,.cyov,.cnov,.aqov,.spov,.mgov,.lmov,.kfov,.kcov,.ykov,.gcov,.gkov,.dmov,.apov,.osov,.bbov,.nvov,.kyov,.pcov,.teov,.ktov');
   const spawn = () => { if (pt || !can()) return; pt = document.createElement('button'); pt.type = 'button'; pt.id = 'skpetal'; pt.setAttribute('aria-label', '舞ってきた桜の花びら');
     pt.style.cssText = `--x:${(8 + Math.random() * 70).toFixed(1)}vw;--dx:${(-80 + Math.random() * 200).toFixed(0)}px`; pt.innerHTML = '<i></i>';
     pt.addEventListener('animationend', e => { if (e.target === pt) { pt.remove(); pt = null; } });
@@ -6166,6 +6704,20 @@ if (ROOT.classList.contains('mu') && window.MU_INSTALL) { try { eval('(' + windo
 if (ROOT.classList.contains('sk') && window.SK_INSTALL) { try { eval('(' + window.SK_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('skok'); } }
 if (ROOT.classList.contains('lm') && window.LM_INSTALL) { try { eval('(' + window.LM_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('lmok'); } }
 if (ROOT.classList.contains('mg') && window.MG_INSTALL) { try { eval('(' + window.MG_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('mgok'); } }
+if (ROOT.classList.contains('kf') && window.KF_INSTALL) { try { eval('(' + window.KF_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('kfok'); } }
+if (ROOT.classList.contains('kc') && window.KC_INSTALL) { try { eval('(' + window.KC_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('kcok'); } }
+if (ROOT.classList.contains('yk') && window.YK_INSTALL) { try { eval('(' + window.YK_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('ykok'); } }
+if (ROOT.classList.contains('gc') && window.GC_INSTALL) { try { eval('(' + window.GC_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('gcok'); } }
+if (ROOT.classList.contains('gk') && window.GK_INSTALL) { try { eval('(' + window.GK_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('gkok'); } }
+if (ROOT.classList.contains('dm') && window.DM_INSTALL) { try { eval('(' + window.DM_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('dmok'); } }
+if (ROOT.classList.contains('ap') && window.AP_INSTALL) { try { eval('(' + window.AP_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('apok'); } }
+if (ROOT.classList.contains('os') && window.OS_INSTALL) { try { eval('(' + window.OS_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('osok'); } }
+if (ROOT.classList.contains('bb') && window.BB_INSTALL) { try { eval('(' + window.BB_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('bbok'); } }
+if (ROOT.classList.contains('nv') && window.NV_INSTALL) { try { eval('(' + window.NV_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('nvok'); } }
+if (ROOT.classList.contains('ky') && window.KY_INSTALL) { try { eval('(' + window.KY_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('kyok'); } }
+if (ROOT.classList.contains('pc') && window.PC_INSTALL) { try { eval('(' + window.PC_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('pcok'); } }
+if (ROOT.classList.contains('te') && window.TE_INSTALL) { try { eval('(' + window.TE_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('teok'); } }
+if (ROOT.classList.contains('kt') && window.KT_INSTALL) { try { eval('(' + window.KT_INSTALL + ')()'); } catch (e) { console.error(e); ROOT.classList.add('ktok'); } }
 route();
 }
 </script>

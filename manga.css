@@ -28,23 +28,24 @@ html.mg:not(.mgx) .mgrose svg{display:block;width:100%;height:100%}
 .mgpop{position:fixed;z-index:400;width:var(--s);height:var(--s);margin:-8px 0 0 -8px;pointer-events:none;background:#e2648f;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:mgpop .65s ease-out forwards}
 @keyframes mgpop{0%{transform:scale(.2);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(1) rotate(90deg);opacity:0}}
 
-/* ページ切り替え：集中線とオノマトペ */
+/* ページ切り替え：コマ割り（コマが順に置かれて、順に外れる） */
 #mgld{position:fixed;inset:0;z-index:150;pointer-events:none;visibility:hidden;overflow:hidden}
 #mgld .pg{position:absolute;inset:0;background:#fffdfb;opacity:0}
-#mgld .mgfl{opacity:0}
-#mgld .sfx{position:absolute;left:50%;top:46%;translate:-50% -50%;font:400 clamp(54px,11vw,120px)/1 "Mochiy Pop One",sans-serif;color:#f39ab6;-webkit-text-stroke:3px #1b1a1d;paint-order:stroke fill;letter-spacing:.04em;white-space:nowrap;opacity:0;rotate:-8deg}
-#mgld .mgsp.a{left:30%;top:30%;--s:34px}#mgld .mgsp.b{left:68%;top:62%;--s:26px}#mgld .mgsp.c{left:72%;top:26%;--s:20px}
-#mgld .mgsp{opacity:0;animation:none}
-#mgld.go{visibility:visible;animation:mgv .95s forwards}
-#mgld.go .pg{animation:mgpg .95s ease forwards}
-#mgld.go .mgfl{animation:mgfl .95s ease-out forwards}
-#mgld.go .sfx{animation:mgsfx .95s cubic-bezier(.3,1.5,.5,1) forwards}
-#mgld.go .mgsp{animation:mgspx .95s ease-out forwards}
+#mgld .km{position:absolute;background:radial-gradient(circle,#e2648f 1.2px,transparent 1.7px) 0 0/7px 7px,#fff;box-shadow:inset 0 0 0 4px #1b1a1d;opacity:0;overflow:hidden}
+#mgld .km::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,#fff 30%,rgba(255,255,255,.55) 75%)}
+#mgld .km .mgsp{left:50%;top:50%;--s:26px;margin:-13px 0 0 -13px;animation:none;opacity:.85}
+#mgld .k1{left:2%;top:3%;width:55%;height:40%}
+#mgld .k2{left:59%;top:3%;width:39%;height:40%;clip-path:polygon(6% 0,100% 0,100% 100%,0 100%)}
+#mgld .k3{left:2%;top:45%;width:33%;height:52%}
+#mgld .k4{left:37%;top:45%;width:61%;height:24%;clip-path:polygon(0 0,100% 0,100% 100%,0 86%)}
+#mgld .k5{left:37%;top:71%;width:61%;height:26%}
+#mgld.go{visibility:visible;animation:mgv 1.15s forwards}
+#mgld.go .pg{animation:mgpg 1.15s ease forwards}
+#mgld.go .km{animation:mgkm 1.15s cubic-bezier(.3,1.2,.5,1) forwards}
+#mgld.go .k2{animation-delay:.06s}#mgld.go .k3{animation-delay:.12s}#mgld.go .k4{animation-delay:.18s}#mgld.go .k5{animation-delay:.24s}
 @keyframes mgv{0%,99%{visibility:visible}100%{visibility:hidden}}
-@keyframes mgpg{0%{opacity:0}25%,55%{opacity:.94}100%{opacity:0}}
-@keyframes mgfl{0%{opacity:0;transform:scale(1.5)}25%{opacity:.85;transform:scale(1)}60%{opacity:.75}100%{opacity:0;transform:scale(.96)}}
-@keyframes mgsfx{0%,10%{opacity:0;transform:scale(.3)}30%{opacity:1;transform:scale(1.12)}40%,62%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.06)}}
-@keyframes mgspx{0%,15%{opacity:0;transform:scale(.2)}35%,60%{opacity:1;transform:scale(1) rotate(30deg)}100%{opacity:0;transform:scale(.6) rotate(60deg)}}
+@keyframes mgpg{0%{opacity:0}18%,58%{opacity:1}80%,100%{opacity:0}}
+@keyframes mgkm{0%{opacity:0;transform:scale(.82) translateY(14px)}18%{opacity:1;transform:none}48%{opacity:1;transform:none}70%,100%{opacity:0;transform:scale(1.04) translateY(-10px)}}
 
 /* ---------- ヘッダー ---------- */
 html.mg:not(.mgx) .hd{background:#fffdfb!important;border-bottom:3px solid #1b1a1d!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;z-index:100!important}
@@ -102,9 +103,16 @@ html.mg:not(.mgx) .mgk{max-width:1440px;margin:0 auto;padding:90px max(3vw,12px)
 html.mg:not(.mgx) .mgpanel{position:relative;overflow:hidden;background:#fff;border:4px solid #1b1a1d}
 html.mg:not(.mgx) .mgsplash{height:min(84svh,860px);min-height:540px;container-type:size}
 html.mg:not(.mgx) .mgbg{position:absolute;inset:0;z-index:0;overflow:hidden}
-html.mg:not(.mgx) .mgbg .mgfl{opacity:.55}
 html.mg:not(.mgx) .mgtone{position:absolute;inset:0;background:radial-gradient(circle,#1b1a1d 1px,transparent 1.5px) 0 0/6px 6px;opacity:.25;-webkit-mask-image:radial-gradient(ellipse 52% 48% at 50% 52%,transparent 55%,#000 100%);mask-image:radial-gradient(ellipse 52% 48% at 50% 52%,transparent 55%,#000 100%)}
 html.mg:not(.mgx) .mgbg::after{content:"";position:absolute;left:50%;top:52%;width:58%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#fff 55%,rgba(255,255,255,0) 72%)}
+html.mg:not(.mgx) .mgbg.soft::after{display:none}
+html.mg:not(.mgx) .mgbg.soft{background:linear-gradient(180deg,#fff7fa,#fff 45%,#fdeef3)}
+html.mg:not(.mgx) .mgglow{position:absolute;left:50%;top:50%;width:min(72%,680px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#fff 40%,rgba(253,228,237,.7) 62%,rgba(253,228,237,0) 72%)}
+html.mg:not(.mgx) .mgbg.soft .mgtone{background:radial-gradient(circle,#e2648f 1.2px,transparent 1.7px) 0 0/7px 7px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse 50% 46% at 50% 50%,transparent 45%,#000 100%);mask-image:radial-gradient(ellipse 50% 46% at 50% 50%,transparent 45%,#000 100%)}
+html.mg:not(.mgx) .mgrose.sm{z-index:1}
+html.mg:not(.mgx) .mgbub{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);z-index:1;animation:mgfloat 6s var(--d) ease-in-out infinite}
+html.mg:not(.mgx) .mgbub svg{display:block;width:100%;height:100%}
+@keyframes mgfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 html.mg:not(.mgx) .mgsplash .mgrose{z-index:1}
 html.mg:not(.mgx) .mgfigs{position:absolute;left:0;right:0;bottom:0;height:94%;z-index:2;display:flex;justify-content:center;align-items:flex-end}
 html.mg:not(.mgx) .mgg{position:relative;display:block;flex:none;height:min(84cqh,64cqw);aspect-ratio:832/1216;margin:0 -9cqw;text-decoration:none;animation:mgrise 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.2s + var(--i) * .12s)}
@@ -216,7 +224,7 @@ html.mg:not(.mgx) .cs .thumbs{justify-content:center;gap:12px;padding:14px 16px 
 html.mg:not(.mgx) .cs .thumbs .th{width:54px;height:54px}
 html.mg:not(.mgx) .cs .vis{position:relative!important;top:auto!important;overflow:hidden!important;margin-top:16px;border-radius:0!important;background:#fff!important;border:4px solid #1b1a1d!important;box-shadow:none!important}
 html.mg:not(.mgx) .cs .vis::before,html.mg:not(.mgx) .cs .vis::after{display:none!important}
-html.mg:not(.mgx) .cs .vis .mgbg .mgfl{opacity:.5}
+html.mg:not(.mgx) .cs .vis .mgbg .mgglow{width:min(92%,620px)}
 html.mg:not(.mgx) .cs .vis .fg{position:relative;z-index:2}
 html.mg:not(.mgx) .cs .vis .bign{color:transparent!important;-webkit-text-stroke:2px rgba(226,100,143,.35)!important;font-family:var(--mgs)!important;font-weight:400!important;z-index:1}
 html.mg:not(.mgx) .cs .vis .wm{color:var(--sub);z-index:6}
@@ -316,3 +324,24 @@ html.mg:not(.mgx) .vis.talking .fg{translate:none!important}
 
 /* 世界観カードの立ち絵が縮まないように（横幅に合わせて縮むのを止める） */
 html.mg:not(.mgx) .mgwf .fg{flex:none!important;height:230%!important;width:auto!important;max-width:none!important;max-height:none!important;object-fit:contain!important}
+
+/* ---------- おしゃれ漫画背景 ---------- */
+html.mg:not(.mgx) .mgbg.chic{background:#fffdfc}
+html.mg:not(.mgx) .mgbg.chic::after{display:none}
+html.mg:not(.mgx) .mgtn{position:absolute;inset:0;width:100%;height:100%}
+html.mg:not(.mgx) .mgtn.k{fill:#1b1a1d;opacity:.7}
+html.mg:not(.mgx) .mgtn.p{fill:#e2648f;opacity:.75}
+html.mg:not(.mgx) .mgdisc{position:absolute;left:50%;top:40%;width:min(54%,520px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 38% 34%,#fde6ee,#f7bfd1 70%)}
+html.mg:not(.mgx) .mgring{position:absolute;left:50%;top:40%;width:min(64%,610px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:1.5px solid #1b1a1d;opacity:.8}
+html.mg:not(.mgx) .mgring::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px dashed #e2648f}
+html.mg:not(.mgx) .mgcut{position:absolute;inset:0;width:100%;height:100%}
+html.mg:not(.mgx) .mgstrip{position:absolute;left:0;top:0;bottom:0;width:30px;background:#1b1a1d;overflow:hidden;display:flex;justify-content:center}
+html.mg:not(.mgx) .mgstrip span{writing-mode:vertical-rl;white-space:nowrap;font:400 11px/30px var(--mgf);letter-spacing:.32em;color:#fff;padding-top:24%}
+html.mg:not(.mgx) .mgbg.chic .mgsp{z-index:1}
+html.mg:not(.mgx) .mgsplash .mgbg.chic .mgstrip{left:auto;right:0}
+html.mg:not(.mgx) .cs .vis .mgbg.chic .mgdisc{top:36%;width:min(78%,480px)}
+html.mg:not(.mgx) .cs .vis .mgbg.chic .mgring{top:36%;width:min(90%,560px)}
+@media (max-width:700px){html.mg:not(.mgx) .mgstrip{width:22px}html.mg:not(.mgx) .mgstrip span{font-size:9px;line-height:22px}html.mg:not(.mgx) .mgdisc{width:80%}html.mg:not(.mgx) .mgring{width:92%}}
+html.mg:not(.mgx) .mgtn.k{opacity:.55}
+html.mg:not(.mgx) .mgsplash .mgnar{right:44px}
+@media (max-width:700px){html.mg:not(.mgx) .mgsplash .mgnar{right:30px}}

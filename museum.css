@@ -425,3 +425,11 @@ html.mu:not(.mux) .muttl{white-space:normal!important;word-break:keep-all!import
 #muenv .env{display:block!important}
 
 html.mu:not(.mux) .muoff2{margin:18px auto 6px;font-size:13px;padding:10px 26px}
+/* スマホ：名札が額のふちで切れたり、四隅の飾りと重なったりしないように */
+@media (max-width:860px){
+  html.mu:not(.mux) .mucase{height:min(64svh,132vw);min-height:420px}
+  html.mu:not(.mux) .mufigs{padding:0 4% 50px!important}
+  html.mu:not(.mux) .mug{max-width:46%!important;margin:0 -7vw!important}html.mu:not(.mux) .mug.mid{max-width:56%!important}
+  html.mu:not(.mux) .mufg{height:calc(100% - 34px)!important}
+  html.mu:not(.mux) .muped{bottom:0!important;z-index:7}
+}

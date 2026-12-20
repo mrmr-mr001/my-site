@@ -346,3 +346,6 @@ html.kc:not(.kcx) .kcwf .fg{flex:none!important;height:230%!important;width:auto
 
 /* 映像の後ろ：図形の部屋はなし。暗い画面にうっすら光だけ */
 html.kc:not(.kcx) .kcfeed,html.kc:not(.kcx) .cs .vis,html.kc:not(.kcx) .kccb{background:radial-gradient(ellipse 70% 60% at 50% 40%,#18211d,#0a0d0c 75%)!important}
+
+/* スマホ：画面の四隅の録画表示の文字が、トップの見出しや中身と重なるので、文字だけ隠す（角の枠は残す） */
+@media (max-width:600px){html.kc:not(.kcx) #kchud b{display:none}}

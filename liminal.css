@@ -396,3 +396,6 @@ html.lite #lmvhs .gr,html.lite #lmbg .haze{display:none}
 
 /* 世界観カードの立ち絵が縮まないように（横幅に合わせて縮むのを止める） */
 html.lm:not(.lmx) .lmwf .fg{flex:none!important;height:230%!important;width:auto!important;max-width:none!important;max-height:none!important;object-fit:contain!important}
+
+/* スマホ：画面の「▶ PLAY」「SP 0:00:00」の表示が、アイコンや下の窓と重なるので隠す */
+@media (max-width:600px){html.lm:not(.lmx) #lmvhs b{display:none}}

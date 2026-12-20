@@ -192,9 +192,9 @@
 <meta property="og:site_name" content="OC ARCHIVE">
 <meta property="og:title" content="OC ARCHIVE">
 <meta property="og:description" content="うちの子 総合アーカイブ">
-<meta property="og:url" content="https://mmrr-max.github.io/my-site/">
-<meta property="og:image" content="https://mmrr-max.github.io/my-site/ogp.png?v=2">
-<meta property="og:image:secure_url" content="https://mmrr-max.github.io/my-site/ogp.png?v=2">
+<meta property="og:url" content="https://mrmr-mr001.github.io/my-site/">
+<meta property="og:image" content="https://mrmr-mr001.github.io/my-site/ogp.png?v=3">
+<meta property="og:image:secure_url" content="https://mrmr-mr001.github.io/my-site/ogp.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
@@ -203,7 +203,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="OC ARCHIVE">
 <meta name="twitter:description" content="うちの子 総合アーカイブ">
-<meta name="twitter:image" content="https://mmrr-max.github.io/my-site/ogp.png?v=2">
+<meta name="twitter:image" content="https://mrmr-mr001.github.io/my-site/ogp.png?v=3">
 <meta name="twitter:image:alt" content="OC ARCHIVE うちの子 総合アーカイブ">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&family=Shippori+Mincho:wght@500;800&family=Kaisei+Decol:wght@700&family=Zen+Maru+Gothic:wght@500;900&family=Fredoka:wght@500;600;700&family=UnifrakturMaguntia&family=Cinzel+Decorative:wght@400;700&family=Pinyon+Script&family=Oswald:wght@500;700&family=Cormorant+Garamond:ital,wght@1,600&family=Cinzel:wght@700&family=Dela+Gothic+One&family=Zen+Old+Mincho:wght@500;700&family=Kiwi+Maru:wght@500&family=DotGothic16&family=Orbitron:wght@700&family=Press+Start+2P&display=swap">
@@ -1335,6 +1335,12 @@ html.gold:not(.ura):not(.ushi) .ft{--ink:#3b2c18;--sub:#8c7652}
 @keyframes silh{0%{filter:brightness(0) opacity(.85)}40%{filter:brightness(0) opacity(1)}}
 /* 2. しゃべる */
 .vis{cursor:pointer}
+.cs .vis>img.fg{display:block;margin-left:auto;margin-right:auto}
+/* 立ち絵がしゃべっているあいだは、吹き出しと重なる札や文字を隠し、左右の矢印は薄くする */
+.cs .vis :is(.cyhud,.lmrec,.mgstrip,.kchd,.kctrk,.dmsky,.apgate){transition:opacity .3s}
+.cs .vis.speaking :is(.cyhud,.lmrec,.mgstrip,.kchd,.kctrk,.dmsky,.apgate){opacity:0!important}
+.cs .vis .arw{transition:opacity .3s}
+.cs .vis.speaking .arw{opacity:.25!important}
 .vbub{position:absolute;z-index:7;left:50%;top:8%;translate:-50% 0;max-width:min(86%,340px);padding:12px 18px;background:var(--card);color:var(--ink);border:1.5px solid var(--cc,var(--accent));border-radius:16px;font-size:15px;line-height:1.7;box-shadow:0 10px 26px rgba(0,0,0,.35);opacity:0;scale:.6;transform-origin:50% 120%;transition:opacity .2s,scale .25s cubic-bezier(.3,1.6,.5,1);pointer-events:none;min-width:3em;text-align:center}
 .vbub::after{content:"";position:absolute;left:50%;bottom:-8px;width:14px;height:14px;translate:-50% 0;rotate:45deg;background:var(--card);border-right:1.5px solid var(--cc,var(--accent));border-bottom:1.5px solid var(--cc,var(--accent))}
 .vbub.on{opacity:1;scale:1}
@@ -4342,8 +4348,8 @@ function speak(vis) {
   const L = charLines(c, label); if (!L.length) return;
   let t = L[Math.floor(Math.random() * L.length)]; if (L.length > 1 && t === lastSay) t = L[(L.indexOf(t) + 1) % L.length]; lastSay = t;
   let b = vis.querySelector('.vbub'); if (!b) { b = document.createElement('div'); b.className = 'vbub'; vis.appendChild(b); }
-  b.classList.remove('on'); void b.offsetWidth; b.textContent = ''; placeBub(vis, b); b.classList.add('on'); clearTimeout(speakT);
-  const hide = () => { b.classList.remove('on'); vis.classList.remove('talking'); };
+  b.classList.remove('on'); void b.offsetWidth; b.textContent = ''; placeBub(vis, b); b.classList.add('on'); vis.classList.add('speaking'); clearTimeout(speakT);
+  const hide = () => { b.classList.remove('on'); vis.classList.remove('talking', 'speaking'); };
   if (calm) b.textContent = t; else { let k = 0; const step = () => { b.textContent = t.slice(0, ++k); if (k < t.length) speakT = setTimeout(step, 40); else speakT = setTimeout(hide, 2600); }; step(); return; }
   speakT = setTimeout(hide, 3200);
 }

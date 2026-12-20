@@ -296,7 +296,7 @@ html.wi:not(.wix) .vis.talking .fg{translate:none!important}
   html.wi:not(.wix) .csm{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto}
   html.wi:not(.wix) .csm>.info,html.wi:not(.wix) .csm>.vis,html.wi:not(.wix) .csm>.wiib{grid-column:1;grid-row:auto}
   html.wi:not(.wix) .csm>.info{order:3}
-  html.wi:not(.wix) .cs .vis{aspect-ratio:auto;height:60svh!important;margin:10px 4px 0}
+  html.wi:not(.wix) .cs .vis{aspect-ratio:auto;height:60svh!important;margin:10px 0 0}
   html.wi:not(.wix) .wiib{margin:0 4px 10px}
   html.wi:not(.wix) .wiport{padding-top:70px}
 }

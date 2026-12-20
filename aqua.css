@@ -316,7 +316,16 @@ html.aq:not(.aqx) .who{color:var(--aqc)!important}
 html.aq:not(.aqx) .wtag{border-radius:999px!important;background:rgba(127,232,255,.25)!important;color:#fff!important;border:0!important}
 html.aq:not(.aqx) .gi{border-radius:22px!important;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(170,235,255,.35),0 12px 30px rgba(0,10,30,.4)!important;border:0!important}
 html.aq:not(.aqx) .gi::after{display:none!important}
-html.aq:not(.aqx) .wb{border-radius:26px!important;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(170,235,255,.35)!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.aq:not(.aqx) .wb{text-decoration:none!important;--wink:#e9fbff!important;--wsub:#a7d7ea!important;--wacc:#7fe8ff!important;background:linear-gradient(180deg,rgba(11,74,114,.6),rgba(2,12,28,.9))!important;color:#e9fbff!important;clip-path:none;overflow:hidden;border:1px solid rgba(170,235,255,.35)!important;border-radius:26px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 30px rgba(0,20,50,.35)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html.aq:not(.aqx) .wb::after{display:none!important}
+html.aq:not(.aqx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#7fe8ff 30%,transparent)!important;opacity:1!important;font-family:"Cormorant Garamond",serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.aq:not(.aqx) .wb .m{text-decoration:none!important;color:#7fe8ff!important;font-family:"Zen Kaku Gothic New",sans-serif!important;text-shadow:none!important;}
+html.aq:not(.aqx) .wb h3{text-decoration:none!important;color:#e9fbff!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"Shippori Mincho B1",serif!important;text-shadow:none!important;}
+html.aq:not(.aqx) .wb p{text-decoration:none!important;color:#a7d7ea!important;font-family:"Zen Kaku Gothic New",sans-serif!important;text-shadow:none!important}
+html.aq:not(.aqx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"Zen Kaku Gothic New",sans-serif;border:1px solid rgba(170,235,255,.5)!important;background:rgba(127,232,255,.12)!important;color:#e9fbff!important;border-radius:999px!important;padding:6px 20px!important}
+html.aq:not(.aqx) .wb .more::before,html.aq:not(.aqx) .wb .more::after{display:none!important}
+html.aq:not(.aqx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(127,232,255,.22),transparent 65%)!important}
 html.aq:not(.aqx) .orn,html.aq:not(.aqx) .sec+.sec::before{display:none!important}
 html.aq:not(.aqx) .ft{margin-top:40px!important;border-radius:40px 40px 0 0!important;border:0!important;background:linear-gradient(180deg,rgba(6,40,72,.75),#020c1c)!important;box-shadow:inset 0 1px 0 rgba(200,245,255,.35)!important;color:var(--sub)}
 html.aq:not(.aqx) .ft nav::before,html.aq:not(.aqx) .ft b::before,html.aq:not(.aqx) .ft b::after,html.aq:not(.aqx) .ft::before{display:none!important}

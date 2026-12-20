@@ -295,7 +295,17 @@ html.kc:not(.kcx) .who{color:var(--kg)!important}
 html.kc:not(.kcx) .wtag{border-radius:0!important;background:none!important;color:var(--ky)!important;border:1px solid rgba(242,201,76,.5)!important}
 html.kc:not(.kcx) .gi{border-radius:0!important;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.5)!important;border:6px solid #e8e4d8!important;border-bottom-width:22px!important}
 html.kc:not(.kcx) .gi::after{display:none!important}
-html.kc:not(.kcx) .wb{border-radius:0!important;overflow:hidden;border:1px solid #2c4236!important;box-shadow:none!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.kc:not(.kcx) .wb{text-decoration:none!important;--wink:#cfdcd2!important;--wsub:#86998e!important;--wacc:#7dffb0!important;background:repeating-linear-gradient(0deg,rgba(125,255,176,.03) 0 1px,transparent 1px 3px),#0d1311!important;color:#cfdcd2!important;clip-path:none;overflow:hidden;border:1px solid #2c4236!important;border-radius:0!important;box-shadow:none!important}
+html.kc:not(.kcx) .wb::after{display:none!important}
+html.kc:not(.kcx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#7dffb0 30%,transparent)!important;opacity:1!important;font-family:"Share Tech Mono",monospace!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.kc:not(.kcx) .wb .m{text-decoration:none!important;color:#7dffb0!important;font-family:"BIZ UDGothic",monospace!important;text-shadow:none!important;}
+html.kc:not(.kcx) .wb h3{text-decoration:none!important;color:#cfdcd2!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"BIZ UDGothic",monospace!important;text-shadow:none!important;}
+html.kc:not(.kcx) .wb p{text-decoration:none!important;color:#86998e!important;font-family:"BIZ UDGothic",monospace!important;text-shadow:none!important}
+html.kc:not(.kcx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"BIZ UDGothic",monospace;border:1px solid #7dffb0!important;background:none!important;color:#7dffb0!important;border-radius:0!important;padding:5px 14px!important;font-family:monospace!important}
+html.kc:not(.kcx) .wb .more::before,html.kc:not(.kcx) .wb .more::after{display:none!important}
+html.kc:not(.kcx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(125,255,176,.1),transparent 65%)!important}
+html.kc:not(.kcx) .wb::before{content:"● LIVE";position:absolute;right:16px;top:12px;z-index:3;font:12px monospace;color:#ff5a52;letter-spacing:.1em}
 html.kc:not(.kcx) .orn,html.kc:not(.kcx) .sec+.sec::before{display:none!important}
 html.kc:not(.kcx) .ft{margin-top:60px!important;border-radius:0!important;border:0!important;border-top:1px solid #2c4236!important;background:#0a0e0c!important;color:var(--kt);box-shadow:none!important}
 html.kc:not(.kcx) .ft nav::before,html.kc:not(.kcx) .ft b::before,html.kc:not(.kcx) .ft b::after,html.kc:not(.kcx) .ft::before{display:none!important}

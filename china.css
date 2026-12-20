@@ -283,7 +283,16 @@ html.cn:not(.cnx) .who{color:var(--cng)!important}
 html.cn:not(.cnx) .wtag{border-radius:0!important;background:#9c1b17!important;color:#fbe9d0!important;border:0!important}
 html.cn:not(.cnx) .gi{border-radius:0!important;box-shadow:inset 0 0 0 1px rgba(212,175,106,.5)!important;border:0!important}
 html.cn:not(.cnx) .gi::after{display:none!important}
-html.cn:not(.cnx) .wb{border-radius:0!important;box-shadow:inset 0 0 0 1px rgba(212,175,106,.5)!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.cn:not(.cnx) .wb{text-decoration:none!important;--wink:#f2dca6!important;--wsub:#bf9f7f!important;--wacc:#d4af6a!important;background:linear-gradient(160deg,#2a0d0b,#140808)!important;color:#f2dca6!important;clip-path:none;overflow:hidden;border:1px solid rgba(212,175,106,.6)!important;border-radius:0!important;box-shadow:inset 0 0 0 6px #1a0908,inset 0 0 0 7px rgba(212,175,106,.35)!important}
+html.cn:not(.cnx) .wb::after{display:none!important}
+html.cn:not(.cnx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#d4af6a 30%,transparent)!important;opacity:1!important;font-family:"Cinzel",serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.cn:not(.cnx) .wb .m{text-decoration:none!important;color:#d4af6a!important;font-family:"Zen Old Mincho",serif!important;text-shadow:none!important;}
+html.cn:not(.cnx) .wb h3{text-decoration:none!important;color:#f2dca6!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"Zen Old Mincho",serif!important;text-shadow:none!important;}
+html.cn:not(.cnx) .wb p{text-decoration:none!important;color:#bf9f7f!important;font-family:"Zen Old Mincho",serif!important;text-shadow:none!important}
+html.cn:not(.cnx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"Zen Old Mincho",serif;border:1px solid #d4af6a!important;background:rgba(179,34,29,.35)!important;color:#f2dca6!important;border-radius:0!important;padding:6px 18px!important}
+html.cn:not(.cnx) .wb .more::before,html.cn:not(.cnx) .wb .more::after{display:none!important}
+html.cn:not(.cnx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(179,34,29,.35),transparent 65%)!important}
 html.cn:not(.cnx) .orn,html.cn:not(.cnx) .sec+.sec::before{display:none!important}
 html.cn:not(.cnx) .ft{margin-top:30px!important;border-radius:0!important;border:0!important;background:linear-gradient(180deg,#2a0909,#140606)!important;box-shadow:inset 0 1px 0 rgba(212,175,106,.6),inset 0 6px 0 #140606,inset 0 7px 0 rgba(212,175,106,.25)!important;color:var(--sub)}
 html.cn:not(.cnx) .ft nav::before,html.cn:not(.cnx) .ft b::before,html.cn:not(.cnx) .ft b::after,html.cn:not(.cnx) .ft::before{display:none!important}
@@ -419,3 +428,6 @@ html.cn:not(.cnx) .today .tv{border-radius:50% 50% 4px 4px/30% 30% 4px 4px!impor
 
 /* 立ち絵がスクロールについてこないように */
 html.cn:not(.cnx) .cs .vis{position:relative!important;top:auto!important}
+
+/* 左の縦メニューに、お手紙と音楽のボタンが隠れないように */
+@media (min-width:861px){html.cn:not(.cnx) #mailb,html.cn:not(.cnx) #bgmb{left:108px!important}}

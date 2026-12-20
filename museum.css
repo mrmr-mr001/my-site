@@ -265,7 +265,16 @@ html.mu:not(.mux) .who{color:var(--mur)!important}
 html.mu:not(.mux) .wtag{border-radius:0!important;background:var(--muv)!important;color:#efe3c8!important;border:0!important}
 html.mu:not(.mux) .gi{border-radius:0!important;overflow:hidden;border:8px solid transparent!important;border-image:linear-gradient(135deg,#e3c78f,#8a6a35 30%,#d9bd85 50%,#7b5d30 70%,#c9a86e) 1!important;box-shadow:0 10px 20px rgba(0,0,0,.4)!important}
 html.mu:not(.mux) .gi::after{display:none!important}
-html.mu:not(.mux) .wb{border-radius:0!important;overflow:hidden;border:8px solid transparent!important;border-image:linear-gradient(135deg,#e3c78f,#8a6a35 30%,#d9bd85 50%,#7b5d30 70%,#c9a86e) 1!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.mu:not(.mux) .wb{text-decoration:none!important;--wink:#2b2118!important;--wsub:#6f5a44!important;--wacc:#7a1f1f!important;background:#f4ead4!important;color:#2b2118!important;clip-path:none;overflow:hidden;border:8px solid transparent!important;border-image:linear-gradient(135deg,#e3c78f,#8a6a35 30%,#d9bd85 50%,#7b5d2e 70%,#e3c78f) 1!important;border-radius:0!important;box-shadow:inset 0 0 0 1px rgba(43,33,24,.25),0 12px 28px rgba(0,0,0,.35)!important}
+html.mu:not(.mux) .wb::after{display:none!important}
+html.mu:not(.mux) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#7a1f1f 30%,transparent)!important;opacity:1!important;font-family:"Cormorant Garamond",serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.mu:not(.mux) .wb .m{text-decoration:none!important;color:#7a1f1f!important;font-family:"Zen Old Mincho",serif!important;text-shadow:none!important;}
+html.mu:not(.mux) .wb h3{text-decoration:none!important;color:#2b2118!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"Shippori Mincho B1",serif!important;text-shadow:none!important;}
+html.mu:not(.mux) .wb p{text-decoration:none!important;color:#6f5a44!important;font-family:"Zen Old Mincho",serif!important;text-shadow:none!important}
+html.mu:not(.mux) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"Zen Old Mincho",serif;border:0!important;border-bottom:1px solid #7a1f1f!important;background:none!important;color:#7a1f1f!important;border-radius:0!important;padding:0 0 2px!important;font-style:italic}
+html.mu:not(.mux) .wb .more::before,html.mu:not(.mux) .wb .more::after{display:none!important}
+html.mu:not(.mux) .wb .fs{background:radial-gradient(circle at 50% 30%,rgba(255,240,200,.8),transparent 60%)!important}
 html.mu:not(.mux) .orn,html.mu:not(.mux) .sec+.sec::before{display:none!important}
 html.mu:not(.mux) .ft{margin-top:50px!important;border-radius:0!important;border:0!important;background:linear-gradient(180deg,#2a190e,#160d07)!important;box-shadow:inset 0 1px 0 var(--mub),inset 0 4px 0 #2a190e,inset 0 5px 0 rgba(176,141,87,.4)!important;color:#a48c6a}
 html.mu:not(.mux) .ft nav::before,html.mu:not(.mux) .ft b::before,html.mu:not(.mux) .ft b::after,html.mu:not(.mux) .ft::before{display:none!important}

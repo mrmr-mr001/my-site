@@ -195,7 +195,7 @@ html.kt:not(.ktx) .cs .thumbs{justify-content:center;gap:6px;padding:10px 10px 1
 html.kt:not(.ktx) .cs .thumbs .th{width:50px;height:50px}
 html.kt:not(.ktx) .cs .vis{position:relative!important;top:auto!important;overflow:hidden!important;margin-top:12px;border-radius:0!important;background:repeating-linear-gradient(0deg,rgba(65,255,122,.035) 0 1px,transparent 1px 4px),#020402!important;border:1px dashed #1f5a30!important;box-shadow:none!important}
 html.kt:not(.ktx) .cs .vis::before{display:none!important}
-html.kt:not(.ktx) .cs .vis::after{content:""!important;display:block!important;position:absolute!important;inset:0!important;z-index:5!important;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)!important;border:0!important;opacity:1!important;transform:none!important;-webkit-mask:none!important;mask:none!important}
+html.kt:not(.ktx) .cs .vis::after{content:""!important;display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;aspect-ratio:auto!important;max-width:none!important;max-height:none!important;z-index:5!important;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)!important;border:0!important;opacity:1!important;transform:none!important;-webkit-mask:none!important;mask:none!important}
 html.kt:not(.ktx) .ktvt{position:absolute;left:10px;top:8px;z-index:7;font:13px var(--kf);color:#5f9a70}
 html.kt:not(.ktx) .cs .vis .fg{position:relative;z-index:2}
 html.kt:not(.ktx) .cs .vis .bign{color:transparent!important;-webkit-text-stroke:1px rgba(65,255,122,.1)!important;font-family:var(--kf)!important;font-weight:700!important;z-index:1}
@@ -254,7 +254,17 @@ html.kt:not(.ktx) .who{color:var(--kc)!important}
 html.kt:not(.ktx) .wtag{border-radius:0!important;background:none!important;color:var(--kc)!important;border:1px solid var(--kc)!important}
 html.kt:not(.ktx) .gi{border-radius:0!important;overflow:hidden;box-shadow:none!important;border:1px solid #1f5a30!important}
 html.kt:not(.ktx) .gi::after{display:none!important}
-html.kt:not(.ktx) .wb{border-radius:0!important;overflow:hidden;border:1px solid #1f5a30!important;box-shadow:none!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.kt:not(.ktx) .wb{text-decoration:none!important;--wink:#41ff7a!important;--wsub:#8fe3a6!important;--wacc:#41ff7a!important;background:#050805!important;color:#41ff7a!important;clip-path:none;overflow:hidden;border:1px solid #1f5a30!important;border-radius:0!important;box-shadow:none!important}
+html.kt:not(.ktx) .wb::after{display:none!important}
+html.kt:not(.ktx) .wb .big{color:transparent!important;-webkit-text-stroke:1px rgba(65,255,122,.12)!important;opacity:1!important;font-family:"BIZ UDGothic",monospace!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.kt:not(.ktx) .wb .m{text-decoration:none!important;color:#41ff7a!important;font-family:"BIZ UDGothic",monospace!important;text-shadow:none!important;}
+html.kt:not(.ktx) .wb h3{text-decoration:none!important;color:#41ff7a!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"BIZ UDGothic",monospace!important;text-shadow:none!important;}
+html.kt:not(.ktx) .wb p{text-decoration:none!important;color:#8fe3a6!important;font-family:"BIZ UDGothic",monospace!important;text-shadow:none!important}
+html.kt:not(.ktx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"BIZ UDGothic",monospace;border:0!important;background:none!important;color:#58d6ff!important;border-radius:0!important;padding:0!important;font-family:monospace!important}
+html.kt:not(.ktx) .wb .more::before,html.kt:not(.ktx) .wb .more::after{display:none!important}
+html.kt:not(.ktx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(65,255,122,.08),transparent 65%)!important}
+html.kt:not(.ktx) .wb h3::before{content:"> ";color:#1f9e48}
 html.kt:not(.ktx) .orn,html.kt:not(.ktx) .sec+.sec::before{display:none!important}
 html.kt:not(.ktx) .ft{margin-top:40px!important;border-radius:0!important;border:0!important;border-top:1px solid #1f5a30!important;background:#020402!important;color:#c8ffd8;box-shadow:none!important}
 html.kt:not(.ktx) .ft nav::before,html.kt:not(.ktx) .ft b::before,html.kt:not(.ktx) .ft b::after,html.kt:not(.ktx) .ft::before{display:none!important}

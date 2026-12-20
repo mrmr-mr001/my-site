@@ -55,7 +55,7 @@ html.bb:not(.bbx) .bbp{position:relative;padding:10px clamp(10px,2vw,20px) 14px;
 html.bb:not(.bbx) .sh{position:relative;display:block!important;margin:0 0 6px!important;padding:0!important;font-weight:400;text-align:left}
 html.bb:not(.bbx) .sh::after,html.bb:not(.bbx) .sh::before,html.bb:not(.bbx) .sh .e::after,html.bb:not(.bbx) .sh .e::before,html.bb:not(.bbx) .sh .j::before{display:none!important}
 html.bb:not(.bbx) .sh .e,html.bb:not(.bbx) .sh .j{display:none!important}
-html.bb:not(.bbx) .sh::after{content:attr(data-ttl)!important;display:block!important;position:static!important;width:auto!important;height:auto!important;background:none!important;border:0!important;opacity:1!important;transform:none!important;font:700 clamp(17px,2vw,21px)/1.4 var(--bbf);color:#ff0000}
+html.bb:not(.bbx) .sh::after{content:attr(data-ttl)!important;display:block!important;-webkit-mask:none!important;mask:none!important;position:static!important;width:auto!important;height:auto!important;background:none!important;border:0!important;opacity:1!important;transform:none!important;font:700 clamp(17px,2vw,21px)/1.4 var(--bbf);color:#ff0000}
 html.bb:not(.bbx) .sh:not([data-ttl])::after{content:none!important}
 html.bb:not(.bbx) .sh:not([data-ttl]) .e{display:block!important;font:700 clamp(17px,2vw,21px)/1.4 var(--bbf)!important;color:#ff0000!important;background:none!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;text-transform:none!important;letter-spacing:0}
 /* レス */
@@ -238,7 +238,16 @@ html.bb:not(.bbx) .who{color:#228b22!important;font-weight:700}
 html.bb:not(.bbx) .wtag{border-radius:0!important;background:none!important;color:#228b22!important;border:0!important}
 html.bb:not(.bbx) .gi{border-radius:0!important;overflow:hidden;box-shadow:none!important;border:1px solid #bbb!important}
 html.bb:not(.bbx) .gi::after{display:none!important}
-html.bb:not(.bbx) .wb{border-radius:0!important;overflow:hidden;border:1px solid #bbb!important;box-shadow:none!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.bb:not(.bbx) .wb{text-decoration:none!important;--wink:#000!important;--wsub:#333!important;--wacc:#228b22!important;background:#fff!important;color:#000!important;clip-path:none;overflow:hidden;border:1px solid #bbb!important;border-radius:0!important;box-shadow:none!important}
+html.bb:not(.bbx) .wb::after{display:none!important}
+html.bb:not(.bbx) .wb .big{color:transparent!important;-webkit-text-stroke:1px rgba(0,0,0,.06)!important;opacity:1!important;font-family:"BIZ UDPGothic",sans-serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.bb:not(.bbx) .wb .m{text-decoration:none!important;color:#228b22!important;font-family:"BIZ UDPGothic",sans-serif!important;text-shadow:none!important;}
+html.bb:not(.bbx) .wb h3{text-decoration:none!important;color:#000!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"BIZ UDPGothic",sans-serif!important;text-shadow:none!important;color:#ff0000!important}
+html.bb:not(.bbx) .wb p{text-decoration:none!important;color:#333!important;font-family:"BIZ UDPGothic",sans-serif!important;text-shadow:none!important}
+html.bb:not(.bbx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"BIZ UDPGothic",sans-serif;border:0!important;background:none!important;color:#0000ff!important;text-decoration:underline!important;border-radius:0!important;padding:0!important}
+html.bb:not(.bbx) .wb .more::before,html.bb:not(.bbx) .wb .more::after{display:none!important}
+html.bb:not(.bbx) .wb .fs{background:none!important}
 html.bb:not(.bbx) .orn,html.bb:not(.bbx) .sec+.sec::before{display:none!important}
 html.bb:not(.bbx) .ft{margin-top:40px!important;border-radius:0!important;border:0!important;border-top:1px solid #bbb!important;background:#efefef!important;color:#000;box-shadow:none!important}
 html.bb:not(.bbx) .ft nav::before,html.bb:not(.bbx) .ft b::before,html.bb:not(.bbx) .ft b::after,html.bb:not(.bbx) .ft::before{display:none!important}
@@ -263,3 +272,10 @@ html.bb:not(.bbx) .vis.talking .fg{translate:none!important}
   html.bb:not(.bbx) .cs{padding-top:72px}
 }
 html.bb:not(.bbx) #bgfx{display:none!important}
+
+/* 掛け合いの見出しの十字架：赤い見出しと重ならないよう、名前欄と同じ緑に */
+html.bb:not(.bbx) .talk h3::before{color:#228b22!important}
+/* マスクで描いている十字架のアイコンも同じ緑に（リンク・診断・トロフィー・季節など） */
+html.bb:not(.bbx) .links i,html.bb:not(.bbx) .links .mashb i,html.bb:not(.bbx) .egg i,html.bb:not(.bbx) .lock i,html.bb:not(.bbx) .sdst .cr,html.bb:not(.bbx) .ssn i,html.bb:not(.bbx) .lgc i{background:#228b22!important;border-radius:0!important}
+html.bb:not(.bbx) .achp i::after,html.bb:not(.bbx) .ac.got i::after,html.bb:not(.bbx) .frag::before{background:#228b22!important}
+html.bb:not(.bbx) .notice b{font:700 14px var(--bbf)!important;color:#228b22!important;letter-spacing:0!important;text-transform:none!important}

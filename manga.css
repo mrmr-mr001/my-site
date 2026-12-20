@@ -283,7 +283,16 @@ html.mg:not(.mgx) .who{color:var(--pk3)!important}
 html.mg:not(.mgx) .wtag{border-radius:999px!important;background:#1b1a1d!important;color:#fff!important;border:0!important}
 html.mg:not(.mgx) .gi{border-radius:0!important;overflow:hidden;box-shadow:none!important;border:3px solid #1b1a1d!important}
 html.mg:not(.mgx) .gi::after{display:none!important}
-html.mg:not(.mgx) .wb{border-radius:0!important;overflow:hidden;border:3px solid #1b1a1d!important;box-shadow:none!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.mg:not(.mgx) .wb{text-decoration:none!important;--wink:#1b1a1d!important;--wsub:#5e5a63!important;--wacc:#e2648f!important;background:radial-gradient(rgba(27,26,29,.13) 1px,transparent 1.4px) 0 0/7px 7px,#fffdfb!important;color:#1b1a1d!important;clip-path:none;overflow:hidden;border:3px solid #1b1a1d!important;border-radius:0!important;box-shadow:6px 6px 0 #1b1a1d!important}
+html.mg:not(.mgx) .wb::after{display:none!important}
+html.mg:not(.mgx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#e2648f 30%,transparent)!important;opacity:1!important;font-family:"Parisienne",cursive!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.mg:not(.mgx) .wb .m{text-decoration:none!important;color:#e2648f!important;font-family:"Zen Maru Gothic",sans-serif!important;text-shadow:none!important;}
+html.mg:not(.mgx) .wb h3{text-decoration:none!important;color:#1b1a1d!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"Kaisei Decol",serif!important;text-shadow:none!important;}
+html.mg:not(.mgx) .wb p{text-decoration:none!important;color:#5e5a63!important;font-family:"Zen Maru Gothic",sans-serif!important;text-shadow:none!important}
+html.mg:not(.mgx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"Zen Maru Gothic",sans-serif;border:2px solid #1b1a1d!important;background:#fff!important;color:#1b1a1d!important;border-radius:20px!important;padding:6px 18px!important}
+html.mg:not(.mgx) .wb .more::before,html.mg:not(.mgx) .wb .more::after{display:none!important}
+html.mg:not(.mgx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(243,154,182,.4),transparent 62%)!important}
 html.mg:not(.mgx) .orn,html.mg:not(.mgx) .sec+.sec::before{display:none!important}
 html.mg:not(.mgx) .ft{margin-top:60px!important;border-radius:0!important;border:0!important;border-top:4px solid #1b1a1d!important;background:radial-gradient(circle,#e2648f 1.2px,transparent 1.7px) 0 0/7px 7px,#fff!important;color:#1b1a1d;box-shadow:none!important}
 html.mg:not(.mgx) .ft nav::before,html.mg:not(.mgx) .ft b::before,html.mg:not(.mgx) .ft b::after,html.mg:not(.mgx) .ft::before{display:none!important}

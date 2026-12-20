@@ -306,7 +306,16 @@ html.nk:not(.nkx) .who{color:#b0607a!important}
 html.nk:not(.nkx) .wtag{border-radius:999px!important;background:var(--nkk)!important;color:#fbf6ef!important;border:0!important}
 html.nk:not(.nkx) .gi{border-radius:16px!important;overflow:hidden;box-shadow:0 0 0 2px var(--nkk),0 7px 21px rgba(27,24,32,.14)!important;border:0!important}
 html.nk:not(.nkx) .gi::after{display:none!important}
-html.nk:not(.nkx) .wb{border-radius:16px!important;overflow:hidden;box-shadow:0 0 0 2px var(--nkk)!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.nk:not(.nkx) .wb{text-decoration:none!important;--wink:#2b2633!important;--wsub:#857a8f!important;--wacc:#c97a8e!important;background:#fffaf3!important;color:#2b2633!important;clip-path:none;overflow:hidden;border:2px solid #1b1820!important;border-radius:18px!important;box-shadow:5px 5px 0 #f6d6dd!important}
+html.nk:not(.nkx) .wb::after{display:none!important}
+html.nk:not(.nkx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#c97a8e 30%,transparent)!important;opacity:1!important;font-family:"Playfair Display",serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.nk:not(.nkx) .wb .m{text-decoration:none!important;color:#c97a8e!important;font-family:"Zen Maru Gothic",sans-serif!important;text-shadow:none!important;}
+html.nk:not(.nkx) .wb h3{text-decoration:none!important;color:#2b2633!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"Zen Maru Gothic",sans-serif!important;text-shadow:none!important;}
+html.nk:not(.nkx) .wb p{text-decoration:none!important;color:#857a8f!important;font-family:"Zen Maru Gothic",sans-serif!important;text-shadow:none!important}
+html.nk:not(.nkx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"Zen Maru Gothic",sans-serif;border:0!important;background:#1b1820!important;color:#fbf6ef!important;border-radius:999px!important;padding:7px 20px!important}
+html.nk:not(.nkx) .wb .more::before,html.nk:not(.nkx) .wb .more::after{display:none!important}
+html.nk:not(.nkx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(232,165,180,.35),transparent 65%)!important}
 html.nk:not(.nkx) .orn,html.nk:not(.nkx) .sec+.sec::before{display:none!important}
 html.nk:not(.nkx) .ft{margin-top:50px!important;border-radius:28px 28px 0 0!important;border:0!important;background:var(--nkk)!important;color:#c4b8a8}
 html.nk:not(.nkx) .ft nav::before,html.nk:not(.nkx) .ft b::before,html.nk:not(.nkx) .ft b::after,html.nk:not(.nkx) .ft::before{display:none!important}

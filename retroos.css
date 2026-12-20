@@ -277,7 +277,18 @@ html.pc:not(.pcx) .who{color:#000080!important;font-weight:700}
 html.pc:not(.pcx) .wtag{border-radius:0!important;background:#000080!important;color:#fff!important;border:0!important}
 html.pc:not(.pcx) .gi{border-radius:0!important;overflow:hidden;box-shadow:var(--pcin)!important;border:0!important;padding:2px}
 html.pc:not(.pcx) .gi::after{display:none!important}
-html.pc:not(.pcx) .wb{border-radius:0!important;overflow:hidden;border:0!important;box-shadow:var(--pcin)!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.pc:not(.pcx) .wb{text-decoration:none!important;--wink:#000!important;--wsub:#202020!important;--wacc:#000080!important;background:#c0c0c0!important;color:#000!important;clip-path:none;overflow:hidden;border:0!important;border-radius:0!important;box-shadow:inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px #808080,inset 2px 2px #dfdfdf!important;padding-top:22px!important}
+html.pc:not(.pcx) .wb::after{display:none!important}
+html.pc:not(.pcx) .wb .big{color:transparent!important;-webkit-text-stroke:1px rgba(0,0,0,.06)!important;opacity:1!important;font-family:"DotGothic16",sans-serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.pc:not(.pcx) .wb .m{text-decoration:none!important;color:#000080!important;font-family:"BIZ UDPGothic",sans-serif!important;text-shadow:none!important;}
+html.pc:not(.pcx) .wb h3{text-decoration:none!important;color:#000!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"BIZ UDPGothic",sans-serif!important;text-shadow:none!important;}
+html.pc:not(.pcx) .wb p{text-decoration:none!important;color:#202020!important;font-family:"BIZ UDPGothic",sans-serif!important;text-shadow:none!important}
+html.pc:not(.pcx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"BIZ UDPGothic",sans-serif;border:0!important;background:#c0c0c0!important;color:#000!important;border-radius:0!important;padding:4px 18px!important;box-shadow:inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px #808080,inset 2px 2px #dfdfdf!important}
+html.pc:not(.pcx) .wb .more::before,html.pc:not(.pcx) .wb .more::after{display:none!important}
+html.pc:not(.pcx) .wb .fs{background:#008080!important}
+html.pc:not(.pcx) .wb::before{content:"";position:absolute;left:3px;right:3px;top:3px;height:18px;z-index:3;background:linear-gradient(90deg,#000080,#1084d0)}
+html.pc:not(.pcx) .wb .fs{margin:8px 8px 8px 0;box-shadow:inset 1px 1px #808080,inset -1px -1px #fff}
 html.pc:not(.pcx) .orn,html.pc:not(.pcx) .sec+.sec::before{display:none!important}
 html.pc:not(.pcx) .ft{margin-top:40px!important;border-radius:0!important;border:0!important;background:#c0c0c0!important;color:#000;box-shadow:var(--pcup)!important}
 html.pc:not(.pcx) .ft nav::before,html.pc:not(.pcx) .ft b::before,html.pc:not(.pcx) .ft b::after,html.pc:not(.pcx) .ft::before{display:none!important}

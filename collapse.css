@@ -311,7 +311,16 @@ html.cy:not(.cyx) .wk .m{font:12px var(--cym)!important;color:var(--cy)!importan
 html.cy:not(.cyx) .wk .fs .fg{filter:drop-shadow(2px 0 0 rgba(255,46,91,.5)) drop-shadow(-2px 0 0 rgba(0,234,255,.65))!important}
 html.cy:not(.cyx) .lore section{border-radius:0!important;border:1px solid var(--line)!important;background:rgba(0,0,0,.25)!important}
 html.cy:not(.cyx) .lore h3{font-family:var(--cym)!important;color:var(--cy)!important}
-html.cy:not(.cyx) .wb{border-radius:0!important;border:1px solid var(--line)!important;--wbg:#020f13!important;--wink:var(--ink)!important;--wsub:var(--sub)!important;--wacc:var(--cy)!important;--wf:"M PLUS 1 Code"!important;--wen:"Orbitron"!important;box-shadow:none!important;background:#020f13!important;color:var(--ink)!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.cy:not(.cyx) .wb{text-decoration:none!important;--wink:#c6f7fb!important;--wsub:#62a8b2!important;--wacc:#00eaff!important;background:linear-gradient(180deg,#03161b,#010a0d)!important;color:#c6f7fb!important;clip-path:none;overflow:hidden;border:1px solid #0e3d46!important;border-radius:0!important;box-shadow:inset 0 0 0 1px rgba(0,234,255,.08),0 0 24px rgba(0,234,255,.06)!important}
+html.cy:not(.cyx) .wb::after{display:none!important}
+html.cy:not(.cyx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#00eaff 30%,transparent)!important;opacity:1!important;font-family:"Orbitron",sans-serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.cy:not(.cyx) .wb .m{text-decoration:none!important;color:#00eaff!important;font-family:"M PLUS 1 Code",monospace!important;text-shadow:none!important;}
+html.cy:not(.cyx) .wb h3{text-decoration:none!important;color:#c6f7fb!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"Orbitron","M PLUS 1 Code",sans-serif!important;text-shadow:none!important;text-shadow:0 0 14px rgba(0,234,255,.35)!important}
+html.cy:not(.cyx) .wb p{text-decoration:none!important;color:#62a8b2!important;font-family:"M PLUS 1 Code",monospace!important;text-shadow:none!important}
+html.cy:not(.cyx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"M PLUS 1 Code",monospace;border:1px solid #00eaff!important;background:none!important;color:#00eaff!important;border-radius:0!important;padding:6px 16px!important;font:12px "Share Tech Mono",monospace!important;letter-spacing:.2em}
+html.cy:not(.cyx) .wb .more::before,html.cy:not(.cyx) .wb .more::after{display:none!important}
+html.cy:not(.cyx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(0,234,255,.16),transparent 65%)!important}
 html.cy:not(.cyx) .fig{border-radius:0!important;border:1px solid var(--line)!important;background:rgba(0,0,0,.3)!important}
 html.cy:not(.cyx) .note{font-size:13px;color:var(--sub)}
 html.cy:not(.cyx) .nf{min-height:70vh;font-family:var(--cym)}

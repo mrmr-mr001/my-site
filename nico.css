@@ -254,7 +254,16 @@ html.nv:not(.nvx) .who{color:#0066cc!important;font-weight:700}
 html.nv:not(.nvx) .wtag{border-radius:2px!important;background:#666!important;color:#fff!important;border:0!important}
 html.nv:not(.nvx) .gi{border-radius:0!important;overflow:hidden;box-shadow:none!important;border:1px solid #ccc!important}
 html.nv:not(.nvx) .gi::after{display:none!important}
-html.nv:not(.nvx) .wb{border-radius:4px!important;overflow:hidden;border:1px solid #ccc!important;box-shadow:none!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.nv:not(.nvx) .wb{text-decoration:none!important;--wink:#252525!important;--wsub:#666!important;--wacc:#e5004f!important;background:#fff!important;color:#252525!important;clip-path:none;overflow:hidden;border:1px solid #ccc!important;border-radius:4px!important;box-shadow:none!important}
+html.nv:not(.nvx) .wb::after{display:none!important}
+html.nv:not(.nvx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#e5004f 30%,transparent)!important;opacity:1!important;font-family:"M PLUS 1p",sans-serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.nv:not(.nvx) .wb .m{text-decoration:none!important;color:#e5004f!important;font-family:"M PLUS 1p",sans-serif!important;text-shadow:none!important;}
+html.nv:not(.nvx) .wb h3{text-decoration:none!important;color:#252525!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"M PLUS 1p",sans-serif!important;text-shadow:none!important;}
+html.nv:not(.nvx) .wb p{text-decoration:none!important;color:#666!important;font-family:"M PLUS 1p",sans-serif!important;text-shadow:none!important}
+html.nv:not(.nvx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"M PLUS 1p",sans-serif;border:0!important;background:#0080ff!important;color:#fff!important;border-radius:3px!important;padding:6px 16px!important}
+html.nv:not(.nvx) .wb .more::before,html.nv:not(.nvx) .wb .more::after{display:none!important}
+html.nv:not(.nvx) .wb .fs{background:linear-gradient(180deg,#f4f4f4,#e9e9e9)!important}
 html.nv:not(.nvx) .orn,html.nv:not(.nvx) .sec+.sec::before{display:none!important}
 html.nv:not(.nvx) .ft{margin-top:40px!important;border-radius:0!important;border:0!important;background:linear-gradient(180deg,#3a3a3a,#1e1e1e)!important;color:#ddd;box-shadow:none!important}
 html.nv:not(.nvx) .ft nav::before,html.nv:not(.nvx) .ft b::before,html.nv:not(.nvx) .ft b::after,html.nv:not(.nvx) .ft::before{display:none!important}

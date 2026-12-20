@@ -266,7 +266,16 @@ html.kf:not(.kfx) .who{color:var(--rd)!important}
 html.kf:not(.kfx) .wtag{border-radius:2px!important;background:#2c1b12!important;color:#f3e3c4!important;border:0!important}
 html.kf:not(.kfx) .gi{border-radius:3px!important;overflow:hidden;box-shadow:0 6px 16px rgba(43,29,21,.25)!important;border:5px solid #3a2418!important}
 html.kf:not(.kfx) .gi::after{display:none!important}
-html.kf:not(.kfx) .wb{border-radius:3px!important;overflow:hidden;border:1px solid #c9b090!important;box-shadow:none!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.kf:not(.kfx) .wb{text-decoration:none!important;--wink:#2b1d15!important;--wsub:#6e5a48!important;--wacc:#8e2f2b!important;background:#f4e9d3!important;color:#2b1d15!important;clip-path:none;overflow:hidden;border:1px solid #c9b090!important;border-radius:3px!important;box-shadow:inset 0 0 0 6px #f4e9d3,inset 0 0 0 7px #c9a45c,0 10px 22px rgba(0,0,0,.35)!important}
+html.kf:not(.kfx) .wb::after{display:none!important}
+html.kf:not(.kfx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#8e2f2b 30%,transparent)!important;opacity:1!important;font-family:"Cormorant Garamond",serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.kf:not(.kfx) .wb .m{text-decoration:none!important;color:#8e2f2b!important;font-family:"Zen Old Mincho",serif!important;text-shadow:none!important;}
+html.kf:not(.kfx) .wb h3{text-decoration:none!important;color:#2b1d15!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"Shippori Mincho B1",serif!important;text-shadow:none!important;}
+html.kf:not(.kfx) .wb p{text-decoration:none!important;color:#6e5a48!important;font-family:"Zen Old Mincho",serif!important;text-shadow:none!important}
+html.kf:not(.kfx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"Zen Old Mincho",serif;border:0!important;background:#2f4a3c!important;color:#f4e9d3!important;border-radius:2px!important;padding:6px 18px!important}
+html.kf:not(.kfx) .wb .more::before,html.kf:not(.kfx) .wb .more::after{display:none!important}
+html.kf:not(.kfx) .wb .fs{background:radial-gradient(circle at 50% 70%,rgba(227,162,79,.35),transparent 62%)!important}
 html.kf:not(.kfx) .orn,html.kf:not(.kfx) .sec+.sec::before{display:none!important}
 html.kf:not(.kfx) .ft{margin-top:60px!important;border-radius:0!important;border:0!important;border-top:2px solid #6b4a2c!important;background:linear-gradient(180deg,#2c1b12,#160e09)!important;color:#e7d5b1;box-shadow:0 -1px 0 #120b07!important}
 html.kf:not(.kfx) .ft nav::before,html.kf:not(.kfx) .ft b::before,html.kf:not(.kfx) .ft b::after,html.kf:not(.kfx) .ft::before{display:none!important}

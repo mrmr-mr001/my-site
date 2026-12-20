@@ -1,0 +1,295 @@
+/* 写真家のポートフォリオモードの見た目。html.fo:not(.fox) は html.fo:not(.fox) に置き換わる */
+html.fo{--fs:"Cormorant Garamond","Shippori Mincho","Noto Serif JP",serif;--fj:"Shippori Mincho","Noto Serif JP","Yu Mincho",serif;--fg0:#f3f1ec;--fk:#1a1a1a;--fm:#7a7772;--fl:#d9d5cd}
+html.fo:not(.fook) body{opacity:0}
+html.fo.fook body{opacity:1;transition:opacity .4s}
+html.fox #fobgp{display:none!important}
+
+html.fo:not(.fox){color-scheme:light!important;background:var(--fg0)!important;--bg:#f3f1ec!important;--ink:#1a1a1a!important;--sub:#7a7772!important;--card:#faf9f6!important;--line:#d9d5cd!important;--accent:#1a1a1a!important;--acc2:#7a7772!important;--acc3:#1a1a1a!important;--font:"Shippori Mincho"!important;--en:"Cormorant Garamond"!important}
+html.fo:not(.fox) body{background:transparent!important;color:var(--fk);font-family:var(--fj)!important;letter-spacing:.02em;line-height:1.9}
+html.fo:not(.fox) ::selection{background:#1a1a1a;color:#f3f1ec}
+html.fo:not(.fox) #embers,html.fo:not(.fox) #trail,html.fo:not(.fox) #cfx,html.fo:not(.fox) #grain,html.fo:not(.fox) #scan,html.fo:not(.fox) #sky,html.fo:not(.fox) #aubase,html.fo:not(.fox) .glo,html.fo:not(.fox) #moonl,html.fo:not(.fox) #cur,html.fo:not(.fox) #wipe,html.fo:not(.fox) .spk,html.fo:not(.fox) #bgfx{display:none!important}
+html.fo:not(.fox) #season{opacity:.2;filter:grayscale(1) brightness(.75)}
+html.fo:not(.fox) a{color:var(--fk)}
+#fobgp{position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--fg0)}
+
+/* 写真（ふだんモノクロ・のせると色が戻る） */
+.foph{position:relative;display:block;overflow:hidden;background:#e7e4dd}
+.foph .fg{position:absolute!important;left:50%!important;top:4%!important;bottom:auto!important;right:auto!important;transform:translateX(-50%)!important;width:auto!important;height:96%!important;max-width:none!important;max-height:none!important;object-fit:contain;filter:grayscale(1) contrast(1.05);transition:filter .8s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+a:hover>.foph .fg,a:focus-visible>.foph .fg{filter:none}
+a:hover>.foph .fg{transform:translateX(-50%) scale(1.03)!important}
+
+/* ---------- ヘッダー ---------- */
+html.fo:not(.fox) .hd{background:rgba(243,241,236,.88)!important;border:0!important;border-bottom:1px solid transparent!important;box-shadow:none!important;-webkit-backdrop-filter:blur(8px)!important;backdrop-filter:blur(8px)!important;color:var(--fk)}
+html.fo:not(.fox) .hd.solid{background:rgba(243,241,236,.94)!important;border-bottom-color:var(--fl)!important}
+html.fo:not(.fox) .hd::before,html.fo:not(.fox) .hd::after{content:none!important;display:none!important}
+html.fo:not(.fox) .logo b{font:500 24px/1 var(--fs)!important;letter-spacing:.12em!important;color:var(--fk)!important;text-shadow:none!important;background:none!important;-webkit-text-fill-color:currentColor!important;text-transform:uppercase}
+html.fo:not(.fox) .logo small{color:var(--fm)!important;font-family:var(--fj);letter-spacing:.2em}
+html.fo:not(.fox) .gnav a{border-radius:0!important;background:none!important}
+html.fo:not(.fox) .gnav b{font:500 14px var(--fs)!important;color:var(--fm);letter-spacing:.16em;text-transform:uppercase;text-shadow:none}
+html.fo:not(.fox) .gnav small{display:none!important}
+html.fo:not(.fox) .gnav a:hover b,html.fo:not(.fox) .gnav a.on b{color:var(--fk)}
+html.fo:not(.fox) .gnav a.on::after,html.fo:not(.fox) .gnav a::after{display:none!important}
+html.fo:not(.fox) .gnav a.on b{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+html.fo:not(.fox) .burger i,html.fo:not(.fox) .burger i::before,html.fo:not(.fox) .burger i::after{background:var(--fk)!important;height:1px!important}
+html.fo:not(.fox) .menu{background:var(--fg0)!important}
+html.fo:not(.fox) .menu a{border-color:var(--fl)!important;color:var(--fk)!important}
+html.fo:not(.fox) .menu a b{font-family:var(--fs)!important;font-weight:500!important;font-style:normal!important;letter-spacing:.12em;color:var(--fk)!important}
+html.fo:not(.fox) .menu a small{color:var(--fm)!important}
+html.fo:not(.fox) .menu .x{border:1px solid var(--fl)!important;background:none!important;color:var(--fk)!important;border-radius:50%!important}
+.fooff{display:none}
+html.fo:not(.fox) .fooff{display:block;margin:26px auto 0;padding:8px 22px;border:1px solid var(--fk);border-radius:0;background:none;color:var(--fk);font:13px var(--fj);letter-spacing:.08em;cursor:pointer}
+html.fo:not(.fox) .fooff:hover{background:var(--fk);color:var(--fg0)}
+html.fo:not(.fox) .fooff2{margin:18px auto 6px}
+
+/* ---------- 区画 ---------- */
+html.fo:not(.fox) #app{min-height:100svh}
+html.fo:not(.fox) .sec{max-width:1180px;margin:0 auto;padding:0 max(4vw,18px)!important}
+html.fo:not(.fox) .sec.fosec{margin:0 auto 56px}
+html.fo:not(.fox) #app>.fosec:first-child{padding-top:110px!important}
+html.fo:not(.fox) .fop{position:relative}
+html.fo:not(.fox) .sh{position:relative;display:flex!important;align-items:baseline;gap:14px;margin:0 0 22px!important;padding:0 0 10px!important;background:none;border-bottom:1px solid var(--fl)}
+html.fo:not(.fox) .sh::after,html.fo:not(.fox) .sh::before,html.fo:not(.fox) .sh .e::after,html.fo:not(.fox) .sh .e::before,html.fo:not(.fox) .sh .j::before{display:none!important}
+html.fo:not(.fox) .sh .e{display:inline!important;font:400 clamp(26px,3vw,36px)/1 var(--fs)!important;color:var(--fk)!important;background:none!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;text-transform:none!important;letter-spacing:.04em;font-style:italic!important}
+html.fo:not(.fox) .sh .j{display:inline!important;margin:0!important;padding:0!important;background:none!important;border:0!important;clip-path:none!important;border-radius:0!important;color:var(--fm)!important;font:12px var(--fj)!important;letter-spacing:.2em}
+html.fo:not(.fox) .more{clip-path:none!important;display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:0 0 3px!important;border:0!important;border-bottom:1px solid var(--fk)!important;border-radius:0!important;background:none!important;color:var(--fk)!important;box-shadow:none!important;font:14px var(--fj)!important;letter-spacing:.08em;text-decoration:none}
+html.fo:not(.fox) .more::before{display:none!important}
+html.fo:not(.fox) .more::after{content:"→"!important;display:inline!important;position:static!important;background:none!important;width:auto!important;height:auto!important;border:0!important}
+html.fo:not(.fox) .tab,html.fo:not(.fox) .fc,html.fo:not(.fox) .chips button{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;box-shadow:none!important;color:var(--fm)!important;font-family:var(--fj)!important}
+html.fo:not(.fox) .tab.on,html.fo:not(.fox) .fc.on{background:var(--fk)!important;border-color:var(--fk)!important;color:var(--fg0)!important}
+html.fo:not(.fox) .note,html.fo:not(.fox) .empty{color:var(--fm)}
+
+/* 見出し（トップ・シリーズ） */
+html.fo:not(.fox) .foey{margin:0;font:italic 400 15px/1.4 var(--fs);letter-spacing:.14em;color:var(--fm)}
+html.fo:not(.fox) .fosh{display:flex;align-items:baseline;gap:14px;margin:0 0 26px;padding:0 0 10px;border-bottom:1px solid var(--fl)}
+html.fo:not(.fox) .fosh span{font:italic 400 clamp(28px,3.4vw,40px)/1 var(--fs);color:var(--fk);letter-spacing:.03em}
+html.fo:not(.fox) .fosh small{font:12px var(--fj);color:var(--fm);letter-spacing:.2em}
+
+/* ---------- トップ：ヒーロー ---------- */
+html.fo:not(.fox) .fohero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:end;gap:clamp(20px,4vw,64px);max-width:1180px;margin:0 auto;padding:104px max(4vw,18px) 70px}
+html.fo:not(.fox) .fohv{position:relative;aspect-ratio:4/5;max-height:calc(100svh - 150px);width:100%}
+html.fo:not(.fox) .fohs{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease;pointer-events:none}
+html.fo:not(.fox) .fohs.on{opacity:1;pointer-events:auto}
+html.fo:not(.fox) .fohs .foph{position:absolute;inset:0;background:#e2dfd7}
+html.fo:not(.fox) .fohs .foph .fg{top:3%!important;height:97%!important}
+html.fo:not(.fox) .fohs.on .foph .fg{animation:fozm 9s ease-out both}
+@keyframes fozm{from{scale:1.06}to{scale:1}}
+html.fo:not(.fox) .fohc{padding-bottom:8px}
+html.fo:not(.fox) .fohc .foey{font-size:clamp(34px,4.4vw,64px);font-style:normal;line-height:1.05;letter-spacing:.06em;color:var(--fk);text-transform:uppercase;margin-bottom:34px;word-break:break-word}
+html.fo:not(.fox) .fohc .foey span{display:block;font-style:italic;text-transform:none;font-size:.55em;letter-spacing:.08em;color:var(--fm);margin-top:8px}
+html.fo:not(.fox) .focap1{margin:0 0 10px;padding-top:14px;border-top:1px solid var(--fl);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+html.fo:not(.fox) .focap1 i{font:italic 15px var(--fs);color:var(--fm)}
+html.fo:not(.fox) .focap1 b{font:500 22px var(--fj);letter-spacing:.08em}
+html.fo:not(.fox) .focap1 small{font-size:12px;color:var(--fm);letter-spacing:.1em}
+html.fo:not(.fox) .foq{margin:0 0 26px;font:15px/2 var(--fj);color:#444}
+html.fo:not(.fox) .foq::before{content:"“ "}
+html.fo:not(.fox) .foq::after{content:" ”"}
+html.fo:not(.fox) .foct{display:flex;gap:14px;margin:0}
+html.fo:not(.fox) .foct button{padding:0 0 2px;border:0;border-bottom:1px solid transparent;background:none;font:italic 14px var(--fs);color:var(--fm);cursor:pointer}
+html.fo:not(.fox) .foct button.on{color:var(--fk);border-bottom-color:var(--fk)}
+
+/* 目次（シリーズ） */
+html.fo:not(.fox) .foidx{max-width:1180px;margin:0 auto 80px;padding:0 max(4vw,18px)}
+html.fo:not(.fox) .foidx ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+html.fo:not(.fox) .foidx a{display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid var(--fl);text-decoration:none;transition:padding .4s}
+html.fo:not(.fox) .foidx a:hover{padding-left:10px}
+html.fo:not(.fox) .foidx i{font:italic 16px var(--fs);color:var(--fm)}
+html.fo:not(.fox) .foidx b{font:500 17px var(--fj);letter-spacing:.06em}
+html.fo:not(.fox) .foidx small{font:italic 14px var(--fs);color:var(--fm)}
+
+/* 作品の一覧 */
+html.fo:not(.fox) .fosel{max-width:1180px;margin:0 auto 90px;padding:0 max(4vw,18px)}
+html.fo:not(.fox) .fogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:56px 32px}
+html.fo:not(.fox) .fowk{display:block;text-decoration:none;color:var(--fk)}
+html.fo:not(.fox) .fowk .foph{aspect-ratio:4/5}
+html.fo:not(.fox) .fowk:nth-child(2n){margin-top:44px}
+html.fo:not(.fox) .focp{display:grid;grid-template-columns:auto 1fr;gap:0 12px;padding-top:12px}
+html.fo:not(.fox) .focp i{grid-row:span 2;font:italic 14px var(--fs);color:var(--fm);padding-top:3px}
+html.fo:not(.fox) .focp b{font:500 15px var(--fj);letter-spacing:.08em}
+html.fo:not(.fox) .focp small{font-size:11px;color:var(--fm);letter-spacing:.06em}
+html.fo:not(.fox) .fohome{padding-top:10px}
+
+/* シリーズのページ */
+html.fo:not(.fox) .foser{max-width:1180px;margin:0 auto;padding:130px max(4vw,18px) 60px}
+html.fo:not(.fox) .foser h1{margin:8px 0 22px!important;font:500 clamp(32px,5vw,64px)/1.2 var(--fj)!important;letter-spacing:.06em!important;color:var(--fk)!important;background:none!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important}
+html.fo:not(.fox) .fosd{max-width:42em;margin:0 0 14px;font-size:15px;color:#444}
+html.fo:not(.fox) .fosm{margin:0;font:italic 15px var(--fs);color:var(--fm)}
+html.fo:not(.fox) .fosel2{margin-bottom:70px}
+
+/* 部品 */
+html.fo:not(.fox) .news{list-style:none;margin:0;padding:0!important;border:0!important}
+html.fo:not(.fox) .news li{border:0!important;border-bottom:1px solid var(--fl)!important;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important}
+html.fo:not(.fox) .news li a,html.fo:not(.fox) .news li .it{display:grid!important;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:baseline;gap:4px 16px;padding:14px 0!important;border:0!important;border-radius:0!important;color:var(--fk)!important;background:none!important;box-shadow:none!important;font-size:14px}
+html.fo:not(.fox) .news time{font:italic 14px var(--fs)!important;color:var(--fm)!important}
+html.fo:not(.fox) .news .ct{font-size:11px!important;color:var(--fm)!important;background:none!important;border:1px solid var(--fl)!important;padding:0 8px!important;border-radius:0!important}
+html.fo:not(.fox) .news .ar{color:var(--fm)}
+html.fo:not(.fox) .daily{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;border-top:1px solid var(--fl)}
+html.fo:not(.fox) .daily a{display:flex!important;align-items:center;gap:12px;padding:16px 10px!important;border:0!important;border-bottom:1px solid var(--fl)!important;border-radius:0!important;background:none!important;box-shadow:none!important;color:var(--fk)!important}
+html.fo:not(.fox) .daily a.done{opacity:.5}
+html.fo:not(.fox) .daily i{display:grid!important;place-items:center;flex:none;width:32px!important;height:32px!important;border-radius:50%!important;background:none!important;border:1px solid var(--fk)!important;color:var(--fk)!important;font:13px/1 sans-serif!important;font-style:normal!important;box-shadow:none!important}
+html.fo:not(.fox) .daily i *{display:none}
+html.fo:not(.fox) .daily b{display:block;font:500 14px var(--fj)!important;color:var(--fk)!important}
+html.fo:not(.fox) .daily small{font-size:11px;color:var(--fm)}
+html.fo:not(.fox) .stat{display:flex!important;flex-wrap:wrap;gap:0;margin-top:14px!important;border-top:1px solid var(--fl)}
+html.fo:not(.fox) .stat div{flex:1 1 110px;padding:14px 8px!important;text-align:center;background:none!important;border:0!important;border-bottom:1px solid var(--fl)!important;border-radius:0!important;box-shadow:none!important}
+html.fo:not(.fox) .stat div::after{display:none!important}
+html.fo:not(.fox) .stat b{display:block;font:400 30px var(--fs)!important;color:var(--fk)!important}
+html.fo:not(.fox) .stat span{font:11px var(--fj)!important;color:var(--fm)!important}
+html.fo:not(.fox) .vb,html.fo:not(.fox) .voice .bub,html.fo:not(.fox) .voice [class*=bub]{border-radius:0!important;background:#faf9f6!important;color:var(--fk)!important;border:1px solid var(--fl)!important;box-shadow:none!important}
+html.fo:not(.fox) #today .tv,html.fo:not(.fox) .today .tv{border-radius:0!important;background:#e7e4dd!important;box-shadow:none!important;border:0!important}
+html.fo:not(.fox) .today .catch{color:var(--fk)!important}
+html.fo:not(.fox) .th{border-radius:0!important;border:0!important;box-shadow:0 0 0 1px var(--fl)!important;background:#e7e4dd!important}
+html.fo:not(.fox) .th img,html.fo:not(.fox) .th svg{filter:grayscale(1)}
+html.fo:not(.fox) .th.on{box-shadow:0 0 0 1px var(--fk)!important}
+html.fo:not(.fox) .th.on img,html.fo:not(.fox) .th.on svg,html.fo:not(.fox) .th:hover img,html.fo:not(.fox) .th:hover svg{filter:none}
+html.fo:not(.fox) .bday,html.fo:not(.fox) .ssn{border-radius:0!important;border:1px solid var(--fl)!important;background:#faf9f6!important;color:var(--fk)!important;box-shadow:none!important}
+html.fo:not(.fox) .ssn *,html.fo:not(.fox) .bday *{color:var(--fk)!important;text-shadow:none!important}
+
+/* ---------- カード：作品 ---------- */
+html.fo:not(.fox) .cgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:40px 24px}
+html.fo:not(.fox) .cc{aspect-ratio:3/4.7;overflow:hidden!important;color:var(--fk);clip-path:none!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+html.fo:not(.fox) .cc::before{content:""!important;display:block!important;position:absolute!important;left:0!important;right:0!important;top:0!important;bottom:62px!important;width:auto!important;height:auto!important;z-index:0;border-radius:0;background:#e7e4dd!important;border:0!important;opacity:1!important;transform:none!important;box-shadow:none}
+html.fo:not(.fox) .cc::after{display:none!important}
+html.fo:not(.fox) .cc>img.fg,html.fo:not(.fox) .cc>svg.fg,html.fo:not(.fox) .cc img.fg,html.fo:not(.fox) .cc svg.fg{z-index:1;top:3%!important;bottom:auto!important;left:50%!important;transform:translateX(-50%)!important;height:calc(97% - 62px)!important;width:auto!important;max-width:none!important;object-fit:contain!important;filter:grayscale(1) contrast(1.05)!important;transition:filter .8s ease!important}
+html.fo:not(.fox) .cc:hover img.fg,html.fo:not(.fox) .cc:hover svg.fg,html.fo:not(.fox) .cc:focus-visible img.fg{filter:none!important}
+html.fo:not(.fox) .cc .fono{position:absolute;left:0;bottom:40px;z-index:5;font:italic 13px var(--fs);color:var(--fm)}
+html.fo:not(.fox) .cc .wl{display:none!important}
+html.fo:not(.fox) .cc .nm{left:0!important;right:0!important;bottom:0!important;z-index:5;padding:0!important;text-align:left;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+html.fo:not(.fox) .cc .nm b{display:block;font:500 15px/1.4 var(--fj)!important;color:var(--fk)!important;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.fo:not(.fox) .cc .nm small{display:block;font:11px/1.4 var(--fj)!important;color:var(--fm)!important;opacity:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.fo:not(.fox) .cc .nw{top:10px!important;left:10px!important;right:auto!important;bottom:auto!important;z-index:5;padding:0 6px!important;border-radius:0!important;background:var(--fg0)!important;border:0!important;color:var(--fk)!important;font:italic 12px var(--fs)!important;box-shadow:none!important}
+html.fo:not(.fox) .cc .fv{border-radius:50%!important;background:rgba(243,241,236,.85)!important;border:0!important;color:var(--fk)!important;top:10px!important;bottom:auto!important;left:auto!important;right:10px!important;z-index:6;box-shadow:none!important}
+html.fo:not(.fox) .cc .hit{z-index:6;top:30%!important;border-radius:0!important;background:var(--fk)!important;color:var(--fg0)!important;border:0!important}
+
+/* ---------- 一覧 ---------- */
+html.fo:not(.fox) .srch{border:0!important;border-bottom:1px solid var(--fk)!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+html.fo:not(.fox) .srch input{background:none!important;color:var(--fk)!important;font-family:var(--fj)!important}
+html.fo:not(.fox) .srch svg{stroke:var(--fk)!important}
+html.fo:not(.fox) .srch kbd,html.fo:not(.fox) .srch .clr{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;color:var(--fm)!important}
+html.fo:not(.fox) .flt{border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;border-top:1px solid var(--fl)!important}
+html.fo:not(.fox) .flt::after{display:none!important}
+html.fo:not(.fox) .frow b{color:var(--fk)!important;font-family:var(--fj);font-weight:500}
+html.fo:not(.fox) .bar b{color:var(--fk);font:italic 1.5em var(--fs)}
+html.fo:not(.fox) select{border-radius:0!important;background:none!important;color:var(--fk)!important;border:1px solid var(--fl)!important}
+html.fo:not(.fox) .vw button{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;color:var(--fm)!important}
+html.fo:not(.fox) .vw button.on{background:var(--fk)!important;color:var(--fg0)!important}
+html.fo:not(.fox) .rw,html.fo:not(.fox) .rhd{border-radius:0!important;background:none!important}
+html.fo:not(.fox) .rw:hover{background:#ebe8e1!important}
+html.fo:not(.fox) .tg{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;color:var(--fm)!important}
+html.fo:not(.fox) mark{background:#1a1a1a;color:#f3f1ec}
+
+/* ---------- キャラ：作品のページ ---------- */
+html.fo:not(.fox) .cs{padding-top:96px;overflow:visible}
+html.fo:not(.fox) .csbg,html.fo:not(.fox) .cs>.dots{display:none!important}
+html.fo:not(.fox) .cs .tabs{justify-content:center;padding-top:10px}
+html.fo:not(.fox) .cs .thumbs{justify-content:center;gap:8px;padding:12px 10px 20px}
+html.fo:not(.fox) .cs .thumbs .th{width:48px;height:60px}
+html.fo:not(.fox) .cs .vis{position:relative!important;top:auto!important;overflow:hidden!important;margin-top:8px;border-radius:0!important;background:#e7e4dd!important;border:0!important;box-shadow:none!important;outline:1px solid var(--fl);outline-offset:14px}
+html.fo:not(.fox) .cs .vis::before{display:none!important}
+html.fo:not(.fox) .cs .vis::after{content:none!important;display:none!important;width:100%!important;height:100%!important;aspect-ratio:auto!important;max-width:none!important;max-height:none!important}
+html.fo:not(.fox) .cs .vis .fg{position:relative;z-index:2;filter:grayscale(1) contrast(1.05);transition:filter 1.2s ease}
+html.fo:not(.fox) .cs .vis:hover .fg,html.fo:not(.fox) .cs .vis.talking .fg{filter:none}
+html.fo:not(.fox) .cs .vis .bign{color:transparent!important;-webkit-text-stroke:1px rgba(26,26,26,.08)!important;font-family:var(--fs)!important;font-weight:400!important;font-style:italic;z-index:1}
+html.fo:not(.fox) .cs .vis .wm{color:var(--fm);z-index:6}
+html.fo:not(.fox) .cs .vis .arw{z-index:7;border-radius:0!important;background:rgba(243,241,236,.8)!important;border:0!important;box-shadow:none!important;color:var(--fk)!important}
+html.fo:not(.fox) .cs .vis .vsw{z-index:7;border-radius:0!important;background:rgba(243,241,236,.85)!important;border:0}
+html.fo:not(.fox) .cs .vis .vsw button{border-radius:0!important;color:var(--fk)!important}
+html.fo:not(.fox) .cs .vis .vsw button[aria-pressed=true]{background:var(--fk)!important;color:var(--fg0)!important}
+html.fo:not(.fox) .info{position:relative;align-self:start;margin:8px 0 40px;padding:0 0 26px!important;border-radius:0;background:none!important;border:0!important;box-shadow:none!important;color:var(--fk)}
+html.fo:not(.fox) .info::before,html.fo:not(.fox) .info::after{display:none!important}
+html.fo:not(.fox) .foplt{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin:0 0 8px;padding-bottom:10px;border-bottom:1px solid var(--fl)}
+html.fo:not(.fox) .foplt i{font:italic 16px var(--fs);color:var(--fm)}
+html.fo:not(.fox) .foplt a{font-size:12px;color:var(--fm);letter-spacing:.1em;text-decoration:none}
+html.fo:not(.fox) .foplt a:hover{color:var(--fk);text-decoration:underline}
+html.fo:not(.fox) .info .wn{color:var(--fm)!important;font-size:12px}
+html.fo:not(.fox) .info h1{font:500 clamp(32px,4.2vw,56px)/1.2 var(--fj)!important;letter-spacing:.08em!important;color:var(--fk)!important;text-shadow:none!important;margin:8px 0 6px}
+html.fo:not(.fox) .info h1::after,html.fo:not(.fox) .info h1::before{display:none!important}
+html.fo:not(.fox) .info .ro{font:italic 400 17px var(--fs)!important;color:var(--fm)!important;letter-spacing:.14em}
+html.fo:not(.fox) .info .kn{color:var(--fm)}
+html.fo:not(.fox) .info .role{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;color:var(--fm)!important;padding:0 10px!important;font-size:12px}
+html.fo:not(.fox) .acts2>*{border-radius:0!important;background:none!important;border:1px solid var(--fk)!important;box-shadow:none!important;color:var(--fk)!important;font-family:var(--fj)!important;font-weight:400!important}
+html.fo:not(.fox) .acts2>*:hover{background:var(--fk)!important;color:var(--fg0)!important}
+html.fo:not(.fox) .favb.on{background:var(--fk)!important;color:var(--fg0)!important}
+html.fo:not(.fox) .catch{position:relative;margin:22px 0!important;padding:4px 0 4px 18px!important;border:0!important;border-left:1px solid var(--fk)!important;border-radius:0!important;background:none!important;box-shadow:none!important;color:var(--fk)!important;font:17px/1.9 var(--fj)!important}
+html.fo:not(.fox) .catch::before,html.fo:not(.fox) .catch::after{display:none!important}
+html.fo:not(.fox) .whisper{color:var(--fm)!important}
+html.fo:not(.fox) .h2{display:flex!important;align-items:baseline;gap:12px;margin:34px 0 12px!important;padding:0 0 8px;border-bottom:1px solid var(--fl);background:none;color:var(--fk)!important;font:italic 400 22px var(--fs)!important;text-transform:none;letter-spacing:.06em}
+html.fo:not(.fox) .h2::before,html.fo:not(.fox) .h2::after{display:none!important}
+html.fo:not(.fox) .prof{background:none!important;border:0!important;border-radius:0!important;padding:0!important;box-shadow:none!important}
+html.fo:not(.fox) .prof::after{display:none!important}
+html.fo:not(.fox) .prof dt,html.fo:not(.fox) .prof dd{border-bottom:1px solid var(--fl)!important;padding:10px 0!important}
+html.fo:not(.fox) .prof dt{color:var(--fm)!important;font-weight:400;padding-right:14px!important;font-size:13px;letter-spacing:.08em}
+html.fo:not(.fox) .sw button{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;color:var(--fk)!important;box-shadow:none!important}
+html.fo:not(.fox) .info .rel a{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;color:var(--fk)!important}
+html.fo:not(.fox) .info .talk{background:#faf9f6!important;border-radius:0!important;border:1px solid var(--fl)!important}
+html.fo:not(.fox) .pms button,html.fo:not(.fox) .ptabs button{border-radius:0!important;border:1px solid var(--fl)!important;background:none!important;color:var(--fm)!important}
+html.fo:not(.fox) .pms button[aria-selected=true],html.fo:not(.fox) .ptabs button[aria-selected=true]{background:var(--fk)!important;border-color:var(--fk)!important;color:var(--fg0)!important}
+html.fo:not(.fox) .ptx{border-radius:0!important;background:#faf9f6!important;color:#333!important;border:1px solid var(--fl)!important;font-family:monospace!important;font-size:13px!important}
+html.fo:not(.fox) .cp{border-radius:0!important;background:var(--fk)!important;color:var(--fg0)!important;border:0!important;box-shadow:none!important}
+html.fo:not(.fox) .pt::after{display:none!important}
+html.fo:not(.fox) .vbub{border-radius:0!important;border:1px solid var(--fl)!important;background:rgba(250,249,246,.95)!important;color:var(--fk)!important;box-shadow:none!important;font:14px/1.8 var(--fj)!important;padding:8px 14px!important}
+html.fo:not(.fox) .vbub::after{display:none!important}
+html.fo:not(.fox) .fopn{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;max-width:1180px;margin:10px auto 60px;padding:22px max(4vw,18px) 0;border-top:1px solid var(--fl);font:italic 18px var(--fs);letter-spacing:.08em}
+html.fo:not(.fox) .fopn a{text-decoration:none;color:var(--fk)}
+html.fo:not(.fox) .fopn a:hover{text-decoration:underline;text-underline-offset:5px}
+html.fo:not(.fox) .fopn a:last-child{text-align:right}
+html.fo:not(.fox) .fopn a:nth-child(2){color:var(--fm);font-size:15px}
+
+/* ---------- そのほか ---------- */
+html.fo:not(.fox) .wk{background:transparent!important;-webkit-mask-image:none;color:var(--fk);border:0}
+html.fo:not(.fox) .wk>*{position:relative;z-index:1}
+html.fo:not(.fox) .wk h1{font-family:var(--fj)!important;font-weight:500!important;color:var(--fk)!important;text-shadow:none}
+html.fo:not(.fox) .wk .big{color:transparent!important;-webkit-text-stroke:1px rgba(26,26,26,.06);font-family:var(--fs)!important}
+html.fo:not(.fox) .wk .m,html.fo:not(.fox) .wk p{color:#444!important}
+html.fo:not(.fox) .lore section,html.fo:not(.fox) .talk,html.fo:not(.fox) .fig{border-radius:0!important;background:#faf9f6!important;box-shadow:none!important;border:1px solid var(--fl)!important}
+html.fo:not(.fox) .lore section::after,html.fo:not(.fox) .talk::after{display:none!important}
+html.fo:not(.fox) .lore h3{color:var(--fk)!important}
+html.fo:not(.fox) .bub{border-radius:0!important;background:#faf9f6!important;color:var(--fk)!important;box-shadow:none!important;border:1px solid var(--fl)!important}
+html.fo:not(.fox) .bub::before,html.fo:not(.fox) .bub::after{display:none!important}
+html.fo:not(.fox) .who{color:var(--fm)!important}
+html.fo:not(.fox) .wtag{border-radius:0!important;background:none!important;color:var(--fm)!important;border:1px solid var(--fl)!important}
+html.fo:not(.fox) .gi{border-radius:0!important;overflow:hidden;box-shadow:none!important;border:0!important}
+html.fo:not(.fox) .gi img{filter:grayscale(1);transition:filter .8s}
+html.fo:not(.fox) .gi:hover img{filter:none}
+html.fo:not(.fox) .gi::after{display:none!important}
+html.fo:not(.fox) :focus-visible{outline:1px solid var(--fk)!important;outline-offset:4px!important}
+html.fo:not(.fox) .gnav a.on{box-shadow:none!important}
+/* 世界の一覧：作品集の目次のように（色は写真にだけ、のせると戻る） */
+html.fo:not(.fox) .wb{--wink:#1a1a1a;--wsub:#555;--wacc:#7a7772;--wf:"Shippori Mincho";--wen:"Cormorant Garamond";background:#ebe8e1!important;color:var(--fk)!important;clip-path:none!important;border-radius:0!important;overflow:hidden;border:0!important;border-top:1px solid var(--fl)!important;box-shadow:none!important;margin-bottom:40px!important}
+html.fo:not(.fox) .wb::after,html.fo:not(.fox) .wb::before{display:none!important}
+html.fo:not(.fox) .wb .big{color:transparent!important;-webkit-text-stroke:1px rgba(26,26,26,.07)!important;opacity:1!important;font:italic 400 clamp(78px,13vw,190px)/.85 var(--fs)!important;text-shadow:none!important}
+html.fo:not(.fox) .wb .m{color:var(--fm)!important;font:italic 15px var(--fs)!important;letter-spacing:.12em}
+html.fo:not(.fox) .wb h3{color:var(--fk)!important;font:500 clamp(26px,3.2vw,40px)/1.3 var(--fj)!important;letter-spacing:.06em;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;background:none!important}
+html.fo:not(.fox) .wb p{color:#444!important;font-size:14px;line-height:2}
+html.fo:not(.fox) .wb .more{color:var(--fk)!important;border-bottom:1px solid var(--fk)!important;font:italic 16px var(--fs)!important;letter-spacing:.1em}
+html.fo:not(.fox) .wb .fs{background:none!important}
+html.fo:not(.fox) .wb .fs .fg{filter:grayscale(1) contrast(1.05);transition:filter .8s ease,transform .5s!important}
+html.fo:not(.fox) .wb:hover .fs .fg,html.fo:not(.fox) .wb:focus-visible .fs .fg{filter:none}
+html.fo:not(.fox) .orn,html.fo:not(.fox) .sec+.sec::before{display:none!important}
+html.fo:not(.fox) .ft{margin-top:60px!important;border-radius:0!important;border:0!important;border-top:1px solid var(--fl)!important;background:none!important;color:var(--fk);box-shadow:none!important}
+html.fo:not(.fox) .ft nav::before,html.fo:not(.fox) .ft b::before,html.fo:not(.fox) .ft b::after,html.fo:not(.fox) .ft::before{display:none!important}
+html.fo:not(.fox) .ft #ftE{font:italic 400 clamp(28px,3.4vw,40px)/1.2 var(--fs)!important;color:var(--fk)!important;text-shadow:none!important;background:none!important;-webkit-text-fill-color:currentColor!important;letter-spacing:.06em}
+html.fo:not(.fox) .ft a{color:var(--fk)!important}
+html.fo:not(.fox) .ft small,html.fo:not(.fox) .ft p{color:var(--fm)!important}
+html.fo:not(.fox) .litet,html.fo:not(.fox) .scaret{border-radius:0!important;background:none!important;border:1px solid var(--fl)!important;color:var(--fk)!important}
+html.fo:not(.fox) #bgmb,html.fo:not(.fox) #totop,html.fo:not(.fox) #mailb{border:1px solid var(--fl)!important;border-radius:50%!important;background:rgba(243,241,236,.9)!important;color:var(--fk)!important;box-shadow:none!important}
+html.fo .toast{border-radius:0;background:#1a1a1a;color:#f3f1ec;border:0;box-shadow:none;font-family:"Shippori Mincho",serif;letter-spacing:.04em}
+html.fo:not(.fox) .achp,html.fo:not(.fox) .lvup,html.fo:not(.fox) .choice{border-radius:0!important;background:#faf9f6!important;border:1px solid var(--fl)!important;box-shadow:0 10px 30px rgba(0,0,0,.08)!important;color:var(--fk)!important;font-family:var(--fj)!important}
+html.fo:not(.fox) .achp *,html.fo:not(.fox) .lvup *{text-shadow:none!important;color:var(--fk)!important;-webkit-text-fill-color:currentColor!important}
+html.fo:not(.fox) .achp small,html.fo:not(.fox) .lvup small,html.fo:not(.fox) .lvup .tt{color:var(--fm)!important}
+html.fo:not(.fox) .lvup b{color:var(--fk)!important;background:none!important;-webkit-text-fill-color:var(--fk)!important;font-family:var(--fs)!important}
+html.fo:not(.fox) .vis.talking .fg{translate:none!important}
+
+/* せまい画面 */
+@media (max-width:860px){
+  html.fo:not(.fox) .fohero{grid-template-columns:minmax(0,1fr);padding:84px 18px 50px;gap:22px}
+  html.fo:not(.fox) .fohv{aspect-ratio:4/5;max-height:70svh}
+  html.fo:not(.fox) .fohc .foey{font-size:34px;margin-bottom:20px}
+  html.fo:not(.fox) .foidx ol{grid-template-columns:minmax(0,1fr)}
+  html.fo:not(.fox) .fogrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 16px}
+  html.fo:not(.fox) .fowk:nth-child(2n){margin-top:30px}
+  html.fo:not(.fox) .daily{grid-template-columns:minmax(0,1fr)!important}
+  html.fo:not(.fox) .cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
+  html.fo:not(.fox) .cs{padding-top:76px}
+  html.fo:not(.fox) .cs .vis{outline-offset:8px}
+  html.fo:not(.fox) .foser{padding-top:100px}
+}

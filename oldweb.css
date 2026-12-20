@@ -249,7 +249,16 @@ html.os:not(.osx) .who{color:var(--op)!important}
 html.os:not(.osx) .wtag{border-radius:0!important;background:#ff8fc6!important;color:#fff!important;border:0!important}
 html.os:not(.osx) .gi{border-radius:0!important;overflow:hidden;box-shadow:none!important;border:4px ridge #ffd6eb!important}
 html.os:not(.osx) .gi::after{display:none!important}
-html.os:not(.osx) .wb{border-radius:0!important;overflow:hidden;border:4px ridge #ffd6eb!important;box-shadow:none!important}
+/* 世界の一覧：カード全体をこのモードの見た目に（世界ごとの色は使わない） */
+html.os:not(.osx) .wb{text-decoration:none!important;--wink:#4a3a4e!important;--wsub:#8a7690!important;--wacc:#ff5fa8!important;background:#fff!important;color:#4a3a4e!important;clip-path:none;overflow:hidden;border:4px ridge #ffd6eb!important;border-radius:0!important;box-shadow:none!important}
+html.os:not(.osx) .wb::after{display:none!important}
+html.os:not(.osx) .wb .big{color:transparent!important;-webkit-text-stroke:1px color-mix(in srgb,#ff5fa8 30%,transparent)!important;opacity:1!important;font-family:"M PLUS Rounded 1c",sans-serif!important;text-shadow:none!important;-webkit-text-fill-color:transparent!important}
+html.os:not(.osx) .wb .m{text-decoration:none!important;color:#ff5fa8!important;font-family:"M PLUS Rounded 1c",sans-serif!important;text-shadow:none!important;}
+html.os:not(.osx) .wb h3{text-decoration:none!important;color:#4a3a4e!important;-webkit-text-fill-color:currentColor!important;background:none!important;font-family:"M PLUS Rounded 1c",sans-serif!important;text-shadow:none!important;color:#ff5fa8!important}
+html.os:not(.osx) .wb p{text-decoration:none!important;color:#8a7690!important;font-family:"M PLUS Rounded 1c",sans-serif!important;text-shadow:none!important}
+html.os:not(.osx) .wb .more{text-decoration:none!important;clip-path:none!important;box-shadow:none;font-family:"M PLUS Rounded 1c",sans-serif;border:0!important;background:none!important;color:#0000ee!important;text-decoration:underline!important;border-radius:0!important;padding:0!important}
+html.os:not(.osx) .wb .more::before,html.os:not(.osx) .wb .more::after{display:none!important}
+html.os:not(.osx) .wb .fs{background:radial-gradient(circle at 50% 75%,rgba(255,179,217,.35),transparent 65%)!important}
 html.os:not(.osx) .orn,html.os:not(.osx) .sec+.sec::before{display:none!important}
 html.os:not(.osx) .ft{margin-top:40px!important;border-radius:0!important;border:0!important;border-top:3px double #ff5fa8!important;background:#fff6fb!important;color:var(--oi);box-shadow:none!important}
 html.os:not(.osx) .ft nav::before,html.os:not(.osx) .ft b::before,html.os:not(.osx) .ft b::after,html.os:not(.osx) .ft::before{display:none!important}

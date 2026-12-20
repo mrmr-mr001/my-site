@@ -21,7 +21,7 @@ window.VF_INSTALL = function () {
   const handle = c => '@' + (String(EN(c)).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '') || c.id);
   const linesOf = c => (c.lines && c.lines.length ? c.lines : [String(c.catch || '').replace(/^「|」$/g, '')]).filter(Boolean);
   const tagsOf = c => { const w = Wd(c.world); return [w && w.name, ...(c.tags || [])].filter(Boolean).map(t => '#' + String(t).replace(/[\s　]+/g, '')); };
-  const HEART = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.6.7-1.5 2.2-2.6 4.3-2.6 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>`;
+  const HEART = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.2l-1.45-1.32C5.4 15.24 2 12.16 2 8.4 2 5.32 4.42 2.9 7.5 2.9c1.74 0 3.41.81 4.5 2.09C13.09 3.71 14.76 2.9 16.5 2.9 19.58 2.9 22 5.32 22 8.4c0 3.76-3.4 6.84-8.55 11.48z" fill="currentColor"/></svg>`;
   const BUB = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2" fill="currentColor"/><path d="M3.5 21c.6-4.6 4.1-7.2 8.5-7.2s7.9 2.6 8.5 7.2z" fill="currentColor"/></svg>`;
   /* まるいアイコン：顔の絵があればそれ、なければ立ち絵の上のほう（顔のあたり）を大きく */
   const ic = c => c.icon ? fig(c, 1) : fig(c).replace('class="fg"', 'class="fg vfnoi"');

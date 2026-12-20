@@ -303,3 +303,7 @@ html.vf:not(.vfx) .vis.talking .fg{translate:none!important}
 /* まるいアイコンの中身：顔を真ん中に */
 html.vf:not(.vfx) .vfav .fg,html.vf:not(.vfx) .vfdk .fg{object-fit:cover!important;object-position:50% 10%!important}
 html.vf:not(.vfx) .vfav .fg.vfnoi,html.vf:not(.vfx) .vfdk .fg.vfnoi{height:300%!important;object-position:50% 0!important;top:-4%!important}
+
+/* 右側のボタン：まるいアイコンの＋と、いいねのハートが重ならないように少しあける */
+html.vf:not(.vfx) .vfsd .vfav{margin-bottom:8px}
+html.vf:not(.vfx) .vfac svg{display:block;margin:0 auto}

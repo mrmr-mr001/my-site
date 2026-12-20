@@ -1064,7 +1064,14 @@ const RELATIONS = [
 
 // ---------- ギャラリー ----------
 // 例: { src: "images/gate.webp", title: "朝の改札", world: "kaisatsu", chars: ["riko", "hinata"], note: "", added: "2026.12.20" }
-const GALLERY = [];
+const GALLERY = [
+  { src: "images/gallery_20261220_01.webp", title: "アルバ・イリス", world: "hakuka", chars: ["alba", "iris"], note: "", added: "2026.12.20" },
+  { src: "images/gallery_20261220_02.webp", title: "アルバ・イリス", world: "hakuka", chars: ["alba", "iris"], note: "", added: "2026.12.20" },
+  { src: "images/gallery_20261220_03.webp", title: "アルバ", world: "hakuka", chars: ["alba"], note: "", added: "2026.12.20" },
+  { src: "images/gallery_20261220_04.webp", title: "イリス", world: "hakuka", chars: ["iris"], note: "", added: "2026.12.20" },
+  { src: "images/gallery_20261220_05.webp", title: "アルバ・イリス", world: "hakuka", chars: ["alba", "iris"], note: "", added: "2026.12.20" },
+  { src: "images/gallery_20261220_06.webp", title: "アルバ・イリス", world: "hakuka", chars: ["alba", "iris"], note: "", added: "2026.12.20" },
+];
 
 // ---------- 掛け合い ----------
 // lines は [話すキャラのid, "せりふ"] を順番に並べる。名前を変えて表示したいときは3つ目に書く（例: ["tiara", "せりふ", "ももか"]）

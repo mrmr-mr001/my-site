@@ -2372,9 +2372,6 @@ html.lite.abyssui .hd::after,html.lite.abyssui .logo b,html.lite.abyssui .sh .j:
 .sheyes{position:absolute;left:50%;top:14%;z-index:0;display:flex;gap:46px;translate:-50% 0;pointer-events:none;opacity:0;animation:sheye 11s 3s infinite}
 .sheyes i{width:9px;height:4px;border-radius:50%;background:#ff2a4d;box-shadow:0 0 12px #ff2a4d,0 0 30px #ff2a4d}
 @keyframes sheye{0%,82%,100%{opacity:0}85%,92%{opacity:.8}88%{opacity:.1}}
-.shbub{position:absolute;left:50%;top:8%;z-index:5;margin:0;translate:-50% 0;max-width:80%;padding:10px 16px;background:rgba(10,4,8,.88);border:1px solid #b3243f;color:#ffd6dd;font-size:14px;letter-spacing:.1em;white-space:nowrap;opacity:0;pointer-events:none}
-.shbub.on{animation:shbub 3.2s both}
-@keyframes shbub{0%{opacity:0;transform:translateY(8px);filter:blur(4px)}12%,80%{opacity:1;transform:none;filter:none}100%{opacity:0;filter:blur(4px)}}
 .shh1{text-shadow:0 0 24px rgba(208,36,74,.7),3px 3px 0 #3a0614!important;animation:shh1 6s steps(1) infinite}
 @keyframes shh1{0%,94%,100%{translate:0}95%{translate:3px 0;text-shadow:3px 0 rgba(0,255,255,.5),-3px 0 #ff2a4d}97%{translate:-2px 0}}
 .shcs .prof dd .shlk,.shlk{color:#6d5a61;letter-spacing:.3em;cursor:help}
@@ -6090,7 +6087,7 @@ shinoPage = () => {
   return `<section class="cs shcs" style="--cc:${esc(S.color)}"><div class="csbg"></div><div class="dots"></div>${SIGIL.replace('class="ausig"', 'class="ausig shsig"')}
   <div class="tabs"><a class="tab on" href="#shino">B∞</a><a class="tab" href="#abyss">最深部</a></div>
   <div class="thumbs"><a class="th on" href="#shino" style="--tc:${esc(S.color)}" aria-label="${esc(S.name)}">${S.icon || S.image ? `<img class="fg" src="${esc(S.icon || S.image)}" alt="">` : '<span class="dpsf"></span>'}</a></div>
-  <div class="csm"><div class="vis shvis" data-shv><span class="bign">${esc(S.en)}</span><span class="wm">B∞</span><span class="sheyes" aria-hidden="true"><i></i><i></i></span>${fg}<p class="shbub" aria-live="polite"></p></div>
+  <div class="csm"><div class="vis shvis" data-shv><span class="bign">${esc(S.en)}</span><span class="wm">B∞</span><span class="sheyes" aria-hidden="true"><i></i><i></i></span>${fg}</div>
   <div class="info"><a class="wn" href="#chars">← 一覧</a>　<a class="wn" href="#abyss">最深部</a><h1 class="shh1">${esc(S.name)}</h1><div class="ro">${esc(S.en)}</div>${S.kana && S.kana !== S.name ? `<div class="kn">${esc(S.kana)}</div>` : ''}
     <span class="role">最深部の住人</span><div><span class="tg">隠しキャラ</span><span class="tg">B∞</span>${st >= 3 ? '<span class="tg">真実</span>' : ''}</div>
     ${S.catch ? `<p class="catch">${esc(fillT(S.catch))}</p>` : ''}
@@ -6105,21 +6102,13 @@ shinoPage = () => {
 };
 { const _sp2 = shinoPage; shinoPage = () => { const h = _sp2(); return h.replace('<p class="shst">', `<p style="margin:0 0 10px">${auBtn()}</p><p class="shst">`); }; }
 /* しのに触れると、しゃべる */
-$('#app').addEventListener('click', e => { const v = e.target.closest('[data-shv]'); if (!v) return; const S = DP().shino, b = v.querySelector('.shbub'); if (!b) return;
+$('#app').addEventListener('click', e => { const v = e.target.closest('[data-shv]'); if (!v || e.target.closest('button, a')) return; const S = DP().shino;
   const L = (S.lines && S.lines.length && deepStage() >= 2) ? S.lines : ['……なに？', 'ふふ。', 'あんまり、見ないで', '……変なの'];
-  b.textContent = fillT(L[Math.random() * L.length | 0]); placeShBub(v, b); b.classList.remove('on'); void b.offsetWidth; b.classList.add('on'); v.classList.remove('tw'); void v.offsetWidth; v.classList.add('tw');
-  try { jsWhisper(.8); } catch (x) {} });
-/* しのの吹き出しは、顔にかからないように立ち絵の左横（顔の高さ）に置く。左に場所がなければ右横 */
-function placeShBub(v, b) {
-  const f = v.querySelector('.fg'); if (!f) return;
-  const vr = v.getBoundingClientRect(), fr = figRect(f), face = fr.width * .17, cx = fr.left + fr.width / 2;
-  const leftW = cx - face - vr.left - 8, rightW = vr.right - (cx + face) - 8;
-  const useLeft = leftW >= rightW, w = Math.max(96, Math.min(240, useLeft ? leftW : rightW));
-  b.style.translate = 'none'; b.style.whiteSpace = 'normal'; b.style.maxWidth = w.toFixed(0) + 'px'; b.style.width = 'max-content';
-  b.style.top = Math.max(8, fr.top - vr.top + fr.height * .05).toFixed(0) + 'px';
-  if (useLeft) { b.style.right = 'auto'; b.style.left = Math.max(6, cx - face - vr.left - w).toFixed(0) + 'px'; }
-  else { b.style.left = 'auto'; b.style.right = Math.max(6, vr.right - (cx + face) - w).toFixed(0) + 'px'; }
-}
+  let t = fillT(L[Math.random() * L.length | 0]); if (L.length > 1 && t === lastSay) t = fillT(L[(L.indexOf(t) + 1) % L.length]); lastSay = t;
+  let b = v.querySelector('.vbub'); if (!b) { b = document.createElement('div'); b.className = 'vbub special'; v.appendChild(b); }
+  b.classList.remove('on'); void b.offsetWidth; b.textContent = ''; placeBub(v, b); b.classList.add('on'); v.classList.add('speaking'); clearTimeout(speakT);
+  const hide = () => { b.classList.remove('on'); v.classList.remove('talking', 'speaking'); };
+  let k = 0; const step = () => { b.textContent = t.slice(0, ++k); if (k < t.length) speakT = setTimeout(step, 40); else speakT = setTimeout(hide, 2600); }; step(); });
 /* 「？？？」に触れると、一瞬だけ文字がにじむ */
 $('#app').addEventListener('pointerover', e => { const el = e.target.closest('[data-scr]'); if (!el || el.dataset.busy) return; el.dataset.busy = 1; const orig = el.textContent, ch = '縺ｦ繧九ｈ豁ｻ蜷譁ｮ∞†'; let n = 0;
   const iv = setInterval(() => { el.textContent = [...orig].map(c => c === '…' ? c : ch[Math.random() * ch.length | 0]).join(''); if (++n > 6) { clearInterval(iv); el.textContent = orig; delete el.dataset.busy; } }, 60); });

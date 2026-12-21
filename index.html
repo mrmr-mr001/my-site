@@ -6107,8 +6107,19 @@ shinoPage = () => {
 /* しのに触れると、しゃべる */
 $('#app').addEventListener('click', e => { const v = e.target.closest('[data-shv]'); if (!v) return; const S = DP().shino, b = v.querySelector('.shbub'); if (!b) return;
   const L = (S.lines && S.lines.length && deepStage() >= 2) ? S.lines : ['……なに？', 'ふふ。', 'あんまり、見ないで', '……変なの'];
-  b.textContent = fillT(L[Math.random() * L.length | 0]); b.classList.remove('on'); void b.offsetWidth; b.classList.add('on'); v.classList.remove('tw'); void v.offsetWidth; v.classList.add('tw');
+  b.textContent = fillT(L[Math.random() * L.length | 0]); placeShBub(v, b); b.classList.remove('on'); void b.offsetWidth; b.classList.add('on'); v.classList.remove('tw'); void v.offsetWidth; v.classList.add('tw');
   try { jsWhisper(.8); } catch (x) {} });
+/* しのの吹き出しは、顔にかからないように立ち絵の左横（顔の高さ）に置く。左に場所がなければ右横 */
+function placeShBub(v, b) {
+  const f = v.querySelector('.fg'); if (!f) return;
+  const vr = v.getBoundingClientRect(), fr = figRect(f), face = fr.width * .17, cx = fr.left + fr.width / 2;
+  const leftW = cx - face - vr.left - 8, rightW = vr.right - (cx + face) - 8;
+  const useLeft = leftW >= rightW, w = Math.max(96, Math.min(240, useLeft ? leftW : rightW));
+  b.style.translate = 'none'; b.style.whiteSpace = 'normal'; b.style.maxWidth = w.toFixed(0) + 'px'; b.style.width = 'max-content';
+  b.style.top = Math.max(8, fr.top - vr.top + fr.height * .05).toFixed(0) + 'px';
+  if (useLeft) { b.style.right = 'auto'; b.style.left = Math.max(6, cx - face - vr.left - w).toFixed(0) + 'px'; }
+  else { b.style.left = 'auto'; b.style.right = Math.max(6, vr.right - (cx + face) - w).toFixed(0) + 'px'; }
+}
 /* 「？？？」に触れると、一瞬だけ文字がにじむ */
 $('#app').addEventListener('pointerover', e => { const el = e.target.closest('[data-scr]'); if (!el || el.dataset.busy) return; el.dataset.busy = 1; const orig = el.textContent, ch = '縺ｦ繧九ｈ豁ｻ蜷譁ｮ∞†'; let n = 0;
   const iv = setInterval(() => { el.textContent = [...orig].map(c => c === '…' ? c : ch[Math.random() * ch.length | 0]).join(''); if (++n > 6) { clearInterval(iv); el.textContent = orig; delete el.dataset.busy; } }, 60); });

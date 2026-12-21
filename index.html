@@ -1837,7 +1837,8 @@ html.fri13 #drain{opacity:.45!important}
 .sl1 b{color:#6fb8ff}.sl1 span{flex:1;font-size:17px}.sl1 em{font-style:normal;color:#ffe066}
 .sl2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:#c8d4ff}
 .sv-xpb{height:8px;background:#0a0d22;border:1px solid #6fb8ff}
-.sv-xpb i{display:block;height:100%;background:linear-gradient(90deg,#7fffd4,#6fb8ff)}
+.sv-xpb{position:relative;overflow:hidden}
+.savew .sv-xpb>.svxf{position:absolute!important;left:0!important;top:0!important;bottom:0!important;display:block!important;width:var(--xw,0%)!important;height:auto!important;min-width:0!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;transform:none!important;box-shadow:none!important;opacity:1!important;background:linear-gradient(90deg,#7fffd4,#6fb8ff)!important}
 .sv-q{text-align:center;margin:16px 0 8px;font-size:16px}
 .sv-yn,.go-yn{display:flex;justify-content:center;gap:16px}
 .sv-yn button,.go-yn button{font:inherit;font-size:16px;background:none;border:0;color:#fff;cursor:pointer;min-height:40px;padding:0 10px}
@@ -5025,7 +5026,7 @@ function saveScreen() {
   const o = document.createElement('div'); o.className = 'savew'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'セーブ');
   o.innerHTML = `<div class="sw"><h3>冒険の記録</h3><div class="sv-slot"><div class="sl1"><b>SLOT 1</b><span>${esc(NM() || 'あなた')}</span><em>Lv ${lv}</em></div>
     <div class="sl2"><span>称号：${esc(lvTitle(lv))}</span><span>プレイ時間 ${fmtPlay(LS.get('oc-play', 0) || 0)}</span></div>
-    <div class="sv-xpb"><i style="width:${pct.toFixed(0)}%"></i></div><div class="sl2"><span>EXP ${xp}</span><span>次のレベルまで ${Math.max(0, nxt - xp)}</span></div>
+    <div class="sv-xpb" style="--xw:${pct.toFixed(1)}%"><span class="svxf"></span></div><div class="sl2"><span>EXP ${xp}</span><span>次のレベルまで ${Math.max(0, nxt - xp)}</span></div>
     <div class="sl2"><span>会ったキャラ ${AS.seen.filter(C).length} / ${CHARS.length}</span><span>実績 ${Object.keys(AS.got).length} / ${ACHS.length}</span></div>
     <div class="sl2"><span>いる場所：${esc(place)}</span>${sv ? `<span>前回のセーブ ${esc(sv.at)}</span>` : ''}</div></div>
     <p class="sv-q">セーブしますか？</p><div class="sv-yn"><button data-sv="1" class="on">▶ はい</button><button data-sv="0">　いいえ</button></div></div>`;
